@@ -1,0 +1,38 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		D4m	D4m1		0	0	14	0	true	false	false	false	45908	75.094	39	100.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		D4m	D4m1		0	0	87	0	true	false	false	false	58480	95.659	39	100.000
+chrM	489	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		D4m	D4m1		0	0	133	0	true	false	false	false	15321	25.061	39	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	D4m	D4m1		0	0	437	0	true	false	false	false	60110	98.325	39	100.000
+chrM	1148	A	G	transition		12S	rRNA	95.56%	D4m	D4m1		0	0	3890	0	true	false	false	false	4	0.007	4	10.256
+chrM	1438	A	G	transition		12S	rRNA	86.67%	D4m	D4m1		0	0	469	0	true	false	false	false	58266	95.309	39	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	D4m	D4m1		0	0	508	0	true	false	false	false	47640	77.927	39	100.000
+chrM	3010	G	A	transition	G3010A	16S<br>SHLP6	rRNA	20.00%	D4m	D4m1	Cyclic Vomiting Syndrome with Migraine / high altitude adaptation	0	266	514	0	true	false	true	false	9387	15.355	39	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	D4m	D4m1		0	0	607	0	true	false	false	false	59837	97.878	39	100.000
+chrM	4883	C	T	transition	m.4883C>T	ND2	ND2:P138P	100.00%	D4m	D4m1	Glaucoma	315	0	613	0	true	true	false	false	2771	4.533	39	100.000
+chrM	5178	C	A	transversion	m.5178C>A	ND2	ND2:L237M	22.22%	D4m	D4m1	Longevity / Extraversion / diabetes / AMS protection / blood iron metabolism / correlation with myocardial infarction / atherosclerosis	138	0	632	0	true	true	false	false	2752	4.502	39	100.000
+chrM	6620	T	C	transition		COI	COI:G239G	100.00%	D4m	D4m1		0	0	1399	0	true	false	false	false	659	1.078	4	10.256
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	D4m	D4m1		0	0	700	0	true	false	false	false	48576	79.458	39	100.000
+chrM	8414	C	T	transition	m.8414C>T	ATPase8	ATPase8:L17F	31.11%	D4m	D4m1	Increased risk of T2DM and high altitude polycythemia (HAPC) in haplogroup D4 / Longevity	258	0	772	0	true	true	false	false	2307	3.774	39	100.000
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	D4m	D4m1		0	0	797	0	true	false	false	false	19124	31.282	39	100.000
+chrM	8730	A	G	transition		ATPase6	ATPase6:W68W	95.56%	D4m	D4m1		0	0	4139	0	true	false	false	false	118	0.193	4	10.256
+chrM	8762	T	C	transition		ATPase6	ATPase6:I79T	91.11%	D4m	D4m1		0	0	3907	0	true	false	false	false	44	0.072	39	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	D4m	D4m1		0	0	806	0	true	false	false	false	60394	98.790	39	100.000
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	D4m	D4m1		0	0	840	0	true	false	false	false	19089	31.225	39	100.000
+chrM	9667	A	G	transition		COIII	COIII:N154S	20.00%	D4m	D4m1		0	0	849	0	true	false	false	false	341	0.558	4	10.256
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	D4m	D4m1	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	39	100.000
+chrM	10400	C	T	transition		ND3	ND3:T114T	51.11%	D4m	D4m1		0	0	898	0	true	false	false	false	12419	20.314	39	100.000
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	D4m	D4m1		0	0	926	0	true	false	false	false	19075	31.202	39	100.000
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	D4m	D4m1		0	0	975	0	true	false	false	false	46521	76.097	39	100.000
+chrM	12088	C	T	transition		ND4	ND4:P443P	100.00%	D4m	D4m1		0	0	3918	0	true	false	false	false	9	0.015	4	10.256
+chrM	12651	G	C	transversion		ND5	ND5:L105L	37.78%	D4m	D4m1		0	0	3919	0	true	false	false	false	50	0.082	39	100.000
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	D4m	D4m1	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	39	100.000
+chrM	14668	C	T	transition	m.14668C>T	ND6	ND6:M2M	24.44%	D4m	D4m1	Depressive Disorder associated	203	0	1166	0	true	true	false	false	2403	3.931	39	100.000
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	D4m	D4m1		0	0	1172	0	true	false	false	false	46208	75.585	39	100.000
+chrM	14783	T	C	transition	m.14783T>C	Cytb	Cytb:L13L	17.78%	D4m	D4m1	Possible role in high altitude sickness	474	0	1176	0	true	true	false	false	12413	20.305	39	100.000
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	D4m	D4m1	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	39	100.000
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	D4m	D4m1	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	39	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	D4m	D4m1		0	0	1219	0	true	false	false	false	60299	98.634	39	100.000
+chrM	16244	G	A	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		D4m	D4m1		0	0	1899	0	true	false	false	false	55	0.090	4	10.256
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		D4m	D4m1		0	0	376	0	true	false	false	false	11703	19.143	0	0.000
+chrM	16362	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		D4m	D4m1		0	0	410	0	true	false	false	false	10234	16.740	39	100.000
+

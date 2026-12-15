@@ -1,0 +1,30 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		B5a	B5a1a		0	0	14	0	true	false	false	false	45908	75.094	555	100.000
+chrM	210	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		B5a	B5a1a		0	0	65	0	true	false	false	false	733	1.199	547	98.559
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		B5a	B5a1a		0	0	87	0	true	false	false	false	58480	95.659	552	99.459
+chrM	709	G	A	transition		12S	rRNA	40.00%	B5a	B5a1a		0	0	435	0	true	false	false	false	8019	13.117	553	99.640
+chrM	750	A	G	transition		12S	rRNA	97.78%	B5a	B5a1a		0	0	437	0	true	false	false	false	60110	98.325	554	99.820
+chrM	1438	A	G	transition		12S	rRNA	86.67%	B5a	B5a1a		0	0	469	0	true	false	false	false	58266	95.309	553	99.640
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	B5a	B5a1a		0	0	508	0	true	false	false	false	47640	77.927	533	96.036
+chrM	3537	A	G	transition		ND1	ND1:L77L	88.89%	B5a	B5a1a		0	0	549	0	true	false	false	false	626	1.024	554	99.820
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	B5a	B5a1a		0	0	607	0	true	false	false	false	59837	97.878	553	99.640
+chrM	6960	C	T	transition		COI	COI:L353L	100.00%	B5a	B5a1a		0	0	1402	0	true	false	false	false	520	0.851	488	87.928
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	B5a	B5a1a		0	0	700	0	true	false	false	false	48576	79.458	555	100.000
+chrM	8584	G	A	transition		ATPase6	ATPase6:A20T	17.78%	B5a	B5a1a		0	0	790	0	true	false	false	false	3419	5.593	555	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	B5a	B5a1a		0	0	806	0	true	false	false	false	60394	98.790	554	99.820
+chrM	8896	G	A	transition		ATPase6	ATPase6:A124T	17.78%	B5a	B5a1a		0	0	3709	0	true	false	false	false	26	0.043	1	0.180
+chrM	9950	T	C	transition		COIII	COIII:V248V	95.56%	B5a	B5a1a		0	0	863	0	true	false	false	false	2294	3.752	553	99.640
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	B5a	B5a1a	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	553	99.640
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	B5a	B5a1a		0	0	975	0	true	false	false	false	46521	76.097	555	100.000
+chrM	13145	G	A	transition		ND5	ND5:S270N	8.89%	B5a	B5a1a		0	0	1057	0	true	false	false	false	597	0.977	196	35.315
+chrM	13395	A	G	transition		ND5	ND5:E353E	97.78%	B5a	B5a1a		0	0	1073	0	true	false	false	false	356	0.582	196	35.315
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	B5a	B5a1a		0	0	1172	0	true	false	false	false	46208	75.585	552	99.459
+chrM	15235	A	G	transition		Cytb	Cytb:W163W	100.00%	B5a	B5a1a		0	0	1633	0	true	false	false	false	568	0.929	555	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	B5a	B5a1a		0	0	1219	0	true	false	false	false	60299	98.634	555	100.000
+chrM	16140	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		B5a	B5a1a		0	0	203	0	true	false	false	false	1113	1.821	541	97.477
+chrM	16183	A	C	transversion	m.16183A>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		B5a	B5a1a	Melanoma patients	296	0	4528	0	true	true	false	false	7770	12.710	451	81.261
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		B5a	B5a1a	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	503	90.631
+chrM	16266	C	A	transversion		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		B5a	B5a1a		0	0	332	0	true	false	false	false	607	0.993	494	89.009
+chrM	16304	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		B5a	B5a1a		0	0	370	0	true	false	false	false	4594	7.515	2	0.360
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		B5a	B5a1a		0	0	432	0	true	false	false	false	38046	62.234	546	98.378
+

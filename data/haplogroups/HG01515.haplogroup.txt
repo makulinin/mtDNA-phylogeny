@@ -1,0 +1,15 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	93	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		H	H		0	0	16	0	true	false	false	false	1835	3.002	32	5.307
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		H	H		0	0	87	0	true	false	false	false	58480	95.659	585	97.015
+chrM	750	A	G	transition		12S	rRNA	97.78%	H	H		0	0	437	0	true	false	false	false	60110	98.325	603	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	H	H		0	0	469	0	true	false	false	false	58266	95.309	603	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	H	H		0	0	607	0	true	false	false	false	59837	97.878	602	99.834
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	H	H		0	0	806	0	true	false	false	false	60394	98.790	603	100.000
+chrM	10410	T	C	transition	T10410C	R	MitoTIP 4.30%	22.22%	H	H	Possible maternally inherited hypertension risk factor	0	474	899	0	true	false	true	false	284	0.465	5	0.829
+chrM	14470	T	C	transition		ND6	ND6:G68G	88.89%	H	H		0	0	1148	0	true	false	false	false	1137	1.860	1	0.166
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	H	H		0	0	1219	0	true	false	false	false	60299	98.634	600	99.502
+chrM	16051	A	G	transition	m.16051A>G	ATT<br>CR:Control Region<br>CR:HVS1/HV1	non-coding		H	H	Possible susceptibility to bullous pemphigoid	561	0	164	0	true	true	false	false	1571	2.570	13	2.156
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		H	H	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	19	3.151
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		H	H		0	0	376	0	true	false	false	false	11703	19.143	64	10.614
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		H	H		0	0	432	0	true	false	false	false	38046	62.234	461	76.451
+

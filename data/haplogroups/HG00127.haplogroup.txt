@@ -1,0 +1,4 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	93	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		H2a	H2a2a1f		0	0	16	0	true	false	false	false	1835	3.002	21	2.298
+chrM	6480	G	A	transition	m.6480G>A	COI	COI:V193I	88.89%	H2a	H2a2a1f	Prostate Cancer / enriched in POAG cohort	109	0	682	0	true	true	false	false	156	0.255	1	0.109
+

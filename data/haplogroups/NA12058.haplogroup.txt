@@ -1,0 +1,19 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		HV17a	HV17a		0	0	36	0	true	false	false	false	15531	25.405	1	50.000
+chrM	195	T	C	transition	m.195T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		HV17a	HV17a	BD-associated / melanoma pts	206	0	54	0	true	true	false	false	11580	18.942	1	50.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		HV17a	HV17a		0	0	87	0	true	false	false	false	58480	95.659	2	100.000
+chrM	549	C	T	transition		CR:TFH<br>CR:PH1<br>CR:Control Region<br>CR:HVS3	non-coding		HV17a	HV17a		0	0	154	0	true	false	false	false	18	0.029	2	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	HV17a	HV17a		0	0	437	0	true	false	false	false	60110	98.325	2	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	HV17a	HV17a		0	0	469	0	true	false	false	false	58266	95.309	2	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	HV17a	HV17a		0	0	508	0	true	false	false	false	47640	77.927	2	100.000
+chrM	3397	A	G	transition	m.3397A>G	ND1	ND1:M31V	91.11%	HV17a	HV17a	ADPD / possibly LVNC-cardiomyopathy associated / resistance to high altitude pulmonary edema	4	0	2364	0	true	true	false	false	168	0.275	2	100.000
+chrM	4100	T	C	transition		ND1	ND1:L265P	68.89%	HV17a	HV17a		0	0	6046	0	true	false	false	false	0	0.000	0	0.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	HV17a	HV17a		0	0	607	0	true	false	false	false	59837	97.878	2	100.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	HV17a	HV17a		0	0	700	0	true	false	false	false	48576	79.458	2	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	HV17a	HV17a		0	0	806	0	true	false	false	false	60394	98.790	2	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	HV17a	HV17a		0	0	1219	0	true	false	false	false	60299	98.634	2	100.000
+chrM	16111	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		HV17a	HV17a		0	0	188	0	true	false	false	false	1692	2.768	2	100.000
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		HV17a	HV17a	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	0	0.000
+chrM	16291	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		HV17a	HV17a		0	0	356	0	true	false	false	false	1629	2.665	0	0.000
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		HV17a	HV17a		0	0	376	0	true	false	false	false	11703	19.143	2	100.000
+

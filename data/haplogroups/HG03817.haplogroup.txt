@@ -1,0 +1,40 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U2c	U2c1a		0	0	14	0	true	false	false	false	45908	75.094	31	100.000
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U2c	U2c1a		0	0	36	0	true	false	false	false	15531	25.405	28	90.323
+chrM	214	A	G	transition		CR:HVS2<br>CR:OH<br>CR:CSB1<br>ATT<br>CR:Control Region	non-coding		U2c	U2c1a		0	0	66	0	true	false	false	false	184	0.301	0	0.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		U2c	U2c1a		0	0	87	0	true	false	false	false	58480	95.659	31	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	U2c	U2c1a		0	0	437	0	true	false	false	false	60110	98.325	31	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	U2c	U2c1a		0	0	469	0	true	false	false	false	58266	95.309	31	100.000
+chrM	1811	A	G	transition		16S<br>SHLP3	rRNA	22.22%	U2c	U2c1a		0	0	480	0	true	false	false	false	4669	7.637	31	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	U2c	U2c1a		0	0	508	0	true	false	false	false	47640	77.927	30	96.774
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	U2c	U2c1a		0	0	607	0	true	false	false	false	59837	97.878	31	100.000
+chrM	5276	A	G	transition		ND2	ND2:E269E	95.56%	U2c	U2c1a		0	0	2967	0	true	false	false	false	21	0.034	0	0.000
+chrM	5790	C	A	transversion		OL<br>C	MitoTIP 2.80%	31.11%	U2c	U2c1a		0	0	4434	0	true	false	false	false	39	0.064	30	96.774
+chrM	5963	A	G	transition		COI	COI:L20L	95.56%	U2c	U2c1a		0	0	991772	0	true	false	false	false	0	0.000	0	0.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	U2c	U2c1a		0	0	700	0	true	false	false	false	48576	79.458	31	100.000
+chrM	8023	T	C	transition		COII	COII:I146I	11.11%	U2c	U2c1a		0	0	3369	0	true	false	false	false	36	0.059	22	70.968
+chrM	8676	C	T	transition		ATPase6	ATPase6:I50I	60.00%	U2c	U2c1a		0	0	2707	0	true	false	false	false	40	0.065	22	70.968
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	U2c	U2c1a		0	0	806	0	true	false	false	false	60394	98.790	29	93.548
+chrM	9545	A	G	transition		COIII	COIII:G113G	100.00%	U2c	U2c1a		0	0	841	0	true	false	false	false	2796	4.574	0	0.000
+chrM	9767	C	T	transition		COIII	COIII:T187T	91.11%	U2c	U2c1a		0	0	4067	0	true	false	false	false	24	0.039	22	70.968
+chrM	11467	A	G	transition	m.11467A>G	ND4	ND4:L236L	100.00%	U2c	U2c1a	Altered brain pH / sCJD patients	211	0	961	0	true	true	false	false	7901	12.924	30	96.774
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	U2c	U2c1a		0	0	975	0	true	false	false	false	46521	76.097	31	100.000
+chrM	11800	A	G	transition		ND4	ND4:G347G	100.00%	U2c	U2c1a		0	0	3199	0	true	false	false	false	269	0.440	0	0.000
+chrM	12187	C	T	transition		H	MitoTIP 15.40%	44.44%	U2c	U2c1a		0	0	132385	0	true	false	false	false	6	0.010	0	0.000
+chrM	12308	A	G	transition	A12308G	L(CUN)	MitoTIP 42.00%	95.56%	U2c	U2c1a	CPEO / Stroke / CM / Breast & Renal & Prostate Cancer Risk / Altered brain pH /sCJD	0	91	1004	0	true	false	true	false	7883	12.895	30	96.774
+chrM	12372	G	A	transition	m.12372G>A	ND5	ND5:L12L	80.00%	U2c	U2c1a	Altered brain pH / sCJD patients	210	0	1009	0	true	true	false	false	8474	13.861	29	93.548
+chrM	13759	G	A	transition	m.13759G>A	ND5	ND5:A475T	2.22%	U2c	U2c1a	Possible LHON factor	506	0	1095	0	true	true	false	false	2110	3.451	0	0.000
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	U2c	U2c1a		0	0	1172	0	true	false	false	false	46208	75.585	31	100.000
+chrM	14935	T	C	transition		Cytb	Cytb:F63F	100.00%	U2c	U2c1a		0	0	3519	0	true	false	false	false	53	0.087	29	93.548
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	U2c	U2c1a	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	6	19.355
+chrM	15061	A	G	transition		Cytb	Cytb:G105G	97.78%	U2c	U2c1a		0	0	2758	0	true	false	false	false	241	0.394	29	93.548
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	U2c	U2c1a		0	0	1219	0	true	false	false	false	60299	98.634	31	100.000
+chrM	15651	C	T	transition		Cytb	Cytb:A302V	60.00%	U2c	U2c1a		0	0	1424	0	true	false	false	false	49	0.080	0	0.000
+chrM	15930	G	A	transition	G15930A	ATT<br>T	MitoTIP 3.20%	13.33%	U2c	U2c1a	Possible DEAF risk factor	0	473	1565	0	true	false	true	false	1305	2.135	1	3.226
+chrM	16051	A	G	transition	m.16051A>G	ATT<br>CR:Control Region<br>CR:HVS1/HV1	non-coding		U2c	U2c1a	Possible susceptibility to bullous pemphigoid	561	0	164	0	true	true	false	false	1571	2.570	31	100.000
+chrM	16179	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2c	U2c1a		0	0	234	0	true	false	false	false	449	0.734	9	29.032
+chrM	16234	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2c	U2c1a		0	0	295	0	true	false	false	false	1745	2.854	29	93.548
+chrM	16240	A	C	transversion		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2c	U2c1a		0	0	3342	0	true	false	false	false	48	0.079	6	19.355
+chrM	16247	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2c	U2c1a		0	0	309	0	true	false	false	false	1644	2.689	5	16.129
+chrM	16287	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2c	U2c1a		0	0	352	0	true	false	false	false	329	0.538	0	0.000
+

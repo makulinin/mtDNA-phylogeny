@@ -1,0 +1,37 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M7c	M7c1c2		0	0	14	0	true	false	false	false	45908	75.094	781	99.617
+chrM	146	T	A	transversion		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M7c	M7c1c2		0	0	3031	0	true	false	false	false	43	0.070	43	5.485
+chrM	199	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M7c	M7c1c2		0	0	58	0	true	false	false	false	3478	5.689	740	94.388
+chrM	204	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M7c	M7c1c2		0	0	62	0	true	false	false	false	3744	6.124	25	3.189
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M7c	M7c1c2		0	0	87	0	true	false	false	false	58480	95.659	782	99.745
+chrM	489	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		M7c	M7c1c2		0	0	133	0	true	false	false	false	15321	25.061	780	99.490
+chrM	750	A	G	transition		12S	rRNA	97.78%	M7c	M7c1c2		0	0	437	0	true	false	false	false	60110	98.325	784	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	M7c	M7c1c2		0	0	469	0	true	false	false	false	58266	95.309	782	99.745
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	M7c	M7c1c2		0	0	508	0	true	false	false	false	47640	77.927	784	100.000
+chrM	3606	A	G	transition		ND1	ND1:L100L	93.33%	M7c	M7c1c2		0	0	3446	0	true	false	false	false	619	1.013	579	73.852
+chrM	4071	C	T	transition		ND1	ND1:Y255Y	57.78%	M7c	M7c1c2		0	0	566	0	true	false	false	false	1460	2.388	782	99.745
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	M7c	M7c1c2		0	0	607	0	true	false	false	false	59837	97.878	783	99.872
+chrM	4850	C	T	transition		ND2	ND2:G127G	88.89%	M7c	M7c1c2		0	0	611	0	true	false	false	false	787	1.287	783	99.872
+chrM	5442	T	C	transition		ND2	ND2:F325L	17.78%	M7c	M7c1c2		0	0	642	0	true	false	false	false	2588	4.233	749	95.536
+chrM	6455	C	T	transition		COI	COI:F184F	100.00%	M7c	M7c1c2		0	0	681	0	true	false	false	false	1679	2.746	781	99.617
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	M7c	M7c1c2		0	0	700	0	true	false	false	false	48576	79.458	784	100.000
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	M7c	M7c1c2		0	0	797	0	true	false	false	false	19124	31.282	783	99.872
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	M7c	M7c1c2		0	0	806	0	true	false	false	false	60394	98.790	784	100.000
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	M7c	M7c1c2		0	0	840	0	true	false	false	false	19089	31.225	783	99.872
+chrM	9824	T	C	transition		COIII	COIII:L206L	95.56%	M7c	M7c1c2		0	0	858	0	true	false	false	false	1543	2.524	772	98.469
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	M7c	M7c1c2	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	781	99.617
+chrM	10400	C	T	transition		ND3	ND3:T114T	51.11%	M7c	M7c1c2		0	0	898	0	true	false	false	false	12419	20.314	783	99.872
+chrM	10750	A	G	transition		ND4L	ND4L:N94S	95.56%	M7c	M7c1c2		0	0	920	0	true	false	false	false	282	0.461	1	0.128
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	M7c	M7c1c2		0	0	926	0	true	false	false	false	19075	31.202	783	99.872
+chrM	11665	C	T	transition		ND4	ND4:L302L	80.00%	M7c	M7c1c2		0	0	3166	0	true	false	false	false	812	1.328	782	99.745
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	M7c	M7c1c2		0	0	975	0	true	false	false	false	46521	76.097	783	99.872
+chrM	12091	T	C	transition		ND4	ND4:I444I	22.22%	M7c	M7c1c2		0	0	2744	0	true	false	false	false	794	1.299	782	99.745
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	M7c	M7c1c2	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	783	99.872
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	M7c	M7c1c2		0	0	1172	0	true	false	false	false	46208	75.585	783	99.872
+chrM	14783	T	C	transition	m.14783T>C	Cytb	Cytb:L13L	17.78%	M7c	M7c1c2	Possible role in high altitude sickness	474	0	1176	0	true	true	false	false	12413	20.305	783	99.872
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	M7c	M7c1c2	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	784	100.000
+chrM	15236	A	G	transition	m.15236A>G	Cytb	Cytb:I164V	73.33%	M7c	M7c1c2	Possible LHON helper (one 11778 patient)	513	0	1211	0	true	true	false	false	870	1.423	580	73.980
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	M7c	M7c1c2	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	784	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	M7c	M7c1c2		0	0	1219	0	true	false	false	false	60299	98.634	784	100.000
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M7c	M7c1c2		0	0	432	0	true	false	false	false	38046	62.234	777	99.107
+

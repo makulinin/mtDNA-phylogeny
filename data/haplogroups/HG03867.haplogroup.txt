@@ -1,0 +1,33 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M18a	M18a		0	0	14	0	true	false	false	false	45908	75.094	18	100.000
+chrM	93	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M18a	M18a		0	0	16	0	true	false	false	false	1835	3.002	17	94.444
+chrM	194	C	T	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M18a	M18a		0	0	53	0	true	false	false	false	928	1.518	17	94.444
+chrM	246	T	C	transition		CR:HVS2<br>CR:OH<br>CR:TFX<br>ATT<br>CR:Control Region	non-coding		M18a	M18a		0	0	1450	0	true	false	false	false	136	0.222	18	100.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M18a	M18a		0	0	87	0	true	false	false	false	58480	95.659	18	100.000
+chrM	489	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		M18a	M18a		0	0	133	0	true	false	false	false	15321	25.061	18	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	M18a	M18a		0	0	437	0	true	false	false	false	60110	98.325	18	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	M18a	M18a		0	0	469	0	true	false	false	false	58266	95.309	18	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	M18a	M18a		0	0	508	0	true	false	false	false	47640	77.927	17	94.444
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	M18a	M18a		0	0	607	0	true	false	false	false	59837	97.878	17	94.444
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	M18a	M18a		0	0	700	0	true	false	false	false	48576	79.458	18	100.000
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	M18a	M18a		0	0	797	0	true	false	false	false	19124	31.282	18	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	M18a	M18a		0	0	806	0	true	false	false	false	60394	98.790	15	83.333
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	M18a	M18a		0	0	840	0	true	false	false	false	19089	31.225	18	100.000
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	M18a	M18a	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	18	100.000
+chrM	10400	C	T	transition		ND3	ND3:T114T	51.11%	M18a	M18a		0	0	898	0	true	false	false	false	12419	20.314	18	100.000
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	M18a	M18a		0	0	926	0	true	false	false	false	19075	31.202	18	100.000
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	M18a	M18a		0	0	975	0	true	false	false	false	46521	76.097	18	100.000
+chrM	12007	G	A	transition		ND4	ND4:W416W	8.89%	M18a	M18a		0	0	990	0	true	false	false	false	3672	6.006	18	100.000
+chrM	12498	C	T	transition		ND5	ND5:F54F	86.67%	M18a	M18a		0	0	4071	0	true	false	false	false	32	0.052	16	88.889
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	M18a	M18a	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	17	94.444
+chrM	13135	G	A	transition	m.13135G>A	ND5	ND5:A267T	8.89%	M18a	M18a	Possible HCM susceptibility	263	0	1055	0	true	true	false	false	579	0.947	15	83.333
+chrM	14182	T	C	transition		ND6	ND6:V164V	60.00%	M18a	M18a		0	0	1128	0	true	false	false	false	1629	2.665	0	0.000
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	M18a	M18a		0	0	1172	0	true	false	false	false	46208	75.585	17	94.444
+chrM	14783	T	C	transition	m.14783T>C	Cytb	Cytb:L13L	17.78%	M18a	M18a	Possible role in high altitude sickness	474	0	1176	0	true	true	false	false	12413	20.305	18	100.000
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	M18a	M18a	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	17	94.444
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	M18a	M18a	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	17	94.444
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	M18a	M18a		0	0	1219	0	true	false	false	false	60299	98.634	17	94.444
+chrM	16223	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M18a	M18a		0	0	287	0	true	false	false	false	23047	37.699	18	100.000
+chrM	16318	A	T	transversion		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M18a	M18a		0	0	381	0	true	false	false	false	516	0.844	16	88.889
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M18a	M18a		0	0	432	0	true	false	false	false	38046	62.234	17	94.444
+

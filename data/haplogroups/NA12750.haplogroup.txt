@@ -1,0 +1,42 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		T2f	T2f1a1		0	0	14	0	true	false	false	false	45908	75.094	117	92.857
+chrM	195	T	C	transition	m.195T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		T2f	T2f1a1	BD-associated / melanoma pts	206	0	54	0	true	true	false	false	11580	18.942	87	69.048
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		T2f	T2f1a1		0	0	87	0	true	false	false	false	58480	95.659	117	92.857
+chrM	709	G	A	transition		12S	rRNA	40.00%	T2f	T2f1a1		0	0	435	0	true	false	false	false	8019	13.117	126	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	T2f	T2f1a1		0	0	437	0	true	false	false	false	60110	98.325	126	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	T2f	T2f1a1		0	0	469	0	true	false	false	false	58266	95.309	126	100.000
+chrM	1888	G	A	transition		16S	rRNA	6.67%	T2f	T2f1a1		0	0	485	0	true	false	false	false	3655	5.979	126	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	T2f	T2f1a1		0	0	508	0	true	false	false	false	47640	77.927	126	100.000
+chrM	4216	T	C	transition	m.4216T>C	ND1	ND1:Y304H	24.44%	T2f	T2f1a1	LHON / Insulin Resistance /possible adaptive high altitude variant / miscarriage	12	0	1280	0	true	true	false	false	6406	10.479	126	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	T2f	T2f1a1		0	0	607	0	true	false	false	false	59837	97.878	126	100.000
+chrM	4917	A	G	transition	m.4917A>G	ND2	ND2:N150D	91.11%	T2f	T2f1a1	LHON / Insulin Resistance / AMD / NRTI-PN	14	0	1908	0	true	true	false	false	3102	5.074	125	99.206
+chrM	5277	T	C	transition		ND2	ND2:F270L	13.33%	T2f	T2f1a1		0	0	3268	0	true	false	false	false	118	0.193	83	65.873
+chrM	5426	T	C	transition		ND2	ND2:H319H	11.11%	T2f	T2f1a1		0	0	1493	0	true	false	false	false	566	0.926	81	64.286
+chrM	6489	C	A	transversion	m.6489C>A	COI	COI:L196I	97.78%	T2f	T2f1a1	CO1 deficiency with epilepsia partialis continua	19	0	3269	0	true	true	false	false	90	0.147	83	65.873
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	T2f	T2f1a1		0	0	700	0	true	false	false	false	48576	79.458	126	100.000
+chrM	8270	C	T	transition		NC7	non-coding		T2f	T2f1a1		0	0	1476	0	true	false	false	false	40	0.065	13	10.317
+chrM	8697	G	A	transition		ATPase6	ATPase6:M57M	80.00%	T2f	T2f1a1		0	0	796	0	true	false	false	false	3028	4.953	125	99.206
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	T2f	T2f1a1		0	0	806	0	true	false	false	false	60394	98.790	126	100.000
+chrM	10463	T	C	transition		R	MitoTIP 4.80%	80.00%	T2f	T2f1a1		0	0	901	0	true	false	false	false	3131	5.122	125	99.206
+chrM	11251	A	G	transition	m.11251A>G	ND4	ND4:L164L	93.33%	T2f	T2f1a1	Reduced risk of PD	397	0	950	0	true	true	false	false	6014	9.837	126	100.000
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	T2f	T2f1a1		0	0	975	0	true	false	false	false	46521	76.097	126	100.000
+chrM	11812	A	G	transition		ND4	ND4:L351L	66.67%	T2f	T2f1a1		0	0	980	0	true	false	false	false	2132	3.487	126	100.000
+chrM	13368	G	A	transition		ND5	ND5:G344G	100.00%	T2f	T2f1a1		0	0	1072	0	true	false	false	false	3177	5.197	125	99.206
+chrM	14020	T	C	transition		ND5	ND5:L562L	46.67%	T2f	T2f1a1		0	0	2024	0	true	false	false	false	197	0.322	1	0.794
+chrM	14233	A	G	transition		ND6	ND6:D147D	22.22%	T2f	T2f1a1		0	0	1133	0	true	false	false	false	2372	3.880	125	99.206
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	T2f	T2f1a1		0	0	1172	0	true	false	false	false	46208	75.585	125	99.206
+chrM	14905	G	A	transition		Cytb	Cytb:M53M	100.00%	T2f	T2f1a1		0	0	1185	0	true	false	false	false	3402	5.565	126	100.000
+chrM	15028	C	A	transversion		Cytb	Cytb:L94L	86.67%	T2f	T2f1a1		0	0	3187	0	true	false	false	false	84	0.137	82	65.079
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	T2f	T2f1a1	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	84	66.667
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	T2f	T2f1a1		0	0	1219	0	true	false	false	false	60299	98.634	126	100.000
+chrM	15452	C	A	transversion		Cytb	Cytb:L236I	42.22%	T2f	T2f1a1		0	0	1227	0	true	false	false	false	6017	9.842	125	99.206
+chrM	15607	A	G	transition		Cytb	Cytb:K287K	100.00%	T2f	T2f1a1		0	0	1237	0	true	false	false	false	3511	5.743	126	100.000
+chrM	15928	G	A	transition	G15928A	ATT<br>T	MitoTIP 20.20%	48.89%	T2f	T2f1a1	Multiple Sclerosis / idiopathic repeat miscarriage / AD protection	0	127	1266	0	true	false	true	false	3195	5.226	123	97.619
+chrM	16126	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		T2f	T2f1a1		0	0	193	0	true	false	false	false	7225	11.818	113	89.683
+chrM	16182	A	C	transversion		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2f	T2f1a1		0	0	239	0	true	false	false	false	3524	5.764	68	53.968
+chrM	16183	A	C	transversion	m.16183A>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2f	T2f1a1	Melanoma patients	296	0	4528	0	true	true	false	false	7770	12.710	80	63.492
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2f	T2f1a1	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	107	84.921
+chrM	16294	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2f	T2f1a1		0	0	360	0	true	false	false	false	5517	9.024	117	92.857
+chrM	16298	T	C	transition	m.16298T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2f	T2f1a1	Protective factor for stroke risk (hg V)	573	0	364	0	true	true	false	false	4151	6.790	76	60.317
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		T2f	T2f1a1		0	0	432	0	true	false	false	false	38046	62.234	117	92.857
+

@@ -1,0 +1,41 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M5a	M5a1b		0	0	14	0	true	false	false	false	45908	75.094	157	98.125
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M5a	M5a1b		0	0	87	0	true	false	false	false	58480	95.659	158	98.750
+chrM	489	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		M5a	M5a1b		0	0	133	0	true	false	false	false	15321	25.061	160	100.000
+chrM	709	G	A	transition		12S	rRNA	40.00%	M5a	M5a1b		0	0	435	0	true	false	false	false	8019	13.117	158	98.750
+chrM	750	A	G	transition		12S	rRNA	97.78%	M5a	M5a1b		0	0	437	0	true	false	false	false	60110	98.325	160	100.000
+chrM	1303	G	A	transition		12S	rRNA	22.22%	M5a	M5a1b		0	0	1901	0	true	false	false	false	78	0.128	46	28.750
+chrM	1438	A	G	transition		12S	rRNA	86.67%	M5a	M5a1b		0	0	469	0	true	false	false	false	58266	95.309	160	100.000
+chrM	1888	G	A	transition		16S	rRNA	6.67%	M5a	M5a1b		0	0	485	0	true	false	false	false	3655	5.979	156	97.500
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	M5a	M5a1b		0	0	508	0	true	false	false	false	47640	77.927	157	98.125
+chrM	3205	C	T	transition		16S	rRNA	31.11%	M5a	M5a1b		0	0	991074	0	true	false	false	false	0	0.000	0	0.000
+chrM	3921	C	T	transition		ND1	ND1:S205S	100.00%	M5a	M5a1b		0	0	2648	0	true	false	false	false	168	0.275	157	98.125
+chrM	3954	C	T	transition		ND1	ND1:A216A	91.11%	M5a	M5a1b		0	0	2649	0	true	false	false	false	51	0.083	46	28.750
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	M5a	M5a1b		0	0	607	0	true	false	false	false	59837	97.878	160	100.000
+chrM	4916	A	G	transition		ND2	ND2:L149L	28.89%	M5a	M5a1b		0	0	2650	0	true	false	false	false	93	0.152	51	31.875
+chrM	6461	A	G	transition		COI	COI:W186W	100.00%	M5a	M5a1b		0	0	2652	0	true	false	false	false	50	0.082	46	28.750
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	M5a	M5a1b		0	0	700	0	true	false	false	false	48576	79.458	160	100.000
+chrM	7999	T	C	transition		COII	COII:V138V	95.56%	M5a	M5a1b		0	0	2376	0	true	false	false	false	268	0.438	0	0.000
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	M5a	M5a1b		0	0	797	0	true	false	false	false	19124	31.282	159	99.375
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	M5a	M5a1b		0	0	806	0	true	false	false	false	60394	98.790	155	96.875
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	M5a	M5a1b		0	0	840	0	true	false	false	false	19089	31.225	160	100.000
+chrM	9833	T	C	transition		COIII	COIII:I209I	97.78%	M5a	M5a1b		0	0	2657	0	true	false	false	false	98	0.160	45	28.125
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	M5a	M5a1b	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	160	100.000
+chrM	10400	C	T	transition		ND3	ND3:T114T	51.11%	M5a	M5a1b		0	0	898	0	true	false	false	false	12419	20.314	159	99.375
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	M5a	M5a1b		0	0	926	0	true	false	false	false	19075	31.202	158	98.750
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	M5a	M5a1b		0	0	975	0	true	false	false	false	46521	76.097	160	100.000
+chrM	12477	T	C	transition	m.12477T>C	ND5	ND5:S47S	97.78%	M5a	M5a1b	Possible HCM susceptibility	261	0	1601	0	true	true	false	false	307	0.502	155	96.875
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	M5a	M5a1b	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	157	98.125
+chrM	14323	G	A	transition		ND6	ND6:N117N	17.78%	M5a	M5a1b		0	0	1537	0	true	false	false	false	341	0.558	157	98.125
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	M5a	M5a1b		0	0	1172	0	true	false	false	false	46208	75.585	160	100.000
+chrM	14783	T	C	transition	m.14783T>C	Cytb	Cytb:L13L	17.78%	M5a	M5a1b	Possible role in high altitude sickness	474	0	1176	0	true	true	false	false	12413	20.305	159	99.375
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	M5a	M5a1b	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	159	99.375
+chrM	15287	T	C	transition	m.15287T>C	Cytb	Cytb:F181L	82.22%	M5a	M5a1b	Possible DEAF helper mut.	217	0	2037	0	true	true	false	false	108	0.177	52	32.500
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	M5a	M5a1b	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	157	98.125
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	M5a	M5a1b		0	0	1219	0	true	false	false	false	60299	98.634	160	100.000
+chrM	15902	A	G	transition	A15902G	T	MitoTIP 7.40%	62.22%	M5a	M5a1b	Hearing loss patient	0	433	4286	0	true	false	true	false	10	0.016	3	1.875
+chrM	16129	G	A	transition	m.16129G>A	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		M5a	M5a1b	Cyclic Vomiting Syndrome with Migraine	300	0	195	0	true	true	false	false	7880	12.890	154	96.250
+chrM	16223	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M5a	M5a1b		0	0	287	0	true	false	false	false	23047	37.699	158	98.750
+chrM	16291	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M5a	M5a1b		0	0	356	0	true	false	false	false	1629	2.665	52	32.500
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M5a	M5a1b		0	0	432	0	true	false	false	false	38046	62.234	138	86.250
+

@@ -1,0 +1,31 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R6b	R6b		0	0	14	0	true	false	false	false	45908	75.094	3	100.000
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R6b	R6b		0	0	36	0	true	false	false	false	15531	25.405	0	0.000
+chrM	195	T	C	transition	m.195T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		R6b	R6b	BD-associated / melanoma pts	206	0	54	0	true	true	false	false	11580	18.942	3	100.000
+chrM	246	T	C	transition		CR:HVS2<br>CR:OH<br>CR:TFX<br>ATT<br>CR:Control Region	non-coding		R6b	R6b		0	0	1450	0	true	false	false	false	136	0.222	3	100.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		R6b	R6b		0	0	87	0	true	false	false	false	58480	95.659	3	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	R6b	R6b		0	0	437	0	true	false	false	false	60110	98.325	3	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	R6b	R6b		0	0	469	0	true	false	false	false	58266	95.309	3	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	R6b	R6b		0	0	508	0	true	false	false	false	47640	77.927	3	100.000
+chrM	3033	T	C	transition		16S<br>SHLP6	rRNA	100.00%	R6b	R6b		0	0	200207	0	true	false	false	false	0	0.000	0	0.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	R6b	R6b		0	0	607	0	true	false	false	false	59837	97.878	3	100.000
+chrM	4991	G	A	transition		ND2	ND2:Q174Q	95.56%	R6b	R6b		0	0	623	0	true	false	false	false	290	0.474	3	100.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	R6b	R6b		0	0	700	0	true	false	false	false	48576	79.458	3	100.000
+chrM	7364	A	G	transition		COI	COI:E487E	8.89%	R6b	R6b		0	0	4005	0	true	false	false	false	94	0.154	3	100.000
+chrM	7984	G	A	transition		COII	COII:L133L	82.22%	R6b	R6b		0	0	2081	0	true	false	false	false	27	0.044	1	33.333
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	R6b	R6b		0	0	806	0	true	false	false	false	60394	98.790	2	66.667
+chrM	9254	A	G	transition		COIII	COIII:W16W	100.00%	R6b	R6b		0	0	2479	0	true	false	false	false	520	0.851	3	100.000
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	R6b	R6b		0	0	975	0	true	false	false	false	46521	76.097	3	100.000
+chrM	11776	T	C	transition		ND4	ND4:S339S	95.56%	R6b	R6b		0	0	3412	0	true	false	false	false	46	0.075	0	0.000
+chrM	12285	T	C	transition		L(CUN)	MitoTIP 1.00%	51.11%	R6b	R6b		0	0	1001	0	true	false	false	false	58	0.095	3	100.000
+chrM	13812	T	C	transition		ND5	ND5:A492A	22.22%	R6b	R6b		0	0	2318	0	true	false	false	false	109	0.178	1	33.333
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	R6b	R6b		0	0	1172	0	true	false	false	false	46208	75.585	3	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	R6b	R6b		0	0	1219	0	true	false	false	false	60299	98.634	3	100.000
+chrM	16179	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R6b	R6b		0	0	234	0	true	false	false	false	449	0.734	3	100.000
+chrM	16227	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R6b	R6b		0	0	289	0	true	false	false	false	232	0.379	3	100.000
+chrM	16245	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R6b	R6b		0	0	306	0	true	false	false	false	226	0.370	3	100.000
+chrM	16266	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R6b	R6b		0	0	334	0	true	false	false	false	941	1.539	2	66.667
+chrM	16278	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R6b	R6b		0	0	347	0	true	false	false	false	5999	9.813	3	100.000
+chrM	16362	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R6b	R6b		0	0	410	0	true	false	false	false	10234	16.740	3	100.000
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R6b	R6b		0	0	432	0	true	false	false	false	38046	62.234	2	66.667
+

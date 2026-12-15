@@ -1,0 +1,31 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		F1d	F1d		0	0	14	0	true	false	false	false	45908	75.094	78	100.000
+chrM	146	T	C	transition	m.146T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		F1d	F1d	Absence of Endometriosis	355	0	33	0	true	true	false	false	11524	18.850	69	88.462
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		F1d	F1d		0	0	87	0	true	false	false	false	58480	95.659	78	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	F1d	F1d		0	0	437	0	true	false	false	false	60110	98.325	78	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	F1d	F1d		0	0	469	0	true	false	false	false	58266	95.309	78	100.000
+chrM	1734	C	T	transition		16S<br>SHLP3	rRNA	53.33%	F1d	F1d		0	0	2458	0	true	false	false	false	99	0.162	77	98.718
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	F1d	F1d		0	0	508	0	true	false	false	false	47640	77.927	78	100.000
+chrM	3970	C	T	transition		ND1	ND1:L222L	80.00%	F1d	F1d		0	0	562	0	true	false	false	false	2171	3.551	78	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	F1d	F1d		0	0	607	0	true	false	false	false	59837	97.878	78	100.000
+chrM	5628	T	C	transition	T5628C	A	MitoTIP 78.90%	95.56%	F1d	F1d	CPEO / DEAF enhancer / gout / tic disorder	0	58	3945	0	true	false	true	false	130	0.213	77	98.718
+chrM	6392	T	C	transition		COI	COI:N163N	100.00%	F1d	F1d		0	0	1398	0	true	false	false	false	2106	3.445	78	100.000
+chrM	6962	G	A	transition	m.6962G>A	COI	COI:L353L	100.00%	F1d	F1d	Possible helper variant for 15927A	321	0	698	0	true	true	false	false	1447	2.367	78	100.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	F1d	F1d		0	0	700	0	true	false	false	false	48576	79.458	78	100.000
+chrM	7738	T	C	transition		COII	COII:T51T	88.89%	F1d	F1d		0	0	2459	0	true	false	false	false	108	0.177	78	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	F1d	F1d		0	0	806	0	true	false	false	false	60394	98.790	78	100.000
+chrM	10192	C	T	transition		ND3	ND3:S45F	17.78%	F1d	F1d		0	0	882	0	true	false	false	false	106	0.173	4	5.128
+chrM	10310	G	A	transition		ND3	ND3:L84L	66.67%	F1d	F1d		0	0	889	0	true	false	false	false	2099	3.433	77	98.718
+chrM	10609	T	C	transition	m.10609T>C	ND4L	ND4L:M47T	37.78%	F1d	F1d	Type 2 diabetes patients with underlying 3243G / LHON patient with 10663C	522	0	912	0	true	true	false	false	1432	2.342	78	100.000
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	F1d	F1d		0	0	975	0	true	false	false	false	46521	76.097	78	100.000
+chrM	12406	G	A	transition		ND5	ND5:V24I	6.67%	F1d	F1d		0	0	1013	0	true	false	false	false	1614	2.640	78	100.000
+chrM	12696	T	C	transition		ND5	ND5:Y120Y	91.11%	F1d	F1d		0	0	1030	0	true	false	false	false	184	0.301	1	1.282
+chrM	12882	C	T	transition		ND5	ND5:F182F	77.78%	F1d	F1d		0	0	1042	0	true	false	false	false	1366	2.234	78	100.000
+chrM	13928	G	C	transversion		ND5	ND5:S531T	11.11%	F1d	F1d		0	0	1109	0	true	false	false	false	2815	4.605	78	100.000
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	F1d	F1d		0	0	1172	0	true	false	false	false	46208	75.585	76	97.436
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	F1d	F1d		0	0	1219	0	true	false	false	false	60299	98.634	77	98.718
+chrM	15402	C	T	transition		Cytb	Cytb:T219I	15.56%	F1d	F1d		0	0	2461	0	true	false	false	false	85	0.139	76	97.436
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		F1d	F1d	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	72	92.308
+chrM	16304	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		F1d	F1d		0	0	370	0	true	false	false	false	4594	7.515	78	100.000
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		F1d	F1d		0	0	432	0	true	false	false	false	38046	62.234	75	96.154
+

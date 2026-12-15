@@ -1,0 +1,35 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R30a	R30a1b		0	0	14	0	true	false	false	false	45908	75.094	52	100.000
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R30a	R30a1b		0	0	36	0	true	false	false	false	15531	25.405	7	13.462
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		R30a	R30a1b		0	0	87	0	true	false	false	false	58480	95.659	51	98.077
+chrM	750	A	G	transition		12S	rRNA	97.78%	R30a	R30a1b		0	0	437	0	true	false	false	false	60110	98.325	51	98.077
+chrM	1438	A	G	transition		12S	rRNA	86.67%	R30a	R30a1b		0	0	469	0	true	false	false	false	58266	95.309	52	100.000
+chrM	2056	G	A	transition		16S	rRNA	8.89%	R30a	R30a1b		0	0	3775	0	true	false	false	false	103	0.168	49	94.231
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	R30a	R30a1b		0	0	508	0	true	false	false	false	47640	77.927	52	100.000
+chrM	3316	G	A	transition	m.3316G>A	ND1	ND1:A4T	4.44%	R30a	R30a1b	Diabetes / LHON / PEO / vascular dementia	2	0	2047	0	true	true	false	false	574	0.939	52	100.000
+chrM	4225	A	G	transition		ND1	ND1:M307V	26.67%	R30a	R30a1b		0	0	2246	0	true	false	false	false	160	0.262	6	11.538
+chrM	4232	T	C	transition		ND1	ND1:I309T	80.00%	R30a	R30a1b		0	0	3453	0	true	false	false	false	984	1.610	49	94.231
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	R30a	R30a1b		0	0	607	0	true	false	false	false	59837	97.878	52	100.000
+chrM	5442	T	C	transition		ND2	ND2:F325L	17.78%	R30a	R30a1b		0	0	642	0	true	false	false	false	2588	4.233	51	98.077
+chrM	6764	G	A	transition		COI	COI:V287V	100.00%	R30a	R30a1b		0	0	4444	0	true	false	false	false	52	0.085	52	100.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	R30a	R30a1b		0	0	700	0	true	false	false	false	48576	79.458	52	100.000
+chrM	7274	C	T	transition		COI	COI:G457G	100.00%	R30a	R30a1b		0	0	713	0	true	false	false	false	1124	1.839	3	5.769
+chrM	8584	G	A	transition		ATPase6	ATPase6:A20T	17.78%	R30a	R30a1b		0	0	790	0	true	false	false	false	3419	5.593	52	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	R30a	R30a1b		0	0	806	0	true	false	false	false	60394	98.790	51	98.077
+chrM	9156	A	G	transition		ATPase6	ATPase6:Q210Q	100.00%	R30a	R30a1b		0	0	4310	0	true	false	false	false	145	0.237	50	96.154
+chrM	9242	A	G	transition		COIII	COIII:K12K	20.00%	R30a	R30a1b		0	0	3280	0	true	false	false	false	222	0.363	50	96.154
+chrM	9966	G	A	transition	m.9966G>A	COIII	COIII:V254I	82.22%	R30a	R30a1b	LHON possible helper variant	352	0	864	0	true	true	false	false	401	0.656	3	5.769
+chrM	11047	C	A	transversion		ND4	ND4:L96L	28.89%	R30a	R30a1b		0	0	4481	0	true	false	false	false	63	0.103	52	100.000
+chrM	11506	T	C	transition		ND4	ND4:I249I	48.89%	R30a	R30a1b		0	0	1288	0	true	false	false	false	48	0.079	3	5.769
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	R30a	R30a1b		0	0	975	0	true	false	false	false	46521	76.097	52	100.000
+chrM	12714	T	C	transition		ND5	ND5:I126I	80.00%	R30a	R30a1b		0	0	3729	0	true	false	false	false	206	0.337	51	98.077
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	R30a	R30a1b		0	0	1172	0	true	false	false	false	46208	75.585	52	100.000
+chrM	14896	C	T	transition		Cytb	Cytb:F50F	97.78%	R30a	R30a1b		0	0	180976	0	true	false	false	false	1	0.002	0	0.000
+chrM	15055	T	C	transition		Cytb	Cytb:Y103Y	100.00%	R30a	R30a1b		0	0	3814	0	true	false	false	false	89	0.146	52	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	R30a	R30a1b		0	0	1219	0	true	false	false	false	60299	98.634	51	98.077
+chrM	16126	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		R30a	R30a1b		0	0	193	0	true	false	false	false	7225	11.818	3	5.769
+chrM	16181	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R30a	R30a1b		0	0	236	0	true	false	false	false	79	0.129	3	5.769
+chrM	16209	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R30a	R30a1b		0	0	271	0	true	false	false	false	1499	2.452	6	11.538
+chrM	16362	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R30a	R30a1b		0	0	410	0	true	false	false	false	10234	16.740	4	7.692
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R30a	R30a1b		0	0	432	0	true	false	false	false	38046	62.234	46	88.462
+

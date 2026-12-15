@@ -1,0 +1,39 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R	R+16189		0	0	14	0	true	false	false	false	45908	75.094	88	100.000
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R	R+16189		0	0	36	0	true	false	false	false	15531	25.405	16	18.182
+chrM	183	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R	R+16189		0	0	1386	0	true	false	false	false	368	0.602	11	12.500
+chrM	244	A	G	transition		CR:HVS2<br>CR:OH<br>CR:TFX<br>ATT<br>CR:Control Region	non-coding		R	R+16189		0	0	2173	0	true	false	false	false	77	0.126	8	9.091
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		R	R+16189		0	0	87	0	true	false	false	false	58480	95.659	87	98.864
+chrM	310	T	C	transition	m.310T>C	CR:HVS2<br>CR:OH<br>CR:CSB2<br>ATT<br>CR:Control Region	non-coding		R	R+16189	Possible protective factor for normal tension glaucoma	447	0	105	0	true	true	false	false	24473	40.032	28	31.818
+chrM	374	A	G	transition		CR:OH<br>CR:mt4H<br>ATT<br>CR:Control Region	non-coding		R	R+16189		0	0	118	0	true	false	false	false	62	0.101	9	10.227
+chrM	750	A	G	transition		12S	rRNA	97.78%	R	R+16189		0	0	437	0	true	false	false	false	60110	98.325	88	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	R	R+16189		0	0	469	0	true	false	false	false	58266	95.309	88	100.000
+chrM	2361	G	A	transition	G2361A	16S	rRNA	2.22%	R	R+16189	Possibly LVNC-associated	0	203	2162	0	true	false	true	false	147	0.240	10	11.364
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	R	R+16189		0	0	508	0	true	false	false	false	47640	77.927	87	98.864
+chrM	3948	A	G	transition		ND1	ND1:E214E	100.00%	R	R+16189		0	0	3451	0	true	false	false	false	45	0.074	8	9.091
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	R	R+16189		0	0	607	0	true	false	false	false	59837	97.878	88	100.000
+chrM	4961	A	G	transition		ND2	ND2:A164A	8.89%	R	R+16189		0	0	621	0	true	false	false	false	19	0.031	9	10.227
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	R	R+16189		0	0	700	0	true	false	false	false	48576	79.458	87	98.864
+chrM	7389	T	C	transition		COI	COI:Y496H	22.22%	R	R+16189		0	0	2247	0	true	false	false	false	1091	1.785	8	9.091
+chrM	8027	G	A	transition		COII	COII:A148T	22.22%	R	R+16189		0	0	749	0	true	false	false	false	1994	3.262	9	10.227
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	R	R+16189		0	0	806	0	true	false	false	false	60394	98.790	88	100.000
+chrM	11527	C	T	transition	m.11527C>T	ND4	ND4:H256H	28.89%	R	R+16189	ND4 mutation set found in a Multiple Sclerosis patient	453	0	5044	0	true	true	false	false	25	0.041	8	9.091
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	R	R+16189		0	0	975	0	true	false	false	false	46521	76.097	87	98.864
+chrM	12975	A	G	transition		ND5	ND5:L213L	95.56%	R	R+16189		0	0	5610	0	true	false	false	false	50	0.082	10	11.364
+chrM	13896	T	C	transition		ND5	ND5:F520F	53.33%	R	R+16189		0	0	132752	0	true	false	false	false	32	0.052	9	10.227
+chrM	14319	T	C	transition	m.14319T>C	ND6	ND6:N119D	40.00%	R	R+16189	PD, early onset	256	0	4149	0	true	true	false	false	80	0.131	8	9.091
+chrM	14440	A	G	transition		ND6	ND6:Y78Y	93.33%	R	R+16189		0	0	5204	0	true	false	false	false	52	0.085	8	9.091
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	R	R+16189		0	0	1172	0	true	false	false	false	46208	75.585	88	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	R	R+16189		0	0	1219	0	true	false	false	false	60299	98.634	86	97.727
+chrM	15748	T	C	transition		Cytb	Cytb:I334I	26.67%	R	R+16189		0	0	1246	0	true	false	false	false	45	0.074	8	9.091
+chrM	15928	G	A	transition	G15928A	ATT<br>T	MitoTIP 20.20%	48.89%	R	R+16189	Multiple Sclerosis / idiopathic repeat miscarriage / AD protection	0	127	1266	0	true	false	true	false	3195	5.226	8	9.091
+chrM	16092	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:TAS2	non-coding		R	R+16189		0	0	178	0	true	false	false	false	890	1.456	3	3.409
+chrM	16182	A	C	transversion		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R	R+16189		0	0	239	0	true	false	false	false	3524	5.764	42	47.727
+chrM	16183	A	C	transversion	m.16183A>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R	R+16189	Melanoma patients	296	0	4528	0	true	true	false	false	7770	12.710	47	53.409
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R	R+16189	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	61	69.318
+chrM	16217	T	C	transition	m.16217T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R	R+16189	Endometriosis	353	0	278	0	true	true	false	false	4240	6.936	60	68.182
+chrM	16274	G	A	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R	R+16189		0	0	343	0	true	false	false	false	1373	2.246	11	12.500
+chrM	16289	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R	R+16189		0	0	354	0	true	false	false	false	122	0.200	11	12.500
+chrM	16301	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R	R+16189		0	0	367	0	true	false	false	false	369	0.604	9	10.227
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R	R+16189		0	0	432	0	true	false	false	false	38046	62.234	56	63.636
+

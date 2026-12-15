@@ -1,0 +1,71 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	14	0	true	false	false	false	45908	75.094	20	90.909
+chrM	146	T	C	transition	m.146T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a	Absence of Endometriosis	355	0	33	0	true	true	false	false	11524	18.850	15	68.182
+chrM	150	C	T	transition	m.150C>T	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a	Longevity / Cervical Carcinoma / HPV infection risk	166	0	34	0	true	true	false	false	7922	12.958	16	72.727
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	36	0	true	false	false	false	15531	25.405	16	72.727
+chrM	182	C	T	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	40	0	true	false	false	false	1529	2.501	18	81.818
+chrM	183	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	1386	0	true	false	false	false	368	0.602	1	4.545
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		L2e	L2e1a		0	0	87	0	true	false	false	false	58480	95.659	20	90.909
+chrM	479	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		L2e	L2e1a		0	0	4591	0	true	false	false	false	38	0.062	20	90.909
+chrM	719	G	A	transition		12S	rRNA	60.00%	L2e	L2e1a		0	0	4542	0	true	false	false	false	551	0.901	22	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	L2e	L2e1a		0	0	437	0	true	false	false	false	60110	98.325	22	100.000
+chrM	769	G	A	transition		12S	rRNA	15.56%	L2e	L2e1a		0	0	439	0	true	false	false	false	4368	7.145	22	100.000
+chrM	954	C	T	transition		12S	rRNA	33.33%	L2e	L2e1a		0	0	2031	0	true	false	false	false	22	0.036	11	50.000
+chrM	1018	G	A	transition		12S	rRNA	8.89%	L2e	L2e1a		0	0	450	0	true	false	false	false	4409	7.212	22	100.000
+chrM	1211	G	A	transition		12S	rRNA	40.00%	L2e	L2e1a		0	0	2791	0	true	false	false	false	80	0.131	22	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	L2e	L2e1a		0	0	469	0	true	false	false	false	58266	95.309	22	100.000
+chrM	2416	T	C	transition		16S	rRNA	24.44%	L2e	L2e1a		0	0	2227	0	true	false	false	false	1788	2.925	22	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	L2e	L2e1a		0	0	508	0	true	false	false	false	47640	77.927	22	100.000
+chrM	3537	A	G	transition		ND1	ND1:L77L	88.89%	L2e	L2e1a		0	0	549	0	true	false	false	false	626	1.024	22	100.000
+chrM	3594	C	T	transition		ND1	ND1:V96V	20.00%	L2e	L2e1a		0	0	1345	0	true	false	false	false	4205	6.878	22	100.000
+chrM	4104	A	G	transition		ND1	ND1:L266L	95.56%	L2e	L2e1a		0	0	1489	0	true	false	false	false	4183	6.842	22	100.000
+chrM	4562	A	G	transition		ND2	ND2:V31V	24.44%	L2e	L2e1a		0	0	2767	0	true	false	false	false	161	0.263	22	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	L2e	L2e1a		0	0	607	0	true	false	false	false	59837	97.878	22	100.000
+chrM	5069	A	T	transversion		ND2	ND2:M200I	33.33%	L2e	L2e1a		0	0	4564	0	true	false	false	false	22	0.036	22	100.000
+chrM	6014	T	C	transition		COI	COI:I37I	100.00%	L2e	L2e1a		0	0	4767	0	true	false	false	false	25	0.041	22	100.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	L2e	L2e1a		0	0	700	0	true	false	false	false	48576	79.458	22	100.000
+chrM	7256	C	T	transition		COI	COI:N451N	100.00%	L2e	L2e1a		0	0	712	0	true	false	false	false	4228	6.916	22	100.000
+chrM	7521	G	A	transition		D	MitoTIP 0.50%	33.33%	L2e	L2e1a		0	0	721	0	true	false	false	false	4419	7.228	22	100.000
+chrM	8206	G	A	transition		COII	COII:M207M	100.00%	L2e	L2e1a		0	0	758	0	true	false	false	false	1552	2.539	21	95.455
+chrM	8383	T	C	transition		ATPase8	ATPase8:T6T	84.44%	L2e	L2e1a		0	0	2484	0	true	false	false	false	167	0.273	22	100.000
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	L2e	L2e1a		0	0	797	0	true	false	false	false	19124	31.282	22	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	L2e	L2e1a		0	0	806	0	true	false	false	false	60394	98.790	22	100.000
+chrM	8994	G	A	transition		ATPase6	ATPase6:L156L	97.78%	L2e	L2e1a		0	0	814	0	true	false	false	false	1028	1.682	8	36.364
+chrM	9221	A	G	transition		COIII	COIII:S5S	15.56%	L2e	L2e1a		0	0	827	0	true	false	false	false	1500	2.454	22	100.000
+chrM	9377	A	G	transition		COIII	COIII:W57W	100.00%	L2e	L2e1a		0	0	835	0	true	false	false	false	511	0.836	22	100.000
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	L2e	L2e1a		0	0	840	0	true	false	false	false	19089	31.225	22	100.000
+chrM	9971	C	T	transition		COIII	COIII:S255S	97.78%	L2e	L2e1a		0	0	2679	0	true	false	false	false	24	0.039	22	100.000
+chrM	10115	T	C	transition		ND3	ND3:I19I	24.44%	L2e	L2e1a		0	0	874	0	true	false	false	false	1499	2.452	22	100.000
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	L2e	L2e1a	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	22	100.000
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	L2e	L2e1a		0	0	926	0	true	false	false	false	19075	31.202	22	100.000
+chrM	11149	G	A	transition		ND4	ND4:L130L	97.78%	L2e	L2e1a		0	0	942	0	true	false	false	false	91	0.149	8	36.364
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	L2e	L2e1a		0	0	975	0	true	false	false	false	46521	76.097	22	100.000
+chrM	11935	T	C	transition		ND4	ND4:T392T	88.89%	L2e	L2e1a		0	0	1598	0	true	false	false	false	133	0.218	22	100.000
+chrM	12189	T	C	transition		H	MitoTIP 4.00%	46.67%	L2e	L2e1a		0	0	1884	0	true	false	false	false	63	0.103	22	100.000
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	L2e	L2e1a	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	22	100.000
+chrM	13023	C	T	transition		ND5	ND5:L229L	95.56%	L2e	L2e1a		0	0	2572	0	true	false	false	false	3	0.005	0	0.000
+chrM	13194	G	A	transition		ND5	ND5:L286L	97.78%	L2e	L2e1a		0	0	1060	0	true	false	false	false	264	0.432	8	36.364
+chrM	13590	G	A	transition	m.13590G>A	ND5	ND5:L418L	68.89%	L2e	L2e1a	Possible protective factor for high altitude sickness	475	0	1079	0	true	true	false	false	3328	5.444	22	100.000
+chrM	13650	C	T	transition		ND5	ND5:P438P	51.11%	L2e	L2e1a		0	0	1084	0	true	false	false	false	4218	6.900	22	100.000
+chrM	13708	G	A	transition	m.13708G>A	ND5	ND5:A458T	33.33%	L2e	L2e1a	LHON / Increased MS risk / higher freq in PD-ADS	48	0	1290	0	true	true	false	false	4560	7.459	22	100.000
+chrM	14299	T	C	transition		ND6	ND6:M125M	22.22%	L2e	L2e1a		0	0	1137	0	true	false	false	false	48	0.079	22	100.000
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	L2e	L2e1a		0	0	1172	0	true	false	false	false	46208	75.585	22	100.000
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	L2e	L2e1a	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	22	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	L2e	L2e1a		0	0	1219	0	true	false	false	false	60299	98.634	22	100.000
+chrM	15697	T	C	transition		Cytb	Cytb:F317F	95.56%	L2e	L2e1a		0	0	2861	0	true	false	false	false	111	0.182	22	100.000
+chrM	15734	G	A	transition		Cytb	Cytb:A330T	77.78%	L2e	L2e1a		0	0	2879	0	true	false	false	false	211	0.345	21	95.455
+chrM	15889	T	C	transition		T	Cytb:TERM381?<br>T:1?		L2e	L2e1a		0	0	1425	0	true	false	false	false	48	0.079	22	100.000
+chrM	16111	C	A	transversion		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		L2e	L2e1a		0	0	1770	0	true	false	false	false	75	0.123	19	86.364
+chrM	16145	G	A	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	207	0	true	false	false	false	1714	2.804	20	90.909
+chrM	16184	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	244	0	true	false	false	false	443	0.725	20	90.909
+chrM	16212	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	272	0	true	false	false	false	208	0.340	0	0.000
+chrM	16223	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	287	0	true	false	false	false	23047	37.699	20	90.909
+chrM	16239	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	299	0	true	false	false	false	565	0.924	20	90.909
+chrM	16278	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	347	0	true	false	false	false	5999	9.813	20	90.909
+chrM	16292	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	357	0	true	false	false	false	1547	2.531	17	77.273
+chrM	16355	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	404	0	true	false	false	false	858	1.403	20	90.909
+chrM	16390	G	A	transition	m.16390G>A	ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a	POAG - potential for association	317	0	417	0	true	true	false	false	3297	5.393	20	90.909
+chrM	16399	A	G	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	421	0	true	false	false	false	1622	2.653	19	86.364
+chrM	16400	C	T	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	422	0	true	false	false	false	180	0.294	19	86.364
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L2e	L2e1a		0	0	432	0	true	false	false	false	38046	62.234	20	90.909
+

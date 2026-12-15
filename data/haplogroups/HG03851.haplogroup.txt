@@ -1,0 +1,34 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R7	R7		0	0	14	0	true	false	false	false	45908	75.094	3	100.000
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R7	R7		0	0	36	0	true	false	false	false	15531	25.405	3	100.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		R7	R7		0	0	87	0	true	false	false	false	58480	95.659	3	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	R7	R7		0	0	437	0	true	false	false	false	60110	98.325	3	100.000
+chrM	994	A	G	transition		12S	rRNA	75.56%	R7	R7		0	0	130220	0	true	false	false	false	3	0.005	1	33.333
+chrM	1438	A	G	transition		12S	rRNA	86.67%	R7	R7		0	0	469	0	true	false	false	false	58266	95.309	3	100.000
+chrM	1442	G	A	transition		12S	rRNA	24.44%	R7	R7		0	0	3206	0	true	false	false	false	364	0.595	1	33.333
+chrM	1676	A	G	transition		16S	rRNA	55.56%	R7	R7		0	0	130289	0	true	false	false	false	16	0.026	1	33.333
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	R7	R7		0	0	508	0	true	false	false	false	47640	77.927	3	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	R7	R7		0	0	607	0	true	false	false	false	59837	97.878	3	100.000
+chrM	6413	T	C	transition		COI	COI:N170N	100.00%	R7	R7		0	0	680	0	true	false	false	false	351	0.574	1	33.333
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	R7	R7		0	0	700	0	true	false	false	false	48576	79.458	3	100.000
+chrM	8167	T	C	transition		COII	COII:G194G	100.00%	R7	R7		0	0	1437	0	true	false	false	false	133	0.218	1	33.333
+chrM	8572	G	A	transition	m.8572G>A	ATPase8<br>ATPase6	ATPase8:*69Term<br>ATPase6:G16S		R7	R7	Spinocerebellar ataxia	539	0	3197	0	true	true	false	false	214	0.350	1	33.333
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	R7	R7		0	0	806	0	true	false	false	false	60394	98.790	3	100.000
+chrM	9051	A	G	transition		ATPase6	ATPase6:G175G	91.11%	R7	R7		0	0	4467	0	true	false	false	false	32	0.052	1	33.333
+chrM	9110	T	C	transition		ATPase6	ATPase6:I195T	71.11%	R7	R7		0	0	4470	0	true	false	false	false	77	0.126	1	33.333
+chrM	10256	T	C	transition		ND3	ND3:D66D	97.78%	R7	R7		0	0	4068	0	true	false	false	false	82	0.134	1	33.333
+chrM	11464	C	A	transversion		ND4	ND4:L235L	97.78%	R7	R7		0	0	142143	0	true	false	false	false	2	0.003	1	33.333
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	R7	R7		0	0	975	0	true	false	false	false	46521	76.097	3	100.000
+chrM	12435	C	A	transversion		ND5	ND5:P33P	82.22%	R7	R7		0	0	170861	0	true	false	false	false	1	0.002	1	33.333
+chrM	13105	A	G	transition		ND5	ND5:I257V	44.44%	R7	R7		0	0	1053	0	true	false	false	false	4105	6.715	2	66.667
+chrM	14131	C	T	transition		ND5	ND5:L599L	53.33%	R7	R7		0	0	4507	0	true	false	false	false	21	0.034	1	33.333
+chrM	14233	A	G	transition		ND6	ND6:D147D	22.22%	R7	R7		0	0	1133	0	true	false	false	false	2372	3.880	1	33.333
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	R7	R7		0	0	1172	0	true	false	false	false	46208	75.585	3	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	R7	R7		0	0	1219	0	true	false	false	false	60299	98.634	3	100.000
+chrM	15924	A	G	transition	A15924G	T	MitoTIP 22.70%	71.11%	R7	R7	LIMM	0	98	1264	0	true	false	true	false	2140	3.501	1	33.333
+chrM	16187	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R7	R7		0	0	250	0	true	false	false	false	2612	4.273	1	33.333
+chrM	16241	A	T	transversion		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R7	R7		0	0	5658	0	true	false	false	false	7	0.011	1	33.333
+chrM	16319	G	A	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R7	R7		0	0	382	0	true	false	false	false	3553	5.812	3	100.000
+chrM	16342	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		R7	R7		0	0	394	0	true	false	false	false	240	0.393	1	33.333
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		R7	R7		0	0	432	0	true	false	false	false	38046	62.234	2	66.667
+

@@ -1,0 +1,17 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	72	T	C	transition	m.72T>C	CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		HV0b	HV0b	Protective factor for stroke risk (hg V)	571	0	12	0	true	true	false	false	1123	1.837	14	100.000
+chrM	93	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		HV0b	HV0b		0	0	16	0	true	false	false	false	1835	3.002	3	21.429
+chrM	195	T	C	transition	m.195T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		HV0b	HV0b	BD-associated / melanoma pts	206	0	54	0	true	true	false	false	11580	18.942	14	100.000
+chrM	198	C	T	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		HV0b	HV0b		0	0	57	0	true	false	false	false	1387	2.269	14	100.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		HV0b	HV0b		0	0	87	0	true	false	false	false	58480	95.659	14	100.000
+chrM	518	C	T	transition		CR:Control Region<br>CR:HVS3	non-coding		HV0b	HV0b		0	0	130125	0	true	false	false	false	12	0.020	3	21.429
+chrM	750	A	G	transition		12S	rRNA	97.78%	HV0b	HV0b		0	0	437	0	true	false	false	false	60110	98.325	14	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	HV0b	HV0b		0	0	469	0	true	false	false	false	58266	95.309	14	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	HV0b	HV0b		0	0	508	0	true	false	false	false	47640	77.927	14	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	HV0b	HV0b		0	0	607	0	true	false	false	false	59837	97.878	14	100.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	HV0b	HV0b		0	0	700	0	true	false	false	false	48576	79.458	14	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	HV0b	HV0b		0	0	806	0	true	false	false	false	60394	98.790	14	100.000
+chrM	14582	A	G	transition	m.14582A>G	ND6	ND6:V31A	33.33%	HV0b	HV0b	LHON synergistic combo 14258A + 14582G	350	0	1163	0	true	true	false	false	355	0.581	3	21.429
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	HV0b	HV0b		0	0	1219	0	true	false	false	false	60299	98.634	14	100.000
+chrM	16298	T	C	transition	m.16298T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		HV0b	HV0b	Protective factor for stroke risk (hg V)	573	0	364	0	true	true	false	false	4151	6.790	14	100.000
+

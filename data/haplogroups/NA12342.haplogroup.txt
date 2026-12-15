@@ -1,0 +1,39 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		I5a	I5a2		0	0	14	0	true	false	false	false	45908	75.094	71	98.611
+chrM	199	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		I5a	I5a2		0	0	58	0	true	false	false	false	3478	5.689	71	98.611
+chrM	204	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		I5a	I5a2		0	0	62	0	true	false	false	false	3744	6.124	63	87.500
+chrM	250	T	C	transition		CR:HVS2<br>CR:OH<br>CR:TFX<br>ATT<br>CR:Control Region	non-coding		I5a	I5a2		0	0	84	0	true	false	false	false	935	1.529	71	98.611
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		I5a	I5a2		0	0	87	0	true	false	false	false	58480	95.659	71	98.611
+chrM	750	A	G	transition		12S	rRNA	97.78%	I5a	I5a2		0	0	437	0	true	false	false	false	60110	98.325	72	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	I5a	I5a2		0	0	469	0	true	false	false	false	58266	95.309	72	100.000
+chrM	1664	G	A	transition		V	MitoTIP 0.00%	17.78%	I5a	I5a2		0	0	475	0	true	false	false	false	166	0.272	1	1.389
+chrM	1719	G	A	transition		16S<br>SHLP3	rRNA	4.44%	I5a	I5a2		0	0	477	0	true	false	false	false	2990	4.891	72	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	I5a	I5a2		0	0	508	0	true	false	false	false	47640	77.927	72	100.000
+chrM	3615	A	G	transition		ND1	ND1:L103L	95.56%	I5a	I5a2		0	0	3111	0	true	false	false	false	55	0.090	35	48.611
+chrM	4529	A	T	transversion		ND2	ND2:T20T	53.33%	I5a	I5a2		0	0	589	0	true	false	false	false	955	1.562	72	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	I5a	I5a2		0	0	607	0	true	false	false	false	59837	97.878	72	100.000
+chrM	5074	T	C	transition		ND2	ND2:I202T	44.44%	I5a	I5a2		0	0	2009	0	true	false	false	false	95	0.155	72	100.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	I5a	I5a2		0	0	700	0	true	false	false	false	48576	79.458	71	98.611
+chrM	8251	G	A	transition		COII	COII:G222G	20.00%	I5a	I5a2		0	0	761	0	true	false	false	false	3484	5.699	72	100.000
+chrM	8742	A	G	transition		ATPase6	ATPase6:L72L	93.33%	I5a	I5a2		0	0	131622	0	true	false	false	false	42	0.069	35	48.611
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	I5a	I5a2		0	0	806	0	true	false	false	false	60394	98.790	61	84.722
+chrM	10034	T	C	transition		G	MitoTIP 6.70%	57.78%	I5a	I5a2		0	0	867	0	true	false	false	false	991	1.621	71	98.611
+chrM	10098	G	A	transition		ND3	ND3:A14T	60.00%	I5a	I5a2		0	0	131973	0	true	false	false	false	0	0.000	0	0.000
+chrM	10238	T	C	transition		ND3	ND3:I60I	100.00%	I5a	I5a2		0	0	887	0	true	false	false	false	3480	5.692	71	98.611
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	I5a	I5a2	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	71	98.611
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	I5a	I5a2		0	0	975	0	true	false	false	false	46521	76.097	71	98.611
+chrM	12501	G	A	transition		ND5	ND5:M55M	15.56%	I5a	I5a2		0	0	1018	0	true	false	false	false	1591	2.602	71	98.611
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	I5a	I5a2	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	71	98.611
+chrM	13780	A	G	transition		ND5	ND5:I482V	11.11%	I5a	I5a2		0	0	1096	0	true	false	false	false	1142	1.868	70	97.222
+chrM	14233	A	G	transition		ND6	ND6:D147D	22.22%	I5a	I5a2		0	0	1133	0	true	false	false	false	2372	3.880	70	97.222
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	I5a	I5a2		0	0	1172	0	true	false	false	false	46208	75.585	72	100.000
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	I5a	I5a2	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	72	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	I5a	I5a2		0	0	1219	0	true	false	false	false	60299	98.634	72	100.000
+chrM	15924	A	G	transition	A15924G	T	MitoTIP 22.70%	71.11%	I5a	I5a2	LIMM	0	98	1264	0	true	false	true	false	2140	3.501	72	100.000
+chrM	16129	G	A	transition	m.16129G>A	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		I5a	I5a2	Cyclic Vomiting Syndrome with Migraine	300	0	195	0	true	true	false	false	7880	12.890	70	97.222
+chrM	16148	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		I5a	I5a2		0	0	211	0	true	false	false	false	1767	2.890	71	98.611
+chrM	16223	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		I5a	I5a2		0	0	287	0	true	false	false	false	23047	37.699	68	94.444
+chrM	16289	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		I5a	I5a2		0	0	354	0	true	false	false	false	122	0.200	0	0.000
+chrM	16391	G	A	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		I5a	I5a2		0	0	418	0	true	false	false	false	1008	1.649	68	94.444
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		I5a	I5a2		0	0	432	0	true	false	false	false	38046	62.234	68	94.444
+

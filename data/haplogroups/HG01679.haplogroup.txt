@@ -1,0 +1,19 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	93	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		H5a	H5a3a1		0	0	16	0	true	false	false	false	1835	3.002	22	4.453
+chrM	195	T	C	transition	m.195T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		H5a	H5a3a1	BD-associated / melanoma pts	206	0	54	0	true	true	false	false	11580	18.942	8	1.619
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		H5a	H5a3a1		0	0	87	0	true	false	false	false	58480	95.659	471	95.344
+chrM	456	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		H5a	H5a3a1		0	0	127	0	true	false	false	false	1518	2.483	476	96.356
+chrM	513	G	A	transition		CR:Control Region<br>CR:HVS3	non-coding		H5a	H5a3a1		0	0	141	0	true	false	false	false	626	1.024	37	7.490
+chrM	750	A	G	transition		12S	rRNA	97.78%	H5a	H5a3a1		0	0	437	0	true	false	false	false	60110	98.325	492	99.595
+chrM	1438	A	G	transition		12S	rRNA	86.67%	H5a	H5a3a1		0	0	469	0	true	false	false	false	58266	95.309	492	99.595
+chrM	4336	T	C	transition	T4336C	Q	MitoTIP 37.30%	42.22%	H5a	H5a3a1	ADPD / Hearing Loss & Migraine / autism spectrum / intellectual disability	0	50	1858	0	true	false	true	false	535	0.875	489	98.988
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	H5a	H5a3a1		0	0	607	0	true	false	false	false	59837	97.878	492	99.595
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	H5a	H5a3a1		0	0	806	0	true	false	false	false	60394	98.790	493	99.798
+chrM	9123	G	A	transition		ATPase6	ATPase6:L199L	100.00%	H5a	H5a3a1		0	0	818	0	true	false	false	false	2672	4.371	15	3.036
+chrM	10915	T	C	transition		ND4	ND4:C52C	6.67%	H5a	H5a3a1		0	0	929	0	true	false	false	false	2248	3.677	27	5.466
+chrM	14971	T	C	transition		Cytb	Cytb:Y75Y	97.78%	H5a	H5a3a1		0	0	2531	0	true	false	false	false	167	0.273	0	0.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	H5a	H5a3a1		0	0	1219	0	true	false	false	false	60299	98.634	492	99.595
+chrM	15884	G	A	transition		Cytb	Cytb:A380T	6.67%	H5a	H5a3a1		0	0	1259	0	true	false	false	false	494	0.808	36	7.287
+chrM	16304	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		H5a	H5a3a1		0	0	370	0	true	false	false	false	4594	7.515	469	94.939
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		H5a	H5a3a1		0	0	432	0	true	false	false	false	38046	62.234	48	9.717
+

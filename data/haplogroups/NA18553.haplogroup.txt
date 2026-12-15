@@ -1,0 +1,44 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		N10a	N10a		0	0	14	0	true	false	false	false	45908	75.094	17	100.000
+chrM	185	G	A	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		N10a	N10a		0	0	43	0	true	false	false	false	2445	3.999	17	100.000
+chrM	189	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		N10a	N10a		0	0	48	0	true	false	false	false	3124	5.110	17	100.000
+chrM	195	T	C	transition	m.195T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		N10a	N10a	BD-associated / melanoma pts	206	0	54	0	true	true	false	false	11580	18.942	2	11.765
+chrM	234	A	G	transition		CR:HVS2<br>CR:OH<br>CR:CSB1<br>CR:TFX<br>ATT<br>CR:Control Region	non-coding		N10a	N10a		0	0	75	0	true	false	false	false	340	0.556	2	11.765
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		N10a	N10a		0	0	87	0	true	false	false	false	58480	95.659	17	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	N10a	N10a		0	0	469	0	true	false	false	false	58266	95.309	17	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	N10a	N10a		0	0	508	0	true	false	false	false	47640	77.927	17	100.000
+chrM	3543	C	T	transition		ND1	ND1:L79L	93.33%	N10a	N10a		0	0	4330	0	true	false	false	false	23	0.038	17	100.000
+chrM	3861	A	G	transition		ND1	ND1:W185W	100.00%	N10a	N10a		0	0	4686	0	true	false	false	false	112	0.183	2	11.765
+chrM	3873	A	G	transition		ND1	ND1:T189T	97.78%	N10a	N10a		0	0	4687	0	true	false	false	false	37	0.061	17	100.000
+chrM	4562	A	G	transition		ND2	ND2:V31V	24.44%	N10a	N10a		0	0	2767	0	true	false	false	false	161	0.263	17	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	N10a	N10a		0	0	607	0	true	false	false	false	59837	97.878	17	100.000
+chrM	5581	A	G	transition		NC3	non-coding		N10a	N10a		0	0	2256	0	true	false	false	false	277	0.453	17	100.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	N10a	N10a		0	0	700	0	true	false	false	false	48576	79.458	17	100.000
+chrM	7853	G	A	transition		COII	COII:V90I	13.33%	N10a	N10a		0	0	739	0	true	false	false	false	1098	1.796	17	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	N10a	N10a		0	0	806	0	true	false	false	false	60394	98.790	17	100.000
+chrM	8994	G	A	transition		ATPase6	ATPase6:L156L	97.78%	N10a	N10a		0	0	814	0	true	false	false	false	1028	1.682	1	5.882
+chrM	9248	C	T	transition		COIII	COIII:S14S	100.00%	N10a	N10a		0	0	4937	0	true	false	false	false	25	0.041	2	11.765
+chrM	9861	T	C	transition	m.9861T>C	COIII	COIII:F219L	42.22%	N10a	N10a	AD	155	0	3580	0	true	true	false	false	127	0.208	2	11.765
+chrM	10373	G	A	transition		ND3	ND3:E105E	100.00%	N10a	N10a		0	0	895	0	true	false	false	false	634	1.037	17	100.000
+chrM	11318	T	C	transition		ND4	ND4:S187P	17.78%	N10a	N10a		0	0	5032	0	true	false	false	false	7	0.011	2	11.765
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	N10a	N10a		0	0	975	0	true	false	false	false	46521	76.097	17	100.000
+chrM	12136	T	C	transition		ND4	ND4:S459S	11.11%	N10a	N10a		0	0	3506	0	true	false	false	false	84	0.137	17	100.000
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	N10a	N10a	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	17	100.000
+chrM	13194	G	A	transition		ND5	ND5:L286L	97.78%	N10a	N10a		0	0	1060	0	true	false	false	false	264	0.432	2	11.765
+chrM	13434	A	G	transition		ND5	ND5:M366M	68.89%	N10a	N10a		0	0	1533	0	true	false	false	false	198	0.324	17	100.000
+chrM	13928	G	C	transversion		ND5	ND5:S531T	11.11%	N10a	N10a		0	0	1109	0	true	false	false	false	2815	4.605	17	100.000
+chrM	14158	C	T	transition		ND6	ND6:R172R	95.56%	N10a	N10a		0	0	3968	0	true	false	false	false	7	0.011	0	0.000
+chrM	14392	C	T	transition		ND6	ND6:V94V	28.89%	N10a	N10a		0	0	5197	0	true	false	false	false	16	0.026	2	11.765
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	N10a	N10a		0	0	1172	0	true	false	false	false	46208	75.585	17	100.000
+chrM	14953	C	T	transition		Cytb	Cytb:I69I	95.56%	N10a	N10a		0	0	4322	0	true	false	false	false	110	0.180	17	100.000
+chrM	15211	C	T	transition		Cytb	Cytb:Y155Y	100.00%	N10a	N10a		0	0	5239	0	true	false	false	false	92	0.150	16	94.118
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	N10a	N10a		0	0	1219	0	true	false	false	false	60299	98.634	17	100.000
+chrM	16111	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		N10a	N10a		0	0	188	0	true	false	false	false	1692	2.768	1	5.882
+chrM	16172	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS	non-coding		N10a	N10a		0	0	229	0	true	false	false	false	4453	7.284	17	100.000
+chrM	16183	A	C	transversion	m.16183A>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		N10a	N10a	Melanoma patients	296	0	4528	0	true	true	false	false	7770	12.710	16	94.118
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		N10a	N10a	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	15	88.235
+chrM	16223	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		N10a	N10a		0	0	287	0	true	false	false	false	23047	37.699	17	100.000
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		N10a	N10a		0	0	376	0	true	false	false	false	11703	19.143	1	5.882
+chrM	16362	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		N10a	N10a		0	0	410	0	true	false	false	false	10234	16.740	17	100.000
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		N10a	N10a		0	0	432	0	true	false	false	false	38046	62.234	5	29.412
+

@@ -1,0 +1,62 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L4b	L4b1a		0	0	14	0	true	false	false	false	45908	75.094	88	96.703
+chrM	150	C	T	transition	m.150C>T	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L4b	L4b1a	Longevity / Cervical Carcinoma / HPV infection risk	166	0	34	0	true	true	false	false	7922	12.958	32	35.165
+chrM	199	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		L4b	L4b1a		0	0	58	0	true	false	false	false	3478	5.689	15	16.484
+chrM	204	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		L4b	L4b1a		0	0	62	0	true	false	false	false	3744	6.124	13	14.286
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		L4b	L4b1a		0	0	87	0	true	false	false	false	58480	95.659	88	96.703
+chrM	513	G	A	transition		CR:Control Region<br>CR:HVS3	non-coding		L4b	L4b1a		0	0	141	0	true	false	false	false	626	1.024	12	13.187
+chrM	709	G	A	transition		12S	rRNA	40.00%	L4b	L4b1a		0	0	435	0	true	false	false	false	8019	13.117	32	35.165
+chrM	750	A	G	transition		12S	rRNA	97.78%	L4b	L4b1a		0	0	437	0	true	false	false	false	60110	98.325	90	98.901
+chrM	769	G	A	transition		12S	rRNA	15.56%	L4b	L4b1a		0	0	439	0	true	false	false	false	4368	7.145	89	97.802
+chrM	789	T	A	transversion		12S	rRNA	91.11%	L4b	L4b1a		0	0	130189	0	true	false	false	false	11	0.018	10	10.989
+chrM	1018	G	A	transition		12S	rRNA	8.89%	L4b	L4b1a		0	0	450	0	true	false	false	false	4409	7.212	90	98.901
+chrM	1438	A	G	transition		12S	rRNA	86.67%	L4b	L4b1a		0	0	469	0	true	false	false	false	58266	95.309	86	94.505
+chrM	1804	A	G	transition		16S<br>SHLP3	rRNA	22.22%	L4b	L4b1a		0	0	4400	0	true	false	false	false	23	0.038	13	14.286
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	L4b	L4b1a		0	0	508	0	true	false	false	false	47640	77.927	90	98.901
+chrM	3010	G	A	transition	G3010A	16S<br>SHLP6	rRNA	20.00%	L4b	L4b1a	Cyclic Vomiting Syndrome with Migraine / high altitude adaptation	0	266	514	0	true	false	true	false	9387	15.355	15	16.484
+chrM	3505	A	G	transition		ND1	ND1:T67A	24.44%	L4b	L4b1a		0	0	1343	0	true	false	false	false	839	1.372	15	16.484
+chrM	3849	G	A	transition		ND1	ND1:L181L	88.89%	L4b	L4b1a		0	0	2473	0	true	false	false	false	221	0.362	1	1.099
+chrM	3918	G	A	transition		ND1	ND1:E204E	100.00%	L4b	L4b1a		0	0	3093	0	true	false	false	false	511	0.836	91	100.000
+chrM	4017	C	T	transition		ND1	ND1:L237L	68.89%	L4b	L4b1a		0	0	4696	0	true	false	false	false	77	0.126	15	16.484
+chrM	4029	C	A	transversion		ND1	ND1:I241M	31.11%	L4b	L4b1a		0	0	5327	0	true	false	false	false	18	0.029	15	16.484
+chrM	4216	T	C	transition	m.4216T>C	ND1	ND1:Y304H	24.44%	L4b	L4b1a	LHON / Insulin Resistance /possible adaptive high altitude variant / miscarriage	12	0	1280	0	true	true	false	false	6406	10.479	15	16.484
+chrM	4232	T	C	transition		ND1	ND1:I309T	80.00%	L4b	L4b1a		0	0	3453	0	true	false	false	false	984	1.610	16	17.582
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	L4b	L4b1a		0	0	607	0	true	false	false	false	59837	97.878	90	98.901
+chrM	4977	T	C	transition		ND2	ND2:L170L	100.00%	L4b	L4b1a		0	0	2253	0	true	false	false	false	1141	1.866	21	23.077
+chrM	5460	G	A	transition	m.5460G>A	ND2	ND2:A331T	4.44%	L4b	L4b1a	AD / PD / LHON	16	0	644	0	true	true	false	false	4082	6.677	21	23.077
+chrM	5942	A	G	transition		COI	COI:K13K	100.00%	L4b	L4b1a		0	0	991764	0	true	false	false	false	1	0.002	1	1.099
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	L4b	L4b1a		0	0	700	0	true	false	false	false	48576	79.458	90	98.901
+chrM	7624	T	C	transition		COII	COII:T13T	77.78%	L4b	L4b1a		0	0	2902	0	true	false	false	false	49	0.080	14	15.385
+chrM	8614	T	C	transition		ATPase6	ATPase6:L30L	84.44%	L4b	L4b1a		0	0	1734	0	true	false	false	false	204	0.334	15	16.484
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	L4b	L4b1a		0	0	797	0	true	false	false	false	19124	31.282	89	97.802
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	L4b	L4b1a		0	0	806	0	true	false	false	false	60394	98.790	90	98.901
+chrM	8974	C	G	transversion		ATPase6	ATPase6:L150V	22.22%	L4b	L4b1a		0	0	5361	0	true	false	false	false	15	0.025	15	16.484
+chrM	9248	C	T	transition		COIII	COIII:S14S	100.00%	L4b	L4b1a		0	0	4937	0	true	false	false	false	25	0.041	15	16.484
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	L4b	L4b1a		0	0	840	0	true	false	false	false	19089	31.225	90	98.901
+chrM	9986	G	A	transition		COIII	COIII:G260G	100.00%	L4b	L4b1a		0	0	4305	0	true	false	false	false	113	0.185	15	16.484
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	L4b	L4b1a	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	89	97.802
+chrM	10813	C	T	transition		ND4	ND4:S18S	88.89%	L4b	L4b1a		0	0	5010	0	true	false	false	false	24	0.039	21	23.077
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	L4b	L4b1a		0	0	926	0	true	false	false	false	19075	31.202	90	98.901
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	L4b	L4b1a		0	0	975	0	true	false	false	false	46521	76.097	89	97.802
+chrM	12351	T	C	transition		ND5	ND5:T5T	33.33%	L4b	L4b1a		0	0	4273	0	true	false	false	false	44	0.072	1	1.099
+chrM	12661	A	T	transversion		ND5	ND5:N109Y	8.89%	L4b	L4b1a		0	0	5382	0	true	false	false	false	14	0.023	13	14.286
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	L4b	L4b1a	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	89	97.802
+chrM	13497	A	G	transition		ND5	ND5:T387T	75.56%	L4b	L4b1a		0	0	5144	0	true	false	false	false	17	0.028	15	16.484
+chrM	13992	C	T	transition		ND5	ND5:L552L	93.33%	L4b	L4b1a		0	0	5169	0	true	false	false	false	24	0.039	1	1.099
+chrM	14016	G	A	transition		ND5	ND5:K560K	55.56%	L4b	L4b1a		0	0	1116	0	true	false	false	false	199	0.326	20	21.978
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	L4b	L4b1a		0	0	1172	0	true	false	false	false	46208	75.585	90	98.901
+chrM	14905	G	A	transition		Cytb	Cytb:M53M	100.00%	L4b	L4b1a		0	0	1185	0	true	false	false	false	3402	5.565	15	16.484
+chrM	14935	T	C	transition		Cytb	Cytb:F63F	100.00%	L4b	L4b1a		0	0	3519	0	true	false	false	false	53	0.087	12	13.187
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	L4b	L4b1a	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	90	98.901
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	L4b	L4b1a		0	0	1219	0	true	false	false	false	60299	98.634	90	98.901
+chrM	15344	T	C	transition		Cytb	Cytb:L200L	100.00%	L4b	L4b1a		0	0	3883	0	true	false	false	false	24	0.039	11	12.088
+chrM	16179	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L4b	L4b1a		0	0	234	0	true	false	false	false	449	0.734	14	15.385
+chrM	16186	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L4b	L4b1a		0	0	249	0	true	false	false	false	859	1.405	0	0.000
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L4b	L4b1a	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	20	21.978
+chrM	16223	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L4b	L4b1a		0	0	287	0	true	false	false	false	23047	37.699	88	96.703
+chrM	16239	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L4b	L4b1a		0	0	299	0	true	false	false	false	565	0.924	15	16.484
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L4b	L4b1a		0	0	376	0	true	false	false	false	11703	19.143	87	95.604
+chrM	16320	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L4b	L4b1a		0	0	385	0	true	false	false	false	1587	2.596	15	16.484
+chrM	16362	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L4b	L4b1a		0	0	410	0	true	false	false	false	10234	16.740	87	95.604
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L4b	L4b1a		0	0	432	0	true	false	false	false	38046	62.234	58	63.736
+

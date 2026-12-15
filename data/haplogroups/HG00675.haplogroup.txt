@@ -1,0 +1,31 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		F2a	F2a1		0	0	14	0	true	false	false	false	45908	75.094	71	100.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		F2a	F2a1		0	0	87	0	true	false	false	false	58480	95.659	71	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	F2a	F2a1		0	0	437	0	true	false	false	false	60110	98.325	71	100.000
+chrM	1005	T	C	transition	T1005C	12S	rRNA	57.78%	F2a	F2a1	DEAF	0	120	1390	0	true	false	true	false	272	0.445	70	98.592
+chrM	1438	A	G	transition		12S	rRNA	86.67%	F2a	F2a1		0	0	469	0	true	false	false	false	58266	95.309	67	94.366
+chrM	1824	T	C	transition		16S	rRNA	15.56%	F2a	F2a1		0	0	1392	0	true	false	false	false	215	0.352	70	98.592
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	F2a	F2a1		0	0	508	0	true	false	false	false	47640	77.927	71	100.000
+chrM	3970	C	T	transition		ND1	ND1:L222L	80.00%	F2a	F2a1		0	0	562	0	true	false	false	false	2171	3.551	71	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	F2a	F2a1		0	0	607	0	true	false	false	false	59837	97.878	71	100.000
+chrM	6392	T	C	transition		COI	COI:N163N	100.00%	F2a	F2a1		0	0	1398	0	true	false	false	false	2106	3.445	70	98.592
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	F2a	F2a1		0	0	700	0	true	false	false	false	48576	79.458	71	100.000
+chrM	7828	A	G	transition		COII	COII:L81L	100.00%	F2a	F2a1		0	0	738	0	true	false	false	false	342	0.559	71	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	F2a	F2a1		0	0	806	0	true	false	false	false	60394	98.790	71	100.000
+chrM	10310	G	A	transition		ND3	ND3:L84L	66.67%	F2a	F2a1		0	0	889	0	true	false	false	false	2099	3.433	71	100.000
+chrM	10535	T	C	transition		ND4L	ND4L:Y22Y	86.67%	F2a	F2a1		0	0	1408	0	true	false	false	false	217	0.355	71	100.000
+chrM	10586	G	A	transition		ND4L	ND4L:S39S	91.11%	F2a	F2a1		0	0	907	0	true	false	false	false	977	1.598	71	100.000
+chrM	10810	T	C	transition		ND4	ND4:L17L	66.67%	F2a	F2a1		0	0	2077	0	true	false	false	false	2775	4.539	34	47.887
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	F2a	F2a1		0	0	975	0	true	false	false	false	46521	76.097	71	100.000
+chrM	12338	T	C	transition	m.12338T>C	ND5	ND5:M1T	71.11%	F2a	F2a1	DEAF1555 increased penetrance / LHON / MIDD	179	0	1413	0	true	true	false	false	201	0.329	71	100.000
+chrM	13708	G	A	transition	m.13708G>A	ND5	ND5:A458T	33.33%	F2a	F2a1	LHON / Increased MS risk / higher freq in PD-ADS	48	0	1290	0	true	true	false	false	4560	7.459	71	100.000
+chrM	13928	G	C	transversion		ND5	ND5:S531T	11.11%	F2a	F2a1		0	0	1109	0	true	false	false	false	2815	4.605	71	100.000
+chrM	14100	C	T	transition		ND5	ND5:F588F	88.89%	F2a	F2a1		0	0	132798	0	true	false	false	false	16	0.026	11	15.493
+chrM	14560	G	A	transition		ND6	ND6:V38V	64.44%	F2a	F2a1		0	0	1156	0	true	false	false	false	1269	2.076	15	21.127
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	F2a	F2a1		0	0	1172	0	true	false	false	false	46208	75.585	71	100.000
+chrM	14905	G	A	transition		Cytb	Cytb:M53M	100.00%	F2a	F2a1		0	0	1185	0	true	false	false	false	3402	5.565	0	0.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	F2a	F2a1		0	0	1219	0	true	false	false	false	60299	98.634	71	100.000
+chrM	16203	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:mt5	non-coding		F2a	F2a1		0	0	267	0	true	false	false	false	103	0.168	71	100.000
+chrM	16304	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		F2a	F2a1		0	0	370	0	true	false	false	false	4594	7.515	69	97.183
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		F2a	F2a1		0	0	432	0	true	false	false	false	38046	62.234	67	94.366
+

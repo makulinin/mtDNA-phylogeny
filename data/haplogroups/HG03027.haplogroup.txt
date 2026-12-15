@@ -1,0 +1,37 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L3e	L3e2a3		0	0	14	0	true	false	false	false	45908	75.094	949	97.134
+chrM	150	C	T	transition	m.150C>T	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		L3e	L3e2a3	Longevity / Cervical Carcinoma / HPV infection risk	166	0	34	0	true	true	false	false	7922	12.958	944	96.622
+chrM	195	T	C	transition	m.195T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		L3e	L3e2a3	BD-associated / melanoma pts	206	0	54	0	true	true	false	false	11580	18.942	528	54.043
+chrM	200	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		L3e	L3e2a3		0	0	59	0	true	false	false	false	1731	2.831	357	36.540
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		L3e	L3e2a3		0	0	87	0	true	false	false	false	58480	95.659	952	97.441
+chrM	750	A	G	transition		12S	rRNA	97.78%	L3e	L3e2a3		0	0	437	0	true	false	false	false	60110	98.325	676	69.191
+chrM	1438	A	G	transition		12S	rRNA	86.67%	L3e	L3e2a3		0	0	469	0	true	false	false	false	58266	95.309	966	98.874
+chrM	2352	T	C	transition	T2352C	16S	rRNA	8.89%	L3e	L3e2a3	Possibly LVNC-associated	0	202	500	0	true	false	true	false	1612	2.637	976	99.898
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	L3e	L3e2a3		0	0	508	0	true	false	false	false	47640	77.927	977	100.000
+chrM	3338	T	C	transition		ND1	ND1:V11A	24.44%	L3e	L3e2a3		0	0	528	0	true	false	false	false	126	0.206	0	0.000
+chrM	4562	A	G	transition		ND2	ND2:V31V	24.44%	L3e	L3e2a3		0	0	2767	0	true	false	false	false	161	0.263	4	0.409
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	L3e	L3e2a3		0	0	607	0	true	false	false	false	59837	97.878	977	100.000
+chrM	4823	T	C	transition		ND2	ND2:V118V	97.78%	L3e	L3e2a3		0	0	2591	0	true	false	false	false	292	0.478	71	7.267
+chrM	5102	A	G	transition		ND2	ND2:L211L	40.00%	L3e	L3e2a3		0	0	3698	0	true	false	false	false	6	0.010	2	0.205
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	L3e	L3e2a3		0	0	700	0	true	false	false	false	48576	79.458	975	99.795
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	L3e	L3e2a3		0	0	797	0	true	false	false	false	19124	31.282	973	99.591
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	L3e	L3e2a3		0	0	806	0	true	false	false	false	60394	98.790	972	99.488
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	L3e	L3e2a3		0	0	840	0	true	false	false	false	19089	31.225	974	99.693
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	L3e	L3e2a3	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	853	87.308
+chrM	10819	A	G	transition		ND4	ND4:K20K	28.89%	L3e	L3e2a3		0	0	923	0	true	false	false	false	1238	2.025	971	99.386
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	L3e	L3e2a3		0	0	926	0	true	false	false	false	19075	31.202	976	99.898
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	L3e	L3e2a3		0	0	975	0	true	false	false	false	46521	76.097	976	99.898
+chrM	12414	T	C	transition		ND5	ND5:P26P	26.67%	L3e	L3e2a3		0	0	1654	0	true	false	false	false	818	1.338	2	0.205
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	L3e	L3e2a3	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	977	100.000
+chrM	13105	A	G	transition		ND5	ND5:I257V	44.44%	L3e	L3e2a3		0	0	1053	0	true	false	false	false	4105	6.715	69	7.062
+chrM	14212	T	C	transition		ND6	ND6:V154V	53.33%	L3e	L3e2a3		0	0	1132	0	true	false	false	false	1075	1.758	974	99.693
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	L3e	L3e2a3		0	0	1172	0	true	false	false	false	46208	75.585	976	99.898
+chrM	14869	G	A	transition		Cytb	Cytb:L41L	100.00%	L3e	L3e2a3		0	0	3421	0	true	false	false	false	175	0.286	68	6.960
+chrM	14905	G	A	transition		Cytb	Cytb:M53M	100.00%	L3e	L3e2a3		0	0	1185	0	true	false	false	false	3402	5.565	250	25.589
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	L3e	L3e2a3	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	975	99.795
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	L3e	L3e2a3		0	0	1219	0	true	false	false	false	60299	98.634	976	99.898
+chrM	16192	C	T	transition	m.16192C>T	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L3e	L3e2a3	Melanoma patients	297	0	257	0	true	true	false	false	2669	4.366	7	0.716
+chrM	16223	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L3e	L3e2a3		0	0	287	0	true	false	false	false	23047	37.699	916	93.756
+chrM	16255	G	A	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L3e	L3e2a3		0	0	315	0	true	false	false	false	220	0.360	1	0.102
+chrM	16320	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		L3e	L3e2a3		0	0	385	0	true	false	false	false	1587	2.596	242	24.770
+

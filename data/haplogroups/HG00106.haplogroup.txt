@@ -1,0 +1,35 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		J2b	J2b1a		0	0	14	0	true	false	false	false	45908	75.094	374	99.204
+chrM	146	T	C	transition	m.146T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		J2b	J2b1a	Absence of Endometriosis	355	0	33	0	true	true	false	false	11524	18.850	4	1.061
+chrM	150	C	T	transition	m.150C>T	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		J2b	J2b1a	Longevity / Cervical Carcinoma / HPV infection risk	166	0	34	0	true	true	false	false	7922	12.958	371	98.408
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		J2b	J2b1a		0	0	36	0	true	false	false	false	15531	25.405	360	95.491
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		J2b	J2b1a		0	0	87	0	true	false	false	false	58480	95.659	372	98.674
+chrM	295	C	T	transition		CR:HVS2<br>CR:OH<br>CR:TFY<br>ATT<br>CR:Control Region	non-coding		J2b	J2b1a		0	0	96	0	true	false	false	false	3018	4.937	369	97.878
+chrM	489	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		J2b	J2b1a		0	0	133	0	true	false	false	false	15321	25.061	374	99.204
+chrM	750	A	G	transition		12S	rRNA	97.78%	J2b	J2b1a		0	0	437	0	true	false	false	false	60110	98.325	375	99.469
+chrM	1438	A	G	transition		12S	rRNA	86.67%	J2b	J2b1a		0	0	469	0	true	false	false	false	58266	95.309	375	99.469
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	J2b	J2b1a		0	0	508	0	true	false	false	false	47640	77.927	374	99.204
+chrM	4216	T	C	transition	m.4216T>C	ND1	ND1:Y304H	24.44%	J2b	J2b1a	LHON / Insulin Resistance /possible adaptive high altitude variant / miscarriage	12	0	1280	0	true	true	false	false	6406	10.479	375	99.469
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	J2b	J2b1a		0	0	607	0	true	false	false	false	59837	97.878	374	99.204
+chrM	5633	C	T	transition		A	MitoTIP 6.30%	64.44%	J2b	J2b1a		0	0	656	0	true	false	false	false	375	0.613	374	99.204
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	J2b	J2b1a		0	0	700	0	true	false	false	false	48576	79.458	374	99.204
+chrM	7476	C	T	transition		S(UCN)	MitoTIP 0.20%	57.78%	J2b	J2b1a		0	0	720	0	true	false	false	false	805	1.317	374	99.204
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	J2b	J2b1a		0	0	806	0	true	false	false	false	60394	98.790	375	99.469
+chrM	10172	G	A	transition		ND3	ND3:E38E	100.00%	J2b	J2b1a		0	0	879	0	true	false	false	false	476	0.779	370	98.143
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	J2b	J2b1a	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	374	99.204
+chrM	11084	A	G	transition	m.11084A>G	ND4	ND4:T109A	86.67%	J2b	J2b1a	AD, PD  MELAS	39	0	938	0	true	true	false	false	224	0.366	6	1.592
+chrM	11251	A	G	transition	m.11251A>G	ND4	ND4:L164L	93.33%	J2b	J2b1a	Reduced risk of PD	397	0	950	0	true	true	false	false	6014	9.837	375	99.469
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	J2b	J2b1a		0	0	975	0	true	false	false	false	46521	76.097	375	99.469
+chrM	12612	A	G	transition		ND5	ND5:V92V	66.67%	J2b	J2b1a		0	0	1021	0	true	false	false	false	3227	5.279	375	99.469
+chrM	13708	G	A	transition	m.13708G>A	ND5	ND5:A458T	33.33%	J2b	J2b1a	LHON / Increased MS risk / higher freq in PD-ADS	48	0	1290	0	true	true	false	false	4560	7.459	374	99.204
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	J2b	J2b1a		0	0	1172	0	true	false	false	false	46208	75.585	375	99.469
+chrM	15257	G	A	transition	m.15257G>A	Cytb	Cytb:D171N	95.56%	J2b	J2b1a	LHON	68	0	1292	0	true	true	false	false	934	1.528	374	99.204
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	J2b	J2b1a		0	0	1219	0	true	false	false	false	60299	98.634	375	99.469
+chrM	15452	C	A	transversion		Cytb	Cytb:L236I	42.22%	J2b	J2b1a		0	0	1227	0	true	false	false	false	6017	9.842	374	99.204
+chrM	15812	G	A	transition	m.15812G>A	Cytb	Cytb:V356M	24.44%	J2b	J2b1a	LHON	75	0	1294	0	true	true	false	false	513	0.839	373	98.939
+chrM	16069	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1	non-coding		J2b	J2b1a		0	0	168	0	true	false	false	false	3144	5.143	374	99.204
+chrM	16126	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		J2b	J2b1a		0	0	193	0	true	false	false	false	7225	11.818	368	97.613
+chrM	16193	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		J2b	J2b1a		0	0	259	0	true	false	false	false	740	1.210	367	97.347
+chrM	16278	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		J2b	J2b1a		0	0	347	0	true	false	false	false	5999	9.813	288	76.393
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		J2b	J2b1a		0	0	432	0	true	false	false	false	38046	62.234	51	13.528
+

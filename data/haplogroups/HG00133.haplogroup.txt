@@ -1,0 +1,18 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	196	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		H26a	H26a1a1		0	0	55	0	true	false	false	false	111	0.182	13	23.636
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		H26a	H26a1a1		0	0	87	0	true	false	false	false	58480	95.659	54	98.182
+chrM	750	A	G	transition		12S	rRNA	97.78%	H26a	H26a1a1		0	0	437	0	true	false	false	false	60110	98.325	55	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	H26a	H26a1a1		0	0	469	0	true	false	false	false	58266	95.309	55	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	H26a	H26a1a1		0	0	607	0	true	false	false	false	59837	97.878	55	100.000
+chrM	8412	T	C	transition	m.8412T>C	ATPase8	ATPase8:M16T	73.33%	H26a	H26a1a1	Possible LHON helper mutation	405	0	3668	0	true	true	false	false	20	0.033	0	0.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	H26a	H26a1a1		0	0	806	0	true	false	false	false	60394	98.790	55	100.000
+chrM	9545	A	G	transition		COIII	COIII:G113G	100.00%	H26a	H26a1a1		0	0	841	0	true	false	false	false	2796	4.574	55	100.000
+chrM	9909	T	C	transition		COIII	COIII:F235L	100.00%	H26a	H26a1a1		0	0	131926	0	true	false	false	false	16	0.026	0	0.000
+chrM	11152	T	C	transition		ND4	ND4:A131A	6.67%	H26a	H26a1a1		0	0	3720	0	true	false	false	false	145	0.237	55	100.000
+chrM	12651	G	A	transition		ND5	ND5:L105L	37.78%	H26a	H26a1a1		0	0	3727	0	true	false	false	false	171	0.280	14	25.455
+chrM	13500	T	C	transition		ND5	ND5:G388G	100.00%	H26a	H26a1a1		0	0	1534	0	true	false	false	false	1132	1.852	49	89.091
+chrM	14013	A	G	transition		ND5	ND5:E559E	95.56%	H26a	H26a1a1		0	0	3924	0	true	false	false	false	30	0.049	0	0.000
+chrM	14203	A	G	transition		ND6	ND6:G157G	91.11%	H26a	H26a1a1		0	0	3238	0	true	false	false	false	355	0.581	15	27.273
+chrM	15110	G	A	transition		Cytb	Cytb:A122T	26.67%	H26a	H26a1a1		0	0	1202	0	true	false	false	false	532	0.870	0	0.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	H26a	H26a1a1		0	0	1219	0	true	false	false	false	60299	98.634	55	100.000
+

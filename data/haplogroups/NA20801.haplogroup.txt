@@ -1,0 +1,20 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		HV1b	HV1b2		0	0	87	0	true	false	false	false	58480	95.659	51	96.226
+chrM	750	A	G	transition		12S	rRNA	97.78%	HV1b	HV1b2		0	0	437	0	true	false	false	false	60110	98.325	53	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	HV1b	HV1b2		0	0	469	0	true	false	false	false	58266	95.309	53	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	HV1b	HV1b2		0	0	508	0	true	false	false	false	47640	77.927	53	100.000
+chrM	3398	T	C	transition	m.3398T>C	ND1	ND1:M31T	91.11%	HV1b	HV1b2	DMDF+HCM / GDM / possibly LVNC cardiomyopathy-associated	195	0	535	0	true	true	false	false	269	0.440	2	3.774
+chrM	3547	A	G	transition		ND1	ND1:I81V	24.44%	HV1b	HV1b2		0	0	1906	0	true	false	false	false	1138	1.861	18	33.962
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	HV1b	HV1b2		0	0	607	0	true	false	false	false	59837	97.878	53	100.000
+chrM	6023	G	A	transition		COI	COI:E40E	100.00%	HV1b	HV1b2		0	0	670	0	true	false	false	false	458	0.749	18	33.962
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	HV1b	HV1b2		0	0	700	0	true	false	false	false	48576	79.458	53	100.000
+chrM	7353	A	G	transition		COI	COI:M484V	22.22%	HV1b	HV1b2		0	0	4829	0	true	false	false	false	22	0.036	1	1.887
+chrM	8014	A	T	transversion		COII	COII:V143V	91.11%	HV1b	HV1b2		0	0	2777	0	true	false	false	false	144	0.236	53	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	HV1b	HV1b2		0	0	806	0	true	false	false	false	60394	98.790	53	100.000
+chrM	12696	T	C	transition		ND5	ND5:Y120Y	91.11%	HV1b	HV1b2		0	0	1030	0	true	false	false	false	184	0.301	53	100.000
+chrM	13368	G	A	transition		ND5	ND5:G344G	100.00%	HV1b	HV1b2		0	0	1072	0	true	false	false	false	3177	5.197	1	1.887
+chrM	15218	A	G	transition	m.15218A>G	Cytb	Cytb:T158A	80.00%	HV1b	HV1b2	Possible LHON modulator	486	0	1209	0	true	true	false	false	1097	1.794	53	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	HV1b	HV1b2		0	0	1219	0	true	false	false	false	60299	98.634	53	100.000
+chrM	16067	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1	non-coding		HV1b	HV1b2		0	0	167	0	true	false	false	false	197	0.322	51	96.226
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		HV1b	HV1b2		0	0	432	0	true	false	false	false	38046	62.234	20	37.736
+

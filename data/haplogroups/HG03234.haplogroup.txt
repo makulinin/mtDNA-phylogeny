@@ -1,0 +1,41 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M52a	M52a		0	0	14	0	true	false	false	false	45908	75.094	29	100.000
+chrM	146	T	C	transition	m.146T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M52a	M52a	Absence of Endometriosis	355	0	33	0	true	true	false	false	11524	18.850	1	3.448
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M52a	M52a		0	0	87	0	true	false	false	false	58480	95.659	28	96.552
+chrM	489	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		M52a	M52a		0	0	133	0	true	false	false	false	15321	25.061	26	89.655
+chrM	750	A	G	transition		12S	rRNA	97.78%	M52a	M52a		0	0	437	0	true	false	false	false	60110	98.325	29	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	M52a	M52a		0	0	469	0	true	false	false	false	58266	95.309	29	100.000
+chrM	1462	G	T	transversion		12S	rRNA	28.89%	M52a	M52a		0	0	4389	0	true	false	false	false	43	0.070	23	79.310
+chrM	1598	G	A	transition		12S	rRNA	15.56%	M52a	M52a		0	0	473	0	true	false	false	false	662	1.083	25	86.207
+chrM	1719	G	A	transition		16S<br>SHLP3	rRNA	4.44%	M52a	M52a		0	0	477	0	true	false	false	false	2990	4.891	2	6.897
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	M52a	M52a		0	0	508	0	true	false	false	false	47640	77.927	27	93.103
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	M52a	M52a		0	0	607	0	true	false	false	false	59837	97.878	29	100.000
+chrM	5181	A	G	transition		ND2	ND2:T238A	22.22%	M52a	M52a		0	0	4748	0	true	false	false	false	21	0.034	1	3.448
+chrM	5460	G	A	transition	m.5460G>A	ND2	ND2:A331T	4.44%	M52a	M52a	AD / PD / LHON	16	0	644	0	true	true	false	false	4082	6.677	28	96.552
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	M52a	M52a		0	0	700	0	true	false	false	false	48576	79.458	29	100.000
+chrM	7379	G	A	transition	m.7379G>A	COI	COI:L492L	71.11%	M52a	M52a	Possible association with sepsis	495	0	4832	0	true	true	false	false	23	0.038	1	3.448
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	M52a	M52a		0	0	797	0	true	false	false	false	19124	31.282	25	86.207
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	M52a	M52a		0	0	806	0	true	false	false	false	60394	98.790	29	100.000
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	M52a	M52a		0	0	840	0	true	false	false	false	19089	31.225	26	89.655
+chrM	10327	C	T	transition		ND3	ND3:S90L	15.56%	M52a	M52a		0	0	3672	0	true	false	false	false	14	0.023	1	3.448
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	M52a	M52a	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	29	100.000
+chrM	10400	C	T	transition		ND3	ND3:T114T	51.11%	M52a	M52a		0	0	898	0	true	false	false	false	12419	20.314	29	100.000
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	M52a	M52a		0	0	926	0	true	false	false	false	19075	31.202	29	100.000
+chrM	10923	C	T	transition		ND4	ND4:T55I	24.44%	M52a	M52a		0	0	132135	0	true	false	false	false	6	0.010	0	0.000
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	M52a	M52a		0	0	975	0	true	false	false	false	46521	76.097	29	100.000
+chrM	12480	C	A	transversion		ND5	ND5:L48L	71.11%	M52a	M52a		0	0	993473	0	true	false	false	false	1	0.002	0	0.000
+chrM	12630	G	A	transition		ND5	ND5:W98W	97.78%	M52a	M52a		0	0	1729	0	true	false	false	false	307	0.502	1	3.448
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	M52a	M52a	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	26	89.655
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	M52a	M52a		0	0	1172	0	true	false	false	false	46208	75.585	29	100.000
+chrM	14783	T	C	transition	m.14783T>C	Cytb	Cytb:L13L	17.78%	M52a	M52a	Possible role in high altitude sickness	474	0	1176	0	true	true	false	false	12413	20.305	28	96.552
+chrM	14935	T	C	transition		Cytb	Cytb:F63F	100.00%	M52a	M52a		0	0	3519	0	true	false	false	false	53	0.087	1	3.448
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	M52a	M52a	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	23	79.310
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	M52a	M52a	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	26	89.655
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	M52a	M52a		0	0	1219	0	true	false	false	false	60299	98.634	29	100.000
+chrM	15349	C	T	transition		Cytb	Cytb:H201H	100.00%	M52a	M52a		0	0	5247	0	true	false	false	false	23	0.038	22	75.862
+chrM	16275	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M52a	M52a		0	0	344	0	true	false	false	false	49	0.080	24	82.759
+chrM	16291	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M52a	M52a		0	0	356	0	true	false	false	false	1629	2.665	0	0.000
+chrM	16303	G	A	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M52a	M52a		0	0	1379	0	true	false	false	false	20	0.033	1	3.448
+chrM	16390	G	A	transition	m.16390G>A	ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M52a	M52a	POAG - potential for association	317	0	417	0	true	true	false	false	3297	5.393	28	96.552
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M52a	M52a		0	0	432	0	true	false	false	false	38046	62.234	17	58.621
+

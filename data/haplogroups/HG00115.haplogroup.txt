@@ -1,0 +1,39 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		T2b	T2b23a		0	0	14	0	true	false	false	false	45908	75.094	1041	97.199
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		T2b	T2b23a		0	0	87	0	true	false	false	false	58480	95.659	1038	96.919
+chrM	709	G	A	transition		12S	rRNA	40.00%	T2b	T2b23a		0	0	435	0	true	false	false	false	8019	13.117	1065	99.440
+chrM	750	A	G	transition		12S	rRNA	97.78%	T2b	T2b23a		0	0	437	0	true	false	false	false	60110	98.325	1070	99.907
+chrM	930	G	A	transition		12S	rRNA	8.89%	T2b	T2b23a		0	0	445	0	true	false	false	false	1286	2.104	1067	99.627
+chrM	1438	A	G	transition		12S	rRNA	86.67%	T2b	T2b23a		0	0	469	0	true	false	false	false	58266	95.309	1070	99.907
+chrM	1888	G	A	transition		16S	rRNA	6.67%	T2b	T2b23a		0	0	485	0	true	false	false	false	3655	5.979	1057	98.693
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	T2b	T2b23a		0	0	508	0	true	false	false	false	47640	77.927	1067	99.627
+chrM	4216	T	C	transition	m.4216T>C	ND1	ND1:Y304H	24.44%	T2b	T2b23a	LHON / Insulin Resistance /possible adaptive high altitude variant / miscarriage	12	0	1280	0	true	true	false	false	6406	10.479	1069	99.813
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	T2b	T2b23a		0	0	607	0	true	false	false	false	59837	97.878	1069	99.813
+chrM	4917	A	G	transition	m.4917A>G	ND2	ND2:N150D	91.11%	T2b	T2b23a	LHON / Insulin Resistance / AMD / NRTI-PN	14	0	1908	0	true	true	false	false	3102	5.074	1071	100.000
+chrM	5147	G	A	transition		ND2	ND2:T226T	73.33%	T2b	T2b23a		0	0	629	0	true	false	false	false	2533	4.143	1062	99.160
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	T2b	T2b23a		0	0	700	0	true	false	false	false	48576	79.458	1067	99.627
+chrM	7269	G	A	transition		COI	COI:V456M	15.56%	T2b	T2b23a		0	0	2875	0	true	false	false	false	117	0.191	18	1.681
+chrM	8697	G	A	transition		ATPase6	ATPase6:M57M	80.00%	T2b	T2b23a		0	0	796	0	true	false	false	false	3028	4.953	1063	99.253
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	T2b	T2b23a		0	0	806	0	true	false	false	false	60394	98.790	1070	99.907
+chrM	9224	T	C	transition		COIII	COIII:H6H	100.00%	T2b	T2b23a		0	0	5554	0	true	false	false	false	11	0.018	11	1.027
+chrM	10463	T	C	transition		R	MitoTIP 4.80%	80.00%	T2b	T2b23a		0	0	901	0	true	false	false	false	3131	5.122	1067	99.627
+chrM	11251	A	G	transition	m.11251A>G	ND4	ND4:L164L	93.33%	T2b	T2b23a	Reduced risk of PD	397	0	950	0	true	true	false	false	6014	9.837	1067	99.627
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	T2b	T2b23a		0	0	975	0	true	false	false	false	46521	76.097	1069	99.813
+chrM	11812	A	G	transition		ND4	ND4:L351L	66.67%	T2b	T2b23a		0	0	980	0	true	false	false	false	2132	3.487	1063	99.253
+chrM	12441	T	C	transition		ND5	ND5:Y35Y	66.67%	T2b	T2b23a		0	0	1015	0	true	false	false	false	75	0.123	25	2.334
+chrM	13368	G	A	transition		ND5	ND5:G344G	100.00%	T2b	T2b23a		0	0	1072	0	true	false	false	false	3177	5.197	1064	99.346
+chrM	14233	A	G	transition		ND6	ND6:D147D	22.22%	T2b	T2b23a		0	0	1133	0	true	false	false	false	2372	3.880	1067	99.627
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	T2b	T2b23a		0	0	1172	0	true	false	false	false	46208	75.585	1067	99.627
+chrM	14905	G	A	transition		Cytb	Cytb:M53M	100.00%	T2b	T2b23a		0	0	1185	0	true	false	false	false	3402	5.565	1065	99.440
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	T2b	T2b23a		0	0	1219	0	true	false	false	false	60299	98.634	1067	99.627
+chrM	15452	C	A	transversion		Cytb	Cytb:L236I	42.22%	T2b	T2b23a		0	0	1227	0	true	false	false	false	6017	9.842	1068	99.720
+chrM	15607	A	G	transition		Cytb	Cytb:K287K	100.00%	T2b	T2b23a		0	0	1237	0	true	false	false	false	3511	5.743	1068	99.720
+chrM	15928	G	A	transition	G15928A	ATT<br>T	MitoTIP 20.20%	48.89%	T2b	T2b23a	Multiple Sclerosis / idiopathic repeat miscarriage / AD protection	0	127	1266	0	true	false	true	false	3195	5.226	1064	99.346
+chrM	16126	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		T2b	T2b23a		0	0	193	0	true	false	false	false	7225	11.818	1030	96.172
+chrM	16147	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2b	T2b23a		0	0	210	0	true	false	false	false	198	0.324	26	2.428
+chrM	16294	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2b	T2b23a		0	0	360	0	true	false	false	false	5517	9.024	1035	96.639
+chrM	16296	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2b	T2b23a		0	0	362	0	true	false	false	false	1418	2.319	742	69.281
+chrM	16297	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2b	T2b23a		0	0	363	0	true	false	false	false	753	1.232	30	2.801
+chrM	16304	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2b	T2b23a		0	0	370	0	true	false	false	false	4594	7.515	988	92.250
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		T2b	T2b23a		0	0	432	0	true	false	false	false	38046	62.234	1004	93.744
+

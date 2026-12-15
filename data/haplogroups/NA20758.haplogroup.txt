@@ -1,0 +1,41 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		T2c	T2c1d+152		0	0	14	0	true	false	false	false	45908	75.094	285	99.303
+chrM	146	T	C	transition	m.146T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		T2c	T2c1d+152	Absence of Endometriosis	355	0	33	0	true	true	false	false	11524	18.850	229	79.791
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		T2c	T2c1d+152		0	0	36	0	true	false	false	false	15531	25.405	175	60.976
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		T2c	T2c1d+152		0	0	87	0	true	false	false	false	58480	95.659	284	98.955
+chrM	279	T	C	transition		CR:HVS2<br>CR:OH<br>CR:TFY<br>ATT<br>CR:Control Region	non-coding		T2c	T2c1d+152		0	0	91	0	true	false	false	false	338	0.553	188	65.505
+chrM	709	G	A	transition		12S	rRNA	40.00%	T2c	T2c1d+152		0	0	435	0	true	false	false	false	8019	13.117	287	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	T2c	T2c1d+152		0	0	437	0	true	false	false	false	60110	98.325	287	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	T2c	T2c1d+152		0	0	469	0	true	false	false	false	58266	95.309	287	100.000
+chrM	1888	G	A	transition		16S	rRNA	6.67%	T2c	T2c1d+152		0	0	485	0	true	false	false	false	3655	5.979	286	99.652
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	T2c	T2c1d+152		0	0	508	0	true	false	false	false	47640	77.927	287	100.000
+chrM	4216	T	C	transition	m.4216T>C	ND1	ND1:Y304H	24.44%	T2c	T2c1d+152	LHON / Insulin Resistance /possible adaptive high altitude variant / miscarriage	12	0	1280	0	true	true	false	false	6406	10.479	286	99.652
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	T2c	T2c1d+152		0	0	607	0	true	false	false	false	59837	97.878	284	98.955
+chrM	4917	A	G	transition	m.4917A>G	ND2	ND2:N150D	91.11%	T2c	T2c1d+152	LHON / Insulin Resistance / AMD / NRTI-PN	14	0	1908	0	true	true	false	false	3102	5.074	287	100.000
+chrM	5187	C	T	transition		ND2	ND2:L240L	33.33%	T2c	T2c1d+152		0	0	3113	0	true	false	false	false	193	0.316	188	65.505
+chrM	6261	G	A	transition	m.6261G>A	COI	COI:A120T	97.78%	T2c	T2c1d+152	Prostate Cancer / LHON	98	0	2075	0	true	true	false	false	496	0.811	282	98.258
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	T2c	T2c1d+152		0	0	700	0	true	false	false	false	48576	79.458	284	98.955
+chrM	7873	C	T	transition		COII	COII:T96T	100.00%	T2c	T2c1d+152		0	0	3123	0	true	false	false	false	195	0.319	187	65.157
+chrM	8697	G	A	transition		ATPase6	ATPase6:M57M	80.00%	T2c	T2c1d+152		0	0	796	0	true	false	false	false	3028	4.953	286	99.652
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	T2c	T2c1d+152		0	0	806	0	true	false	false	false	60394	98.790	286	99.652
+chrM	10463	T	C	transition		R	MitoTIP 4.80%	80.00%	T2c	T2c1d+152		0	0	901	0	true	false	false	false	3131	5.122	286	99.652
+chrM	10822	C	T	transition		ND4	ND4:H21H	15.56%	T2c	T2c1d+152		0	0	3130	0	true	false	false	false	292	0.478	286	99.652
+chrM	11251	A	G	transition	m.11251A>G	ND4	ND4:L164L	93.33%	T2c	T2c1d+152	Reduced risk of PD	397	0	950	0	true	true	false	false	6014	9.837	286	99.652
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	T2c	T2c1d+152		0	0	975	0	true	false	false	false	46521	76.097	283	98.606
+chrM	11812	A	G	transition		ND4	ND4:L351L	66.67%	T2c	T2c1d+152		0	0	980	0	true	false	false	false	2132	3.487	286	99.652
+chrM	13368	G	A	transition		ND5	ND5:G344G	100.00%	T2c	T2c1d+152		0	0	1072	0	true	false	false	false	3177	5.197	286	99.652
+chrM	14233	A	G	transition		ND6	ND6:D147D	22.22%	T2c	T2c1d+152		0	0	1133	0	true	false	false	false	2372	3.880	286	99.652
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	T2c	T2c1d+152		0	0	1172	0	true	false	false	false	46208	75.585	284	98.955
+chrM	14905	G	A	transition		Cytb	Cytb:M53M	100.00%	T2c	T2c1d+152		0	0	1185	0	true	false	false	false	3402	5.565	287	100.000
+chrM	14977	A	G	transition		Cytb	Cytb:W77W	97.78%	T2c	T2c1d+152		0	0	142198	0	true	false	false	false	1	0.002	0	0.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	T2c	T2c1d+152		0	0	1219	0	true	false	false	false	60299	98.634	287	100.000
+chrM	15452	C	A	transversion		Cytb	Cytb:L236I	42.22%	T2c	T2c1d+152		0	0	1227	0	true	false	false	false	6017	9.842	287	100.000
+chrM	15607	A	G	transition		Cytb	Cytb:K287K	100.00%	T2c	T2c1d+152		0	0	1237	0	true	false	false	false	3511	5.743	287	100.000
+chrM	15928	G	A	transition	G15928A	ATT<br>T	MitoTIP 20.20%	48.89%	T2c	T2c1d+152	Multiple Sclerosis / idiopathic repeat miscarriage / AD protection	0	127	1266	0	true	false	true	false	3195	5.226	287	100.000
+chrM	16126	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		T2c	T2c1d+152		0	0	193	0	true	false	false	false	7225	11.818	285	99.303
+chrM	16256	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2c	T2c1d+152		0	0	316	0	true	false	false	false	1981	3.240	1	0.348
+chrM	16292	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2c	T2c1d+152		0	0	357	0	true	false	false	false	1547	2.531	271	94.425
+chrM	16294	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2c	T2c1d+152		0	0	360	0	true	false	false	false	5517	9.024	283	98.606
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		T2c	T2c1d+152		0	0	376	0	true	false	false	false	11703	19.143	5	1.742
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		T2c	T2c1d+152		0	0	432	0	true	false	false	false	38046	62.234	270	94.077
+

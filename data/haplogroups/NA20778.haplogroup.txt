@@ -1,0 +1,38 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U7a	U7a4a1		0	0	14	0	true	false	false	false	45908	75.094	320	100.000
+chrM	146	T	C	transition	m.146T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U7a	U7a4a1	Absence of Endometriosis	355	0	33	0	true	true	false	false	11524	18.850	49	15.313
+chrM	151	C	T	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U7a	U7a4a1		0	0	35	0	true	false	false	false	1922	3.144	308	96.250
+chrM	152	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U7a	U7a4a1		0	0	36	0	true	false	false	false	15531	25.405	319	99.688
+chrM	195	T	C	transition	m.195T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		U7a	U7a4a1	BD-associated / melanoma pts	206	0	54	0	true	true	false	false	11580	18.942	33	10.313
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		U7a	U7a4a1		0	0	87	0	true	false	false	false	58480	95.659	319	99.688
+chrM	750	A	G	transition		12S	rRNA	97.78%	U7a	U7a4a1		0	0	437	0	true	false	false	false	60110	98.325	320	100.000
+chrM	980	T	C	transition		12S	rRNA	46.67%	U7a	U7a4a1		0	0	1692	0	true	false	false	false	590	0.965	318	99.375
+chrM	1438	A	G	transition		12S	rRNA	86.67%	U7a	U7a4a1		0	0	469	0	true	false	false	false	58266	95.309	320	100.000
+chrM	1811	A	G	transition		16S<br>SHLP3	rRNA	22.22%	U7a	U7a4a1		0	0	480	0	true	false	false	false	4669	7.637	319	99.688
+chrM	2442	T	C	transition		16S	rRNA	15.56%	U7a	U7a4a1		0	0	2228	0	true	false	false	false	322	0.527	0	0.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	U7a	U7a4a1		0	0	508	0	true	false	false	false	47640	77.927	318	99.375
+chrM	3741	C	T	transition		ND1	ND1:T145T	93.33%	U7a	U7a4a1		0	0	3448	0	true	false	false	false	466	0.762	318	99.375
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	U7a	U7a4a1		0	0	607	0	true	false	false	false	59837	97.878	308	96.250
+chrM	5360	C	T	transition		ND2	ND2:I297I	44.44%	U7a	U7a4a1		0	0	1693	0	true	false	false	false	473	0.774	319	99.688
+chrM	6221	T	C	transition		COI	COI:P106P	97.78%	U7a	U7a4a1		0	0	674	0	true	false	false	false	1774	2.902	28	8.750
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	U7a	U7a4a1		0	0	700	0	true	false	false	false	48576	79.458	320	100.000
+chrM	7746	A	G	transition		COII	COII:N54S	26.67%	U7a	U7a4a1		0	0	131365	0	true	false	false	false	21	0.034	0	0.000
+chrM	8137	C	T	transition		COII	COII:F184F	28.89%	U7a	U7a4a1		0	0	2130	0	true	false	false	false	469	0.767	320	100.000
+chrM	8684	C	T	transition		ATPase6	ATPase6:T53I	51.11%	U7a	U7a4a1		0	0	2164	0	true	false	false	false	572	0.936	320	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	U7a	U7a4a1		0	0	806	0	true	false	false	false	60394	98.790	319	99.688
+chrM	10142	C	T	transition	m.10142C>T	ND3	ND3:N28N	80.00%	U7a	U7a4a1	Recurrent pregnancy loss	426	0	1695	0	true	true	false	false	697	1.140	319	99.688
+chrM	11467	A	G	transition	m.11467A>G	ND4	ND4:L236L	100.00%	U7a	U7a4a1	Altered brain pH / sCJD patients	211	0	961	0	true	true	false	false	7901	12.924	320	100.000
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	U7a	U7a4a1		0	0	975	0	true	false	false	false	46521	76.097	320	100.000
+chrM	12308	A	G	transition	A12308G	L(CUN)	MitoTIP 42.00%	95.56%	U7a	U7a4a1	CPEO / Stroke / CM / Breast & Renal & Prostate Cancer Risk / Altered brain pH /sCJD	0	91	1004	0	true	false	true	false	7883	12.895	319	99.688
+chrM	12372	G	A	transition	m.12372G>A	ND5	ND5:L12L	80.00%	U7a	U7a4a1	Altered brain pH / sCJD patients	210	0	1009	0	true	true	false	false	8474	13.861	319	99.688
+chrM	13500	T	C	transition		ND5	ND5:G388G	100.00%	U7a	U7a4a1		0	0	1534	0	true	false	false	false	1132	1.852	317	99.063
+chrM	14569	G	A	transition		ND6	ND6:S35S	80.00%	U7a	U7a4a1		0	0	1160	0	true	false	false	false	1527	2.498	318	99.375
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	U7a	U7a4a1		0	0	1172	0	true	false	false	false	46208	75.585	319	99.688
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	U7a	U7a4a1		0	0	1219	0	true	false	false	false	60299	98.634	319	99.688
+chrM	16126	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		U7a	U7a4a1		0	0	193	0	true	false	false	false	7225	11.818	48	15.000
+chrM	16148	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U7a	U7a4a1		0	0	211	0	true	false	false	false	1767	2.890	33	10.313
+chrM	16150	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U7a	U7a4a1		0	0	212	0	true	false	false	false	155	0.254	7	2.188
+chrM	16309	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U7a	U7a4a1		0	0	374	0	true	false	false	false	1569	2.566	201	62.813
+chrM	16318	A	C	transversion	m.16318A>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U7a	U7a4a1	Non-alcoholic steatohepatitis - potential for association	340	0	1967	0	true	true	false	false	108	0.177	62	19.375
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U7a	U7a4a1		0	0	432	0	true	false	false	false	38046	62.234	315	98.438
+

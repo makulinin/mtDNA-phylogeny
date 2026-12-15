@@ -1,0 +1,35 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U2a	U2a1b		0	0	14	0	true	false	false	false	45908	75.094	23	95.833
+chrM	228	G	A	transition		CR:HVS2<br>CR:OH<br>CR:CSB1<br>ATT<br>CR:Control Region	non-coding		U2a	U2a1b		0	0	74	0	true	false	false	false	1671	2.733	0	0.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		U2a	U2a1b		0	0	87	0	true	false	false	false	58480	95.659	23	95.833
+chrM	720	T	C	transition		12S	rRNA	17.78%	U2a	U2a1b		0	0	130180	0	true	false	false	false	7	0.011	0	0.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	U2a	U2a1b		0	0	437	0	true	false	false	false	60110	98.325	24	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	U2a	U2a1b		0	0	469	0	true	false	false	false	58266	95.309	24	100.000
+chrM	1811	A	G	transition		16S<br>SHLP3	rRNA	22.22%	U2a	U2a1b		0	0	480	0	true	false	false	false	4669	7.637	24	100.000
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	U2a	U2a1b		0	0	508	0	true	false	false	false	47640	77.927	22	91.667
+chrM	4023	T	C	transition		ND1	ND1:T239T	53.33%	U2a	U2a1b		0	0	1315	0	true	false	false	false	58	0.095	0	0.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	U2a	U2a1b		0	0	607	0	true	false	false	false	59837	97.878	24	100.000
+chrM	6491	C	T	transition		COI	COI:L196L	97.78%	U2a	U2a1b		0	0	3114	0	true	false	false	false	93	0.152	0	0.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	U2a	U2a1b		0	0	700	0	true	false	false	false	48576	79.458	24	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	U2a	U2a1b		0	0	806	0	true	false	false	false	60394	98.790	22	91.667
+chrM	9288	A	G	transition		COIII	COIII:T28A	95.56%	U2a	U2a1b		0	0	4941	0	true	false	false	false	19	0.031	1	4.167
+chrM	11383	T	C	transition		ND4	ND4:P208P	100.00%	U2a	U2a1b		0	0	3384	0	true	false	false	false	75	0.123	5	20.833
+chrM	11467	A	G	transition	m.11467A>G	ND4	ND4:L236L	100.00%	U2a	U2a1b	Altered brain pH / sCJD patients	211	0	961	0	true	true	false	false	7901	12.924	24	100.000
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	U2a	U2a1b		0	0	975	0	true	false	false	false	46521	76.097	24	100.000
+chrM	12308	A	G	transition	A12308G	L(CUN)	MitoTIP 42.00%	95.56%	U2a	U2a1b	CPEO / Stroke / CM / Breast & Renal & Prostate Cancer Risk / Altered brain pH /sCJD	0	91	1004	0	true	false	true	false	7883	12.895	23	95.833
+chrM	12372	G	A	transition	m.12372G>A	ND5	ND5:L12L	80.00%	U2a	U2a1b	Altered brain pH / sCJD patients	210	0	1009	0	true	true	false	false	8474	13.861	24	100.000
+chrM	12768	A	G	transition		ND5	ND5:W144W	100.00%	U2a	U2a1b		0	0	5101	0	true	false	false	false	71	0.116	0	0.000
+chrM	13651	A	G	transition		ND5	ND5:T439A	44.44%	U2a	U2a1b		0	0	2738	0	true	false	false	false	285	0.466	0	0.000
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	U2a	U2a1b		0	0	1172	0	true	false	false	false	46208	75.585	24	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	U2a	U2a1b		0	0	1219	0	true	false	false	false	60299	98.634	24	100.000
+chrM	15880	A	G	transition		Cytb	Cytb:K378K	84.44%	U2a	U2a1b		0	0	1653	0	true	false	false	false	11	0.018	0	0.000
+chrM	16051	A	G	transition	m.16051A>G	ATT<br>CR:Control Region<br>CR:HVS1/HV1	non-coding		U2a	U2a1b	Possible susceptibility to bullous pemphigoid	561	0	164	0	true	true	false	false	1571	2.570	23	95.833
+chrM	16206	A	C	transversion		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:mt5	non-coding		U2a	U2a1b		0	0	269	0	true	false	false	false	24	0.039	23	95.833
+chrM	16230	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2a	U2a1b		0	0	290	0	true	false	false	false	1652	2.702	16	66.667
+chrM	16247	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2a	U2a1b		0	0	309	0	true	false	false	false	1644	2.689	0	0.000
+chrM	16260	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2a	U2a1b		0	0	323	0	true	false	false	false	782	1.279	0	0.000
+chrM	16300	A	G	transition	m.16300A>G	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2a	U2a1b	BD-associated	209	0	366	0	true	true	false	false	311	0.509	0	0.000
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		U2a	U2a1b		0	0	376	0	true	false	false	false	11703	19.143	16	66.667
+chrM	16429	C	T	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U2a	U2a1b		0	0	425	0	true	false	false	false	18	0.029	0	0.000
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		U2a	U2a1b		0	0	432	0	true	false	false	false	38046	62.234	7	29.167
+

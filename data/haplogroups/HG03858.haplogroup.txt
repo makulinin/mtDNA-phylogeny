@@ -1,0 +1,44 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M42b	M42b1		0	0	14	0	true	false	false	false	45908	75.094	18	94.737
+chrM	204	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M42b	M42b1		0	0	62	0	true	false	false	false	3744	6.124	0	0.000
+chrM	234	A	G	transition		CR:HVS2<br>CR:OH<br>CR:CSB1<br>CR:TFX<br>ATT<br>CR:Control Region	non-coding		M42b	M42b1		0	0	75	0	true	false	false	false	340	0.556	17	89.474
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M42b	M42b1		0	0	87	0	true	false	false	false	58480	95.659	17	89.474
+chrM	489	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		M42b	M42b1		0	0	133	0	true	false	false	false	15321	25.061	18	94.737
+chrM	742	T	C	transition		12S	rRNA	48.89%	M42b	M42b1		0	0	2027	0	true	false	false	false	19	0.031	0	0.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	M42b	M42b1		0	0	437	0	true	false	false	false	60110	98.325	17	89.474
+chrM	1438	A	G	transition		12S	rRNA	86.67%	M42b	M42b1		0	0	469	0	true	false	false	false	58266	95.309	17	89.474
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	M42b	M42b1		0	0	508	0	true	false	false	false	47640	77.927	18	94.737
+chrM	2880	A	G	transition		16S	rRNA	28.89%	M42b	M42b1		0	0	4329	0	true	false	false	false	39	0.064	17	89.474
+chrM	3540	T	C	transition		ND1	ND1:A78A	91.11%	M42b	M42b1		0	0	3848	0	true	false	false	false	83	0.136	0	0.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	M42b	M42b1		0	0	607	0	true	false	false	false	59837	97.878	18	94.737
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	M42b	M42b1		0	0	700	0	true	false	false	false	48576	79.458	17	89.474
+chrM	7229	C	T	transition		COI	COI:D442D	100.00%	M42b	M42b1		0	0	4821	0	true	false	false	false	47	0.077	15	78.947
+chrM	7271	A	G	transition		COI	COI:V456V	15.56%	M42b	M42b1		0	0	2334	0	true	false	false	false	55	0.090	0	0.000
+chrM	7533	C	T	transition		D	MitoTIP 3.40%	22.22%	M42b	M42b1		0	0	3350	0	true	false	false	false	32	0.052	15	78.947
+chrM	8251	G	A	transition		COII	COII:G222G	20.00%	M42b	M42b1		0	0	761	0	true	false	false	false	3484	5.699	17	89.474
+chrM	8597	T	C	transition	m.8597T>C	ATPase6	ATPase6:I24T	71.11%	M42b	M42b1	Leigh Syndrome	424	0	4894	0	true	true	false	false	17	0.028	15	78.947
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	M42b	M42b1		0	0	797	0	true	false	false	false	19124	31.282	18	94.737
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	M42b	M42b1		0	0	806	0	true	false	false	false	60394	98.790	17	89.474
+chrM	9156	A	G	transition		ATPase6	ATPase6:Q210Q	100.00%	M42b	M42b1		0	0	4310	0	true	false	false	false	145	0.237	17	89.474
+chrM	9165	T	C	transition		ATPase6	ATPase6:V213V	97.78%	M42b	M42b1		0	0	3711	0	true	false	false	false	45	0.074	14	73.684
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	M42b	M42b1		0	0	840	0	true	false	false	false	19089	31.225	17	89.474
+chrM	10310	G	C	transversion		ND3	ND3:L84L	66.67%	M42b	M42b1		0	0	5366	0	true	false	false	false	17	0.028	15	78.947
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	M42b	M42b1	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	18	94.737
+chrM	10400	C	T	transition		ND3	ND3:T114T	51.11%	M42b	M42b1		0	0	898	0	true	false	false	false	12419	20.314	18	94.737
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	M42b	M42b1		0	0	926	0	true	false	false	false	19075	31.202	18	94.737
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	M42b	M42b1		0	0	975	0	true	false	false	false	46521	76.097	18	94.737
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	M42b	M42b1	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	18	94.737
+chrM	14290	T	C	transition		ND6	ND6:E128E	31.11%	M42b	M42b1		0	0	132852	0	true	false	false	false	71	0.116	0	0.000
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	M42b	M42b1		0	0	1172	0	true	false	false	false	46208	75.585	18	94.737
+chrM	14783	T	C	transition	m.14783T>C	Cytb	Cytb:L13L	17.78%	M42b	M42b1	Possible role in high altitude sickness	474	0	1176	0	true	true	false	false	12413	20.305	18	94.737
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	M42b	M42b1	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	18	94.737
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	M42b	M42b1	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	17	89.474
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	M42b	M42b1		0	0	1219	0	true	false	false	false	60299	98.634	17	89.474
+chrM	15497	G	A	transition	m.15497G>A	Cytb	Cytb:G251S	88.89%	M42b	M42b1	EXIT / Obesity	93	0	1272	0	true	true	false	false	338	0.553	0	0.000
+chrM	16183	A	C	transversion	m.16183A>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M42b	M42b1	Melanoma patients	296	0	4528	0	true	true	false	false	7770	12.710	15	78.947
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M42b	M42b1	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	18	94.737
+chrM	16223	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M42b	M42b1		0	0	287	0	true	false	false	false	23047	37.699	17	89.474
+chrM	16299	A	G	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M42b	M42b1		0	0	365	0	true	false	false	false	230	0.376	0	0.000
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M42b	M42b1		0	0	376	0	true	false	false	false	11703	19.143	3	15.789
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M42b	M42b1		0	0	432	0	true	false	false	false	38046	62.234	14	73.684
+

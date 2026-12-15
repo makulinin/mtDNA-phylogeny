@@ -1,0 +1,15 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	182	C	T	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		H3v	H3v+16093		0	0	40	0	true	false	false	false	1529	2.501	0	0.000
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		H3v	H3v+16093		0	0	87	0	true	false	false	false	58480	95.659	27	96.429
+chrM	408	T	A	transversion		CR:OH<br>CR:PL<br>ATT<br>CR:Control Region	non-coding		H3v	H3v+16093		0	0	122	0	true	false	false	false	128	0.209	27	96.429
+chrM	750	A	G	transition		12S	rRNA	97.78%	H3v	H3v+16093		0	0	437	0	true	false	false	false	60110	98.325	28	100.000
+chrM	870	C	T	transition		12S	rRNA	26.67%	H3v	H3v+16093		0	0	3038	0	true	false	false	false	73	0.119	0	0.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	H3v	H3v+16093		0	0	469	0	true	false	false	false	58266	95.309	28	100.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	H3v	H3v+16093		0	0	607	0	true	false	false	false	59837	97.878	28	100.000
+chrM	6776	T	C	transition		COI	COI:H291H	100.00%	H3v	H3v+16093		0	0	692	0	true	false	false	false	1400	2.290	28	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	H3v	H3v+16093		0	0	806	0	true	false	false	false	60394	98.790	27	96.429
+chrM	14440	A	G	transition		ND6	ND6:Y78Y	93.33%	H3v	H3v+16093		0	0	5204	0	true	false	false	false	52	0.085	1	3.571
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	H3v	H3v+16093		0	0	1219	0	true	false	false	false	60299	98.634	28	100.000
+chrM	16093	T	C	transition	m.16093T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:TAS2	non-coding		H3v	H3v+16093	Cyclic Vomiting Syndrome / Increased risk of breast cancer	301	0	179	0	true	true	false	false	3535	5.782	15	53.571
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		H3v	H3v+16093		0	0	432	0	true	false	false	false	38046	62.234	26	92.857
+

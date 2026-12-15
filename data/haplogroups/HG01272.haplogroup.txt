@@ -1,0 +1,46 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	73	A	G	transition		CR:HVS2<br>ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M1a	M1a1i		0	0	14	0	true	false	false	false	45908	75.094	189	98.438
+chrM	195	T	C	transition	m.195T>C	CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M1a	M1a1i	BD-associated / melanoma pts	206	0	54	0	true	true	false	false	11580	18.942	169	88.021
+chrM	204	T	C	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		M1a	M1a1i		0	0	62	0	true	false	false	false	3744	6.124	6	3.125
+chrM	489	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS3	non-coding		M1a	M1a1i		0	0	133	0	true	false	false	false	15321	25.061	188	97.917
+chrM	750	A	G	transition		12S	rRNA	97.78%	M1a	M1a1i		0	0	437	0	true	false	false	false	60110	98.325	192	100.000
+chrM	813	A	G	transition		12S	rRNA	22.22%	M1a	M1a1i		0	0	2029	0	true	false	false	false	233	0.381	191	99.479
+chrM	1438	A	G	transition		12S	rRNA	86.67%	M1a	M1a1i		0	0	469	0	true	false	false	false	58266	95.309	190	98.958
+chrM	2706	A	G	transition		16S<br>Humanin	rRNA	84.44%	M1a	M1a1i		0	0	508	0	true	false	false	false	47640	77.927	192	100.000
+chrM	3510	C	T	transition		ND1	ND1:I68I	26.67%	M1a	M1a1i		0	0	130570	0	true	false	false	false	15	0.025	0	0.000
+chrM	3705	G	A	transition		ND1	ND1:L133L	97.78%	M1a	M1a1i		0	0	1394	0	true	false	false	false	716	1.171	114	59.375
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	M1a	M1a1i		0	0	607	0	true	false	false	false	59837	97.878	192	100.000
+chrM	6446	G	A	transition		COI	COI:T181T	95.56%	M1a	M1a1i		0	0	2394	0	true	false	false	false	345	0.564	192	100.000
+chrM	6671	T	C	transition		COI	COI:H256H	100.00%	M1a	M1a1i		0	0	689	0	true	false	false	false	451	0.738	191	99.479
+chrM	6680	T	C	transition		COI	COI:T259T	84.44%	M1a	M1a1i		0	0	690	0	true	false	false	false	1219	1.994	192	100.000
+chrM	7028	C	T	transition		COI	COI:A375A	100.00%	M1a	M1a1i		0	0	700	0	true	false	false	false	48576	79.458	192	100.000
+chrM	8701	A	G	transition		ATPase6	ATPase6:T59A	42.22%	M1a	M1a1i		0	0	797	0	true	false	false	false	19124	31.282	192	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	M1a	M1a1i		0	0	806	0	true	false	false	false	60394	98.790	192	100.000
+chrM	9540	T	C	transition		COIII	COIII:L112L	97.78%	M1a	M1a1i		0	0	840	0	true	false	false	false	19089	31.225	192	100.000
+chrM	9845	T	C	transition		COIII	COIII:T213T	86.67%	M1a	M1a1i		0	0	3320	0	true	false	false	false	43	0.070	5	2.604
+chrM	10398	A	G	transition	m.10398A>G	ND3	ND3:T114A	51.11%	M1a	M1a1i	PD protective factor / longevity / altered cell pH / metabolic syndrome / breast cancer risk / Leigh Syndrome risk / ADHD / cognitive decline / SCA2 age of onset / Fuchs endothelial corneal dystrophy	165	0	897	0	true	true	false	false	25902	42.369	191	99.479
+chrM	10400	C	T	transition		ND3	ND3:T114T	51.11%	M1a	M1a1i		0	0	898	0	true	false	false	false	12419	20.314	192	100.000
+chrM	10873	T	C	transition		ND4	ND4:P38P	20.00%	M1a	M1a1i		0	0	926	0	true	false	false	false	19075	31.202	190	98.958
+chrM	11719	G	A	transition		ND4	ND4:G320G	97.78%	M1a	M1a1i		0	0	975	0	true	false	false	false	46521	76.097	192	100.000
+chrM	12346	C	T	transition		ND5	ND5:H4Y	4.44%	M1a	M1a1i		0	0	1006	0	true	false	false	false	432	0.707	114	59.375
+chrM	12403	C	T	transition		ND5	ND5:L23F	33.33%	M1a	M1a1i		0	0	1635	0	true	false	false	false	247	0.404	190	98.958
+chrM	12705	C	T	transition	m.12705C>T	ND5	ND5:I123I	28.89%	M1a	M1a1i	Possible protective factor for normal tension glaucoma	448	0	1031	0	true	true	false	false	24217	39.613	191	99.479
+chrM	12950	A	C	transversion		ND5	ND5:N205T	53.33%	M1a	M1a1i		0	0	2392	0	true	false	false	false	252	0.412	192	100.000
+chrM	14110	T	C	transition		ND5	ND5:F592L	11.11%	M1a	M1a1i		0	0	1120	0	true	false	false	false	550	0.900	190	98.958
+chrM	14766	C	T	transition		Cytb	Cytb:T7I	48.89%	M1a	M1a1i		0	0	1172	0	true	false	false	false	46208	75.585	192	100.000
+chrM	14783	T	C	transition	m.14783T>C	Cytb	Cytb:L13L	17.78%	M1a	M1a1i	Possible role in high altitude sickness	474	0	1176	0	true	true	false	false	12413	20.305	192	100.000
+chrM	15043	G	A	transition	m.15043G>A	Cytb	Cytb:G99G	97.78%	M1a	M1a1i	MDD-associated / possible factor in high altitude sickness	204	0	1196	0	true	true	false	false	13873	22.693	192	100.000
+chrM	15301	G	A	transition	m.15301G>A	Cytb	Cytb:L185L	95.56%	M1a	M1a1i	Possible factor in high altitude sickness, LHON	473	0	1215	0	true	true	false	false	16588	27.134	192	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	M1a	M1a1i		0	0	1219	0	true	false	false	false	60299	98.634	192	100.000
+chrM	15525	A	G	transition		Cytb	Cytb:N260S	91.11%	M1a	M1a1i		0	0	133146	0	true	false	false	false	6	0.010	0	0.000
+chrM	16129	G	A	transition	m.16129G>A	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like<br>CR:TAS2	non-coding		M1a	M1a1i	Cyclic Vomiting Syndrome with Migraine	300	0	195	0	true	true	false	false	7880	12.890	164	85.417
+chrM	16182	A	C	transversion		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M1a	M1a1i		0	0	239	0	true	false	false	false	3524	5.764	40	20.833
+chrM	16183	A	C	transversion	m.16183A>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M1a	M1a1i	Melanoma patients	296	0	4528	0	true	true	false	false	7770	12.710	147	76.563
+chrM	16189	T	C	transition	m.16189T>C	ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M1a	M1a1i	Diabetes / Cardiomyopathy /cancer risk / mtDNA copy nbr / Metabolic Syndrome / Melanoma patients	76	0	254	0	true	true	false	false	14995	24.528	178	92.708
+chrM	16223	C	T	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M1a	M1a1i		0	0	287	0	true	false	false	false	23047	37.699	157	81.771
+chrM	16249	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M1a	M1a1i		0	0	311	0	true	false	false	false	1212	1.983	174	90.625
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M1a	M1a1i		0	0	376	0	true	false	false	false	11703	19.143	188	97.917
+chrM	16359	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		M1a	M1a1i		0	0	407	0	true	false	false	false	160	0.262	112	58.333
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M1a	M1a1i		0	0	432	0	true	false	false	false	38046	62.234	188	97.917
+chrM	16527	C	T	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		M1a	M1a1i		0	0	2206	0	true	false	false	false	662	1.083	5	2.604
+

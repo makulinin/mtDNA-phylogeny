@@ -1,0 +1,15 @@
+query	tpos	tnt	qnt	ntchange	allele	calc_locus	calc_aachange	conservation	haplogroup	verbose_haplogroup	patientphenotype	mmutid	rtmutid	polyid	subvar_cnt	is_polymorphism	is_mmut	is_rtmut	is_submitted	gb_cnt	gb_perc	hap_cnt	hap_perc
+chrM	263	A	G	transition		CR:HVS2<br>CR:OH<br>ATT<br>CR:Control Region	non-coding		H3m	H3m		0	0	87	0	true	false	false	false	58480	95.659	8	100.000
+chrM	750	A	G	transition		12S	rRNA	97.78%	H3m	H3m		0	0	437	0	true	false	false	false	60110	98.325	8	100.000
+chrM	1438	A	G	transition		12S	rRNA	86.67%	H3m	H3m		0	0	469	0	true	false	false	false	58266	95.309	8	100.000
+chrM	3221	A	G	transition		-<br>16S	rRNA	57.78%	H3m	H3m		0	0	3937	0	true	false	false	false	81	0.132	0	0.000
+chrM	3350	T	C	transition		ND1	ND1:I15T	24.44%	H3m	H3m		0	0	530	0	true	false	false	false	20	0.033	0	0.000
+chrM	4769	A	G	transition		ND2	ND2:M100M	24.44%	H3m	H3m		0	0	607	0	true	false	false	false	59837	97.878	8	100.000
+chrM	6776	T	C	transition		COI	COI:H291H	100.00%	H3m	H3m		0	0	692	0	true	false	false	false	1400	2.290	8	100.000
+chrM	8860	A	G	transition		ATPase6	ATPase6:T112A	71.11%	H3m	H3m		0	0	806	0	true	false	false	false	60394	98.790	8	100.000
+chrM	12811	T	C	transition	m.12811T>C	ND5	ND5:Y159H	55.56%	H3m	H3m	Possible LHON factor	236	0	1038	0	true	true	false	false	681	1.114	0	0.000
+chrM	14501	A	G	transition		ND6	ND6:I58T	77.78%	H3m	H3m		0	0	5633	0	true	false	false	false	26	0.043	8	100.000
+chrM	15326	A	G	transition		Cytb	Cytb:T194A	17.78%	H3m	H3m		0	0	1219	0	true	false	false	false	60299	98.634	8	100.000
+chrM	16311	T	C	transition		ATT<br>CR:Control Region<br>CR:HVS1/HV1<br>CR:7S-like	non-coding		H3m	H3m		0	0	376	0	true	false	false	false	11703	19.143	7	87.500
+chrM	16519	T	C	transition		ATT<br>CR:Control Region<br>CR:7S-like	non-coding		H3m	H3m		0	0	432	0	true	false	false	false	38046	62.234	8	100.000
+
