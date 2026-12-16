@@ -1,15 +1,29 @@
 import csv
 import matplotlib.pyplot as plt
 import json
+import yaml
 from pathlib import Path
 from collections import Counter
-GENOTEK_DIR = Path(r"C:\Users\arina\Desktop\genotek")
 
+# Корневая папка проекта
+PROJECT_DIR = Path(__file__).resolve().parents[1]
+
+# Загружаем настройки
+CONFIG_PATH = PROJECT_DIR / "config" / "config.yaml"
+
+with open(CONFIG_PATH, "r", encoding="utf-8") as file:
+    config = yaml.safe_load(file)
+
+# Настройки Genotek
+genotek_config = config["genotek_pilot"]
+
+GENOTEK_DIR = Path(genotek_config["data_dir"])
 MT_JSONL = GENOTEK_DIR / "mt.jsonl"
 FASTA_DIR = GENOTEK_DIR / "fasta"
 
-RESULTS_DIR = GENOTEK_DIR / "results"
+RESULTS_DIR = PROJECT_DIR / genotek_config["output_dir"]
 RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+
 results_dir = RESULTS_DIR
 
 records = []

@@ -27,3 +27,7 @@ exploratory_analysis:
   make_figures: true
   fail_fast: false
   verbose: false
+
+genotek_pilot:
+  data_dir: "C:/Users/arina/Desktop/genotek"
+  output_dir: "data/processed/pilot_Arina"
