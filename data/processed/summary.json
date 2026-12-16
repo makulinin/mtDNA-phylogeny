@@ -1,0 +1,14 @@
+{
+    "n_sequences": 2504,
+    "n_unique_ids": 2504,
+    "n_unique_sequences": 2370,
+    "mean_length": 16569.0,
+    "median_length": 16569.0,
+    "std_length": 0.0,
+    "min_length": 16569,
+    "max_length": 16569,
+    "mean_gc": 0.44403245350019477,
+    "total_ambiguous": 3487,
+    "n_sequences_with_N": 2504,
+    "n_sequences_with_invalid": 0
+}

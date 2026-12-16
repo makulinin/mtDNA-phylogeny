@@ -27,3 +27,13 @@ exploratory_analysis:
   make_figures: true
   fail_fast: false
   verbose: false
+
+prepare_sequences:
+  sequences_dir: data/mtgenome_fasta
+  output_dir: data/processed/
+  rcrs_fasta: data/NC_012920.1.fna
+  log_file: logs/prepare_sequences/prepare_sequences.log
+  genome_length_min: 16500  # mitoLEAF
+  genome_length_max: 16619  # mitoLEAF
+  max_N: 30
+  max_amb: 30
