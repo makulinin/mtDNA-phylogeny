@@ -1,0 +1,29 @@
+merge_tables:
+  variants_dir: data/variants
+  heteroplasmy_dir: data/variants
+  haplogroups_dir: data/haplogroups
+  output_dir: data/processed
+  log_file: logs/merge_tables.log
+
+  frequency_tolerance: 0.05
+  progress_every: 100
+
+  tsv_only: false
+  fail_fast: false
+  verbose: false
+
+exploratory_analysis:
+  # Paths are relative to the project root, or absolute.
+  master_file: data/processed/master_variants.parquet
+  sample_statistics_file: data/processed/sample_statistics.tsv
+  output_dir: data/processed/eda
+  log_file: logs/exploratory_analysis.log
+  genome_length: 16569
+  min_group_size: 20
+  outlier_threshold: 3.5
+  cluster_window: 50
+  cluster_min_sites: 3
+  top_n: 20
+  make_figures: true
+  fail_fast: false
+  verbose: false
