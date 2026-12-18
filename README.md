@@ -1,4 +1,4 @@
-<img width="2136" height="2004" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/5d0bfdb6-dea0-43ee-ae77-f3a5764451c9" /># mtDNA-phylogeny
+# mtDNA-phylogeny
 Репозиторий для курсового проекта по мтДНК.
 
 ## Задачи Михаила
