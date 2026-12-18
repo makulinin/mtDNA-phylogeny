@@ -16,7 +16,7 @@ exploratory_analysis:
   # Paths are relative to the project root, or absolute.
   master_file: data/processed/master_variants.parquet
   sample_statistics_file: data/processed/sample_statistics.tsv
-  output_dir: data/processed/eda
+  output_dir: results/eda
   log_file: logs/exploratory_analysis.log
   genome_length: 16569
   min_group_size: 20
