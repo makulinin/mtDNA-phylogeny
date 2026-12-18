@@ -6,7 +6,7 @@ and architectural decisions made during the project.
 ## Decision index
 
 | ID | Date | Category | Decision | Status |
-|----|------|----------|----------|--------|
+|D-001|2026-12-16|Preprocessing|Использование якоря, дублирования и RC|Done|
 
 ---
 
@@ -35,3 +35,4 @@ and architectural decisions made during the project.
 
 ### Необходимые доработки
 Сохранение статистики нормализации. Вынесение параметров нормализации в конфиг.
+
