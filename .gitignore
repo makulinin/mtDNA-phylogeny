@@ -225,3 +225,5 @@ __marimo__/
 # Sensitive data
 data/
 logs/
+provenance/
+results/
