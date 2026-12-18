@@ -205,6 +205,65 @@ with ExperimentRun(
 
 Разбор обозначений замен, инделов и обратных мутаций, нормализация координат и работа с мутационными мотивами. Правила должны учитывать выбранный референс мтДНК и особенности разных источников данных.
 
+TODO:
+Работа с мутациями
+get_edge_mutations(u, v)	Получение мутаций конкретного ребра
+get_path_mutations(u, v)	Получение упорядоченных мутаций вдоль пути
+get_node_signature(node)	Восстановление полной мутационной сигнатуры узла
+get_ancestral_state(node, position)	Получение состояния заданной позиции
+find_mutation(mutation)	Поиск рёбер с заданной мутацией
+find_mutation_position(position)	Поиск всех изменений заданной позиции
+find_recurrent_mutations()	Поиск повторных мутаций
+find_back_mutations()	Поиск обратных мутаций
+get_mutation_frequency()	Частота появления мутаций на рёбрах дерева
+get_mutation_distance(u, v)	Расстояние по числу мутационных событий
+validate_mutation_path(node)	Проверка согласованности мутационных переходов
+
+Работа с образцами
+assign_sample(sample_id, node)	Сопоставление образца с узлом
+remove_sample(sample_id)	Удаление назначения
+get_sample_node(sample_id)	Получение узла образца
+get_node_samples(node)	Получение непосредственно размещённых образцов
+get_subtree_samples(node)	Получение образцов всего поддерева
+get_direct_count(node)	Прямое число носителей
+get_total_count(node)	Суммарное число носителей
+calculate_carrier_counts()	Расчёт числа носителей для всех узлов
+get_unplaced_samples()	Получение неразмещённых образцов из зарегистрированной выборки
+validate_assignments()	Проверка уникальности и корректности назначений
+
+Преобразование графа
+prune_leaves(nodes)	Удаление заданных терминальных узлов
+prune_to_samples(samples)	Сохранение ветвей, необходимых для заданных образцов
+remove_placeholders()	Обработка служебных узлов, например H1* в YFull
+collapse_unary_nodes()	Сжатие узлов с единственным потомком
+collapse_clade(node)	Схлопывание клады
+extract_induced_tree(nodes)	Построение минимального корневого поддерева для заданных узлов
+reroot(node)	Изменение корня с переаннотацией направленных мутаций
+relabel_nodes(mapping)	Переименование узлов
+to_undirected()	Преобразование в неориентированный граф
+
+Статистика по графу
+get_statistics()	Полная сводная статистика
+get_degree_distribution()	Распределение степеней узлов
+get_depth_distribution()	Распределение глубины
+get_branch_length_distribution()	Распределение длин ветвей
+get_mutation_count_distribution()	Распределение количества мутаций на рёбрах
+get_clade_size_distribution()	Распределение размеров клад
+get_carrier_distribution()	Распределение числа носителей
+get_polytomies()	Поиск политомий
+get_diameter()	Диаметр дерева
+
+Экспорт
+to_newick()	Экспорт топологии и длин ветвей
+to_graphml()	Экспорт графа с сериализованными атрибутами
+to_json()	Экспорт в унифицированном формате
+to_nodes_dataframe()	Таблица узлов
+to_edges_dataframe()	Таблица рёбер
+to_samples_dataframe()	Таблица размещённых образцов
+to_tsv()	Сохранение таблиц
+to_networkx()	Получение объекта NetworkX
+
+
 ### metrics.py
 
 Метрики согласованности гаплогрупп, сравнения топологий, оценки монофилетичности и качества размещения последовательностей.

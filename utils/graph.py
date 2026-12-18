@@ -30,11 +30,14 @@ class PhylogeneticGraph:
         "verified",
     ) 
     
-    def __init__(self, G: nx.DiGraph):
+    def __init__(self, G: nx.DiGraph, reference: str = "rCRS"):
         self.G = G
         self.nodes = self.G.nodes
         self.edges = self.G.edges
-    
+        self.root = self.get_root()
+        self.reference = reference
+        self.root_signature = None #TODO
+        
     @classmethod
     def from_mitoleaf(
         cls,
@@ -712,3 +715,4 @@ class PhylogeneticGraph:
         предки всегда предшествуют потомкам.
         """
         return nx.topological_sort(self.G)
+    
