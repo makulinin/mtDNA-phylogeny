@@ -207,17 +207,17 @@ with ExperimentRun(
 
 TODO:
 Работа с мутациями
-get_edge_mutations(u, v)	Получение мутаций конкретного ребра
-get_path_mutations(u, v)	Получение упорядоченных мутаций вдоль пути
-get_node_signature(node)	Восстановление полной мутационной сигнатуры узла
-get_ancestral_state(node, position)	Получение состояния заданной позиции
-find_mutation(mutation)	Поиск рёбер с заданной мутацией
-find_mutation_position(position)	Поиск всех изменений заданной позиции
-find_recurrent_mutations()	Поиск повторных мутаций
-find_back_mutations()	Поиск обратных мутаций
-get_mutation_frequency()	Частота появления мутаций на рёбрах дерева
-get_mutation_distance(u, v)	Расстояние по числу мутационных событий
-validate_mutation_path(node)	Проверка согласованности мутационных переходов
+get_edge_mutations(u, v)	Получение мутаций конкретного ребра +
+get_path_mutations(u, v)	Получение упорядоченных мутаций вдоль пути +
+get_node_signature(node)	Восстановление полной мутационной сигнатуры узла +
+get_ancestral_state(node, position)	Получение состояния заданной позиции +
+find_mutation(mutation)	Поиск рёбер с заданной мутацией +
+find_mutation_position(position)	Поиск всех изменений заданной позиции +
+find_recurrent_mutations()	Поиск повторных мутаций +
+find_back_mutations()	Поиск обратных мутаций +
+get_mutation_frequency()	Частота появления мутаций на рёбрах дерева +
+get_mutation_distance(u, v)	Расстояние по числу мутационных событий +
+validate_mutation_path(node)	Проверка согласованности мутационных переходов +
 
 Работа с образцами
 assign_sample(sample_id, node)	Сопоставление образца с узлом
