@@ -15,15 +15,16 @@ from itertools import islice, pairwise
 import re
 from pathlib import Path
 from copy import deepcopy
-from collections.abc import Hashable, Iterable, Iterator
+from collections.abc import Hashable, Iterable, Iterator, Mapping
 import json
 from numbers import Real
 from math import isfinite
 from typing import Any
 from collections import Counter
 from typing import Literal
+from .graph_export import GraphExport
 
-class PhylogeneticGraph:
+class PhylogeneticGraph(GraphExport):
     """Ориентированное филогенетическое дерево с аннотациями мутаций."""
 
     # Class attributes
@@ -83,6 +84,14 @@ class PhylogeneticGraph:
                        mutations_are_branch_events=self.mutations_are_branch_events)
         if reference_parent is not None:
             self.add_reference_node(reference_parent)
+        self.sample_to_node: dict[str, Hashable] = {}
+        for node, data in self.nodes(data=True):
+            for sample_id in data.get("assigned_samples", set()):
+                if sample_id in self.sample_to_node:
+                    raise ValueError(f"Duplicate sample assignment: {sample_id!r}")
+                self.sample_to_node[sample_id] = node
+        self.registered_samples: set[str] = self.G.graph.setdefault("registered_samples", set(self.sample_to_node))
+
 
     @staticmethod
     def _normalize_sequence(sequence: Seq | None) -> Seq | None:
@@ -291,6 +300,9 @@ class PhylogeneticGraph:
             raise ValueError("Cannot remove the root node")
         parent = self.get_parent(node_name)
         nodes_to_remove = nx.descendants(self.G, node_name) | {node_name}
+        for node in nodes_to_remove:
+            for sample_id in self.get_node_samples(node):
+                self.remove_sample(sample_id)
         self.G.remove_nodes_from(nodes_to_remove)
         if parent is not None:
             self.G.nodes[parent]["is_leaf"] = self.G.out_degree(parent) == 0
@@ -1141,3 +1153,457 @@ class PhylogeneticGraph:
             report["error"] = str(exc)
 
         return report
+    
+    # Working with samples
+    
+    def assign_sample(self, sample_id: str, node: Hashable) -> None:
+        """Назначает образец узлу. При повторном назначении перемещает образец."""
+        self._require_node(node)
+        if self.sample_to_node.get(sample_id) == node:
+            return
+        self.remove_sample(sample_id)
+        self.nodes[node].setdefault("assigned_samples", set()).add(sample_id)
+        self.sample_to_node[sample_id] = node
+        self.registered_samples.add(sample_id)
+
+    def remove_sample(self, sample_id: str) -> bool:
+        """Удаляет назначение образца. Возвращает False, если образец не назначен."""
+        if sample_id not in self.sample_to_node:
+            return False
+        node = self.sample_to_node[sample_id]
+        self.nodes[node]["assigned_samples"].remove(sample_id)
+        del self.sample_to_node[sample_id]
+        return True
+
+    def get_sample_node(self, sample_id: str) -> Hashable | None:
+        """Возвращает узел размещения образца или None при отсутствии назначения."""
+        return self.sample_to_node.get(sample_id)
+
+    def get_node_samples(self, node: Hashable) -> set[str]:
+        """Возвращает копию множества непосредственно размещённых образцов."""
+        self._require_node(node)
+        return self.nodes[node].get("assigned_samples", set()).copy()
+    
+    def get_subtree_samples(self, node: Hashable) -> set[str]:
+        """Возвращает множество образцов, размещённых в узле и всех его потомках."""
+        self._require_node(node)
+        samples = self.get_node_samples(node)
+        for descendant in self.get_descendants(node):
+            samples.update(self.nodes[descendant].get("assigned_samples", set()))
+        return samples
+
+    def get_direct_count(self, node: Hashable) -> int:
+        """Возвращает количество непосредственно размещённых в узле образцов."""
+        self._require_node(node)
+        return len(self.nodes[node].get("assigned_samples", set()))
+
+    def get_total_count(self, node: Hashable) -> int:
+        """Возвращает суммарное количество образцов в поддереве."""
+        return self.get_direct_count(node) + sum(self.get_direct_count(descendant) for descendant in self.get_descendants(node))
+    
+    def register_samples(self, sample_ids: Iterable[str]) -> None:
+        """Регистрирует образцы без назначения филогенетическим узлам."""
+        self.registered_samples.update(sample_ids)
+        
+    def calculate_carrier_counts(self) -> dict[Hashable, dict[str, int]]:
+        """Рассчитывает и сохраняет прямое и суммарное число носителей для всех узлов."""
+        if not self.is_arborescence():
+            raise ValueError("Expected an arborescence")
+        counts = {}
+        for node in reversed(list(self.topological_sort())):
+            direct_count = self.get_direct_count(node)
+            total_count = direct_count + sum(counts[child]["total_count"] for child in self.get_children(node))
+            counts[node] = {"direct_count": direct_count, "total_count": total_count}
+            self.nodes[node].update(counts[node])
+        return counts
+    
+    def get_unplaced_samples(self) -> set[str]:
+        """Возвращает зарегистрированные образцы, не назначенные ни одному узлу."""
+        return self.registered_samples.difference(self.sample_to_node)\
+            
+    def validate_assignments(self) -> dict[str, Any]:
+        """Проверяет уникальность, корректность и согласованность назначений образцов."""
+        sample_nodes: dict[str, list[Hashable]] = {}
+        invalid_attributes = []
+        for node, data in self.nodes(data=True):
+            samples = data.get("assigned_samples", set())
+            if not isinstance(samples, set) or any(not isinstance(s, str) or not s.strip() for s in samples):
+                invalid_attributes.append(node)
+                continue
+            for sample_id in samples:
+                sample_nodes.setdefault(sample_id, []).append(node)
+
+        duplicates = {s: nodes for s, nodes in sample_nodes.items() if len(nodes) > 1}
+        missing_nodes = {s: node for s, node in self.sample_to_node.items() if node not in self.G}
+        missing_assignments = set(sample_nodes) - self.sample_to_node.keys()
+        orphan_assignments = set(self.sample_to_node) - sample_nodes.keys()
+        inconsistent_assignments = {s: {"indexed_node": node, "actual_nodes": sample_nodes[s]}
+                                    for s, node in self.sample_to_node.items()
+                                    if s in sample_nodes and sample_nodes[s] != [node]}
+        unregistered_samples = (set(sample_nodes) | self.sample_to_node.keys()) - self.registered_samples
+
+        report = {"duplicates": duplicates, "missing_nodes": missing_nodes,
+                "missing_assignments": missing_assignments, "orphan_assignments": orphan_assignments,
+                "inconsistent_assignments": inconsistent_assignments, "unregistered_samples": unregistered_samples,
+                "invalid_attributes": invalid_attributes}
+        report["valid"] = not any(report.values())
+        report["n_registered"] = len(self.registered_samples)
+        report["n_placed"] = len(self.sample_to_node)
+        report["n_unplaced"] = len(self.get_unplaced_samples())
+        return report
+    
+    # Graph transformations
+    
+    def _refresh_topology(self) -> None:
+        """Обновляет признаки листьев и сбрасывает сохранённые числа носителей."""
+        for node, data in self.nodes(data=True):
+            data["is_leaf"] = self.G.out_degree(node) == 0
+            data.pop("direct_count", None)
+            data.pop("total_count", None)
+
+    def _delete_nodes(self, nodes: set[Hashable]) -> None:
+        """Удаляет узлы и назначения, сохраняя регистрацию образцов."""
+        if self.root in nodes:
+            raise ValueError("Cannot remove the root")
+        for node in nodes:
+            for sample_id in self.get_node_samples(node):
+                self.remove_sample(sample_id)
+        self.G.remove_nodes_from(nodes)
+        self._refresh_topology()
+
+    def _ancestor_closure(self, nodes: Iterable[Hashable], root: Hashable) -> set[Hashable]:
+        """Возвращает объединение путей от заданного корня к узлам."""
+        keep = {root}
+        for node in nodes:
+            self._require_node(node)
+            while node not in keep:
+                keep.add(node)
+                node = self.get_parent(node)
+                if node is None:
+                    raise ValueError("Node is outside the selected subtree")
+        return keep
+    
+    def prune_leaves(self, nodes: Iterable[Hashable]) -> set[Hashable]:
+        """Удаляет заданные листья и возвращает их идентификаторы."""
+        nodes = set(nodes)
+        for node in nodes:
+            self._require_node(node)
+            if node == self.root or self.G.out_degree(node) != 0:
+                raise ValueError(f"Not a removable leaf: {node!r}")
+        self._delete_nodes(nodes)
+        return nodes
+    
+    def prune_to_samples(self, samples: Iterable[str]) -> set[Hashable]:
+        """Оставляет пути от корня к выбранным образцам и только их назначения."""
+        samples = set(samples)
+        missing = samples - self.sample_to_node.keys()
+        if missing:
+            raise ValueError(f"Samples are not placed: {missing!r}")
+        keep = self._ancestor_closure((self.sample_to_node[s] for s in samples), self.root)
+        for sample_id in self.sample_to_node.keys() - samples:
+            self.remove_sample(sample_id)
+        removed = set(self.nodes) - keep
+        self._delete_nodes(removed)
+        return removed
+    
+    def remove_placeholders(self, *, reassign_samples: bool = False) -> set[Hashable]:
+        """Удаляет терминальные служебные узлы; занятые сохраняет по умолчанию."""
+        removed = set()
+        for node, data in self.nodes(data=True):
+            if node == self.root or node == self.reference or data.get("is_reference") or self.G.out_degree(node):
+                continue
+            is_star = data.get("is_star") or (self.G.graph.get("reference_source") == "YFull" and isinstance(node, str) and node.endswith("*"))
+            if not is_star:
+                continue
+            samples = self.get_node_samples(node)
+            if samples and not reassign_samples:
+                continue
+            for sample_id in samples:
+                self.assign_sample(sample_id, self.get_parent(node))
+            removed.add(node)
+        self._delete_nodes(removed)
+        return removed
+    
+    def collapse_unary_nodes(self) -> dict[Hashable, Hashable]:
+        """Сжимает незанятые некорневые узлы с одним потомком."""
+        if not self.is_arborescence():
+            raise ValueError("Expected an arborescence")
+        if not self.mutations_are_branch_events:
+            raise ValueError("Mutation direction has not been confirmed")
+        removed = {}
+        for node in reversed(list(self.topological_sort())):
+            if node == self.root or node == self.reference or self.nodes[node].get("is_reference") or self.G.out_degree(node) != 1 or self.get_direct_count(node):
+                continue
+            parent, child = self.get_parent(node), self.get_children(node)[0]
+            if child == self.reference or self.nodes[child].get("is_reference"):
+                continue
+            first, second = self.edges[parent, node], self.edges[node, child]
+            a, b = self._copy_mutations(first.get("mutations")), self._copy_mutations(second.get("mutations"))
+            # Не смешиваем известную часть истории с неизвестной.
+            if (a is None) != (b is None):
+                continue
+            mutations = None if a is None else a + b
+            x, y = first.get("branch_length"), second.get("branch_length")
+            length = x + y if all(isinstance(z, Real) and not isinstance(z, bool) and isfinite(z) and z >= 0 for z in (x, y)) else None
+            self.G.remove_node(node)
+            self.add_edge(parent, child, mutations=mutations, branch_length=length, verified=False)
+            removed[node] = child
+        self._refresh_topology()
+        return removed
+    
+    def collapse_clade(self, node: Hashable, *, reassign_samples: bool = False) -> set[Hashable]:
+        """Превращает корень клады в лист; перенос назначений требует разрешения."""
+        self._require_node(node)
+        removed = self.get_descendants(node)
+        if any(n == self.reference or self.nodes[n].get("is_reference") for n in removed):
+            raise ValueError("Clade contains the reference node")
+        samples = {s for n in removed for s in self.get_node_samples(n)}
+        if samples and not reassign_samples:
+            raise ValueError("Clade contains placed samples; enable reassign_samples")
+        for sample_id in samples:
+            self.assign_sample(sample_id, node)
+        self._delete_nodes(removed)
+        return removed
+    
+    def extract_induced_tree(self, nodes: Iterable[Hashable], *, keep_root: bool = False) -> PhylogeneticGraph:
+        """Создаёт независимое минимальное корневое поддерево для заданных узлов."""
+        nodes = set(nodes)
+        if not nodes:
+            raise ValueError("Node collection is empty")
+        for node in nodes:
+            self._require_node(node)
+        root = self.root if keep_root else self.get_mrca(nodes)
+        keep = self._ancestor_closure(nodes, root)
+        G = deepcopy(self.G.subgraph(keep).copy())
+        root_sequence = self.root_sequence
+        relative = self.root_signature_is_reference_relative
+        if root != self.root:
+            root_sequence = self.reconstruct_sequence(root) if self.root_sequence is not None and self.mutations_are_branch_events else None
+            G.graph.update(root=root, root_mutations=None, root_branch_length=None)
+            G.graph.pop("source_root_mutations", None)
+            G.graph.pop("incoming_edge", None)
+            relative = False
+        result = type(self)(G, reference=self.reference, reference_sequence=self.reference_sequence, root_sequence=root_sequence, root_signature_is_reference_relative=relative, mutations_are_branch_events=self.mutations_are_branch_events)
+        result._refresh_topology()
+        return result
+    
+    def reroot(self, node: Hashable) -> None:
+        """Меняет корень и инвертирует направленные события на перевёрнутых рёбрах."""
+        self._require_node(node)
+        if node == self.root:
+            return
+        if node == self.reference or self.nodes[node].get("is_reference"):
+            raise ValueError("Reference must remain a leaf")
+        if not self.is_arborescence() or not self.mutations_are_branch_events or self.root_sequence is None:
+            raise ValueError("Expected a rooted tree with confirmed events and root sequence")
+        path = self.get_root_path(node)
+        sequence = MutableSeq(str(self.root_sequence))
+        reversed_edges = []
+        # Сначала проверяем весь путь, не меняя граф.
+        for u, v in pairwise(path):
+            events = []
+            for mutation in self.get_edge_mutations(u, v):
+                position, ref, alt = self.parse_mutation(mutation)
+                if not 1 <= position <= len(sequence):
+                    raise ValueError(f"Invalid mutation position: {position}")
+                current = sequence[position - 1]
+                if current not in "ACGT" or (ref is not None and ref != current) or current == alt:
+                    raise ValueError(f"Inconsistent mutation {mutation!r} on edge {(u, v)!r}")
+                events.append(f"{alt}{position}{current}")
+                sequence[position - 1] = alt
+            data = deepcopy(self.edges[u, v])
+            data.update(mutations=events[::-1], mutation_count=len(events), verified=False)
+            reversed_edges.append((v, u, data))
+        new_sequence = Seq(str(sequence))
+        signature = self.get_sequence_mutations(self.reference_sequence, new_sequence) if self.reference_sequence is not None else None
+        self.G.remove_edges_from(pairwise(path))
+        self.G.add_edges_from(reversed_edges)
+        self.root, self.root_sequence, self.root_signature = node, new_sequence, signature
+        self.root_signature_is_reference_relative = signature is not None
+        self.G.graph.update(root=node, root_mutations=signature, root_signature_is_reference_relative=self.root_signature_is_reference_relative, root_branch_length=None, rooted=False)
+        self.G.graph.pop("source_root_mutations", None)
+        self.G.graph.pop("incoming_edge", None)
+        self._refresh_topology()
+        
+    def relabel_nodes(self, mapping: Mapping[Hashable, Hashable]) -> None:
+        """Одновременно переименовывает узлы, обновляя корень и индекс образцов."""
+        mapping = dict(mapping)
+        for node in mapping:
+            self._require_node(node)
+        targets = {mapping.get(node, node) for node in self.nodes}
+        if None in targets or len(targets) != len(self.G):
+            raise ValueError("Node labels must be unique and not None")
+        reference = mapping.get(self.reference, self.reference)
+        if not isinstance(reference, str) or not reference.strip() or (self.reference not in self.G and reference in targets):
+            raise ValueError("Invalid or reserved reference label")
+        root = mapping.get(self.root, self.root)
+        # Двухэтапное переименование поддерживает обмен идентификаторами.
+        changes = {u: v for u, v in mapping.items() if u != v}
+        temporary = {u: object() for u in changes}
+        nx.relabel_nodes(self.G, temporary, copy=False)
+        nx.relabel_nodes(self.G, {temporary[u]: v for u, v in changes.items()}, copy=False)
+        for u, v in changes.items():
+            if self.nodes[v].get("name") == u:
+                self.nodes[v]["name"] = v
+        self.root, self.reference = root, reference
+        self.G.graph.update(root=root, reference=reference)
+        for sample_id, node in self.sample_to_node.items():
+            self.sample_to_node[sample_id] = mapping.get(node, node)
+            
+    def to_undirected(self) -> nx.Graph:
+        """Возвращает независимый неориентированный граф с исходными направлениями событий."""
+        G = self.G.to_undirected()
+        for u, v in self.edges:
+            G.edges[u, v]["mutation_direction"] = (u, v)
+        return G
+    
+    # Graph statistics
+    
+    def get_degree_distribution(self, mode: Literal["in", "out", "total"] = "out") -> dict[int, int]:
+        """Возвращает распределение входящих, исходящих или полных степеней."""
+        if mode not in {"in", "out", "total"}:
+            raise ValueError(f"Unknown degree mode: {mode!r}")
+        degrees = {"in": self.G.in_degree, "out": self.G.out_degree, "total": self.G.degree}[mode]
+        return dict(sorted(Counter(degree for _, degree in degrees).items()))
+
+    def get_depth_distribution(self) -> dict[int, int]:
+        """Возвращает распределение расстояний от корня в числе рёбер."""
+        depths = nx.single_source_shortest_path_length(self.G, self.root)
+        return dict(sorted(Counter(depths.values()).items()))
+
+    def _stat_edges(self, include_reference: bool) -> Iterable[tuple[Hashable, Hashable, dict[str, Any]]]:
+        """Перебирает рёбра, при необходимости исключая ребро референса."""
+        for u, v, data in self.edges(data=True):
+            if include_reference or (v != self.reference and not self.nodes[v].get("is_reference", False)):
+                yield u, v, data
+                
+    def get_branch_length_distribution(self, include_reference: bool = False) -> dict[float, int]:
+        """Возвращает распределение известных длин ветвей; None исключается."""
+        counts: Counter[float] = Counter()
+        for u, v, data in self._stat_edges(include_reference):
+            length = data.get("branch_length")
+            if length is None:
+                continue
+            if not isinstance(length, Real) or isinstance(length, bool) or not isfinite(length) or length < 0:
+                raise ValueError(f"Invalid branch length on edge {(u, v)!r}: {length!r}")
+            counts[float(length)] += 1
+        return dict(sorted(counts.items()))
+
+    def get_mutation_count_distribution(self, include_reference: bool = False) -> dict[int, int]:
+        """Возвращает распределение числа аннотированных событий на рёбрах."""
+        if not self.mutations_are_branch_events:
+            raise ValueError("Mutation direction and edge semantics have not been confirmed")
+        counts: Counter[int] = Counter()
+        for _, _, data in self._stat_edges(include_reference):
+            mutations = data.get("mutations")
+            if mutations is None:
+                continue
+            if not isinstance(mutations, list) or any(not isinstance(m, str) or not m.strip() for m in mutations):
+                raise ValueError("Invalid mutation annotation")
+            counts[len(mutations)] += 1
+        return dict(sorted(counts.items()))
+
+    def _sum_subtree_values(self, values: dict[Hashable, int]) -> dict[Hashable, int]:
+        """Суммирует значения узлов по поддеревьям в обратном топологическом порядке."""
+        if not self.is_arborescence():
+            raise ValueError("Expected an arborescence")
+        totals = values.copy()
+        for node in reversed(list(self.topological_sort())):
+            parent = self.get_parent(node)
+            if parent is not None:
+                totals[parent] += totals[node]
+        return totals
+
+    def get_clade_size_distribution(self, mode: Literal["leaves", "nodes"] = "leaves", *, include_leaves: bool = True) -> dict[int, int]:
+        """Возвращает распределение размеров поддеревьев по листьям или всем узлам."""
+        if mode not in {"leaves", "nodes"}:
+            raise ValueError(f"Unknown clade size mode: {mode!r}")
+        sizes = self._sum_subtree_values({node: int(mode == "nodes" or degree == 0) for node, degree in self.G.out_degree})
+        return dict(sorted(Counter(size for node, size in sizes.items() if include_leaves or self.G.out_degree(node) > 0).items()))
+
+
+    def get_carrier_distribution(self, mode: Literal["direct", "total"] = "total") -> dict[int, int]:
+        """Возвращает распределение прямого или суммарного числа носителей."""
+        if mode not in {"direct", "total"}:
+            raise ValueError(f"Unknown carrier mode: {mode!r}")
+        counts = {node: self.get_direct_count(node) for node in self.nodes}
+        if mode == "total":
+            counts = self._sum_subtree_values(counts)
+        return dict(sorted(Counter(counts.values()).items()))
+
+    def get_polytomies(self, min_children: int = 3) -> dict[Hashable, list[Hashable]]:
+        """Возвращает узлы с минимум min_children непосредственными потомками."""
+        if not isinstance(min_children, int) or isinstance(min_children, bool) or min_children < 3:
+            raise ValueError("min_children must be an integer >= 3")
+        return {node: self.get_children(node) for node, degree in self.G.out_degree if degree >= min_children}
+
+    def get_diameter(self) -> int:
+        """Возвращает максимальное топологическое расстояние между двумя узлами."""
+        if not self.is_arborescence():
+            raise ValueError("Expected an arborescence")
+        G = self.G.to_undirected(as_view=True)
+        distances = nx.single_source_shortest_path_length(G, self.root)
+        farthest = max(distances, key=distances.__getitem__)
+        return max(nx.single_source_shortest_path_length(G, farthest).values())
+
+    def get_statistics(self, include_reference: bool = False) -> dict[str, Any]:
+        """Возвращает сводную статистику топологии, ветвей, мутаций и носителей."""
+        if not self.is_arborescence():
+            raise ValueError("Expected an arborescence")
+        n_nodes, n_edges = self.G.number_of_nodes(), self.G.number_of_edges()
+        degrees, depths = self.get_degree_distribution(), self.get_depth_distribution()
+        lengths = self.get_branch_length_distribution(include_reference)
+        mutations = self.get_mutation_count_distribution(include_reference) if self.mutations_are_branch_events else None
+        direct, total = self.get_carrier_distribution("direct"), self.get_carrier_distribution("total")
+        clades, polytomies = self.get_clade_size_distribution(), self.get_polytomies()
+        n_stat_edges = sum(1 for _ in self._stat_edges(include_reference))
+        n_lengths = sum(lengths.values())
+        n_mutations = sum(mutations.values()) if mutations is not None else None
+        total_length = sum(length * count for length, count in lengths.items())
+        total_mutations = sum(size * count for size, count in mutations.items()) if mutations is not None else None
+        return {
+            "topology": {
+                "n_nodes": n_nodes,
+                "n_edges": n_edges,
+                "root": self.root,
+                "n_leaves": degrees.get(0, 0),
+                "n_internal_nodes": n_nodes - degrees.get(0, 0),
+                "n_unary_nodes": degrees.get(1, 0),
+                "n_polytomies": len(polytomies),
+                "max_degree": max(degrees),
+                "max_depth": max(depths),
+                "mean_depth": sum(depth * count for depth, count in depths.items()) / n_nodes,
+                "diameter": self.get_diameter()
+            },
+            "branches": {
+                "include_reference": include_reference,
+                "n_edges": n_stat_edges,
+                "n_known_lengths": n_lengths,
+                "n_unknown_lengths": n_stat_edges - n_lengths,
+                "total_known_length": total_length,
+                "mean_length": total_length / n_lengths if n_lengths else None
+            },
+            "mutations": {
+                "branch_events_confirmed": self.mutations_are_branch_events,
+                "n_annotated_edges": n_mutations,
+                "n_unknown_edges": n_stat_edges - n_mutations if n_mutations is not None else None,
+                "total_events": total_mutations,
+                "mean_per_annotated_edge": total_mutations / n_mutations if n_mutations else None
+            },
+            "samples": {
+                "n_registered": len(self.registered_samples),
+                "n_placed": len(self.sample_to_node),
+                "n_unplaced": len(self.registered_samples - self.sample_to_node.keys()),
+                "n_occupied_nodes": n_nodes - direct.get(0, 0)
+            },
+            "distributions": {
+                "out_degree": degrees,
+                "depth": depths,
+                "branch_length": lengths,
+                "mutation_count": mutations,
+                "clade_size": clades,
+                "direct_carriers": direct,
+                "total_carriers": total
+            },
+            "polytomies": polytomies
+        }

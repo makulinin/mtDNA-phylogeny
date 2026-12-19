@@ -6,7 +6,7 @@ from pathlib import Path
 
 import networkx as nx
 from Bio.Seq import Seq
-from graph import PhylogeneticGraph
+from utils.graph import PhylogeneticGraph
 
 
 class TestPhylogeneticGraph(unittest.TestCase):
