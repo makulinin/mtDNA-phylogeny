@@ -1,0 +1,2289 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>PhylogeneticGraph — документация</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}body{margin:0;color:#1f3038;background:#f7fafb;font:15px/1.65 system-ui,-apple-system,Segoe UI,sans-serif}header{position:sticky;top:0;z-index:3;background:#124b54;color:white;padding:13px 28px;display:flex;align-items:center;gap:14px;box-shadow:0 2px 9px #102e3822}header svg{width:37px;height:37px}header b{font-size:17px}header small{display:block;color:#c7e9e9;font-size:12px}header a{margin-left:auto;color:white;text-decoration:none;font-size:13px}aside{width:260px;position:fixed;top:65px;bottom:0;padding:24px 18px;overflow:auto;background:white;border-right:1px solid #dfe8eb}aside h4{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:#597079;margin:8px 0}aside a{display:block;text-decoration:none;color:#29474f;padding:5px 8px;border-radius:5px;font-size:13px}aside a:hover{background:#e6f4f3;color:#087e80}main{max-width:1180px;margin-left:260px;padding:35px 48px 80px}section{background:white;border:1px solid #e0e8e9;border-radius:12px;padding:32px 38px;margin-bottom:25px}h1{font-size:32px;line-height:1.2;letter-spacing:-.7px;color:#134e58;margin:0 0 20px}h2{font-size:22px;color:#174e57;margin-top:30px;border-bottom:1px solid #dce8e9;padding-bottom:7px}h3{font-size:17px;color:#205963}a{color:#087e80}pre{background:#edf3f5;border:1px solid #dae6e9;border-radius:7px;padding:14px;overflow:auto;line-height:1.5}code{font:13px/1.55 ui-monospace,Consolas,monospace;background:#edf3f5;border-radius:3px;padding:1px 3px}pre code{padding:0}table{border-collapse:collapse;width:100%;margin:16px 0;font-size:13px;display:block;overflow:auto}td,th{padding:9px 11px;border-bottom:1px solid #dfe8eb;vertical-align:top;text-align:left}th{background:#eaf3f3;color:#134e58}blockquote{margin:18px 0;padding:10px 16px;border-left:3px solid #087e80;background:#eff8f7}input{width:100%;border:1px solid #d3e2e4;border-radius:6px;padding:8px;margin-bottom:15px;font:inherit}footer{color:#637b84;font-size:13px;margin:20px 0} @media(max-width:800px){aside{position:static;width:auto;max-height:230px;border-bottom:1px solid #dfe8eb}main{margin:0;padding:15px}section{padding:20px}header a{display:none}}
+[hidden]{display:none!important} section svg{display:block;margin:18px auto;} </style></head><body><header><svg viewbox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect fill="#087e80" height="64" rx="13" width="64"></rect><path d="M32 13v13M32 26 15 39m17-13 17 13M15 39v12m34-12v12" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="3"></path><g fill="#d5f6ef"><circle cx="32" cy="13" r="4"></circle><circle cx="32" cy="26" r="4"></circle><circle cx="15" cy="39" r="4"></circle><circle cx="49" cy="39" r="4"></circle><circle cx="15" cy="51" r="4"></circle><circle cx="49" cy="51" r="4"></circle></g></svg><div><b>mtDNA-phylogeny / PhylogeneticGraph</b><small>Техническая документация · автономный просмотр</small></div><a href="https://github.com/makulinin/mtDNA-phylogeny">GitHub ↗</a></header><aside><h4>Навигация</h4><input aria-label="Фильтр разделов" id="filter" placeholder="Фильтр разделов"/><a href="#section-index">Главная</a><a href="#section-quickstart">Быстрый старт</a><a href="#section-model">Модель данных</a><a href="#section-import">Импорт</a><a href="#section-topology">Топология</a><a href="#section-mutations">Мутации</a><a href="#section-samples">Образцы</a><a href="#section-transformations">Преобразования</a><a href="#section-statistics">Статистика</a><a href="#section-export">Экспорт</a><a href="#section-validation">Валидация</a><a href="#section-limitations">Ограничения</a><a href="#section-development">Разработчикам</a><a href="#section-api-index">Справочник API</a><a href="#section-api-graph">Основной класс</a><a href="#section-api-graph_import">Импорт</a><a href="#section-api-graph_topology">Топология</a><a href="#section-api-graph_validation">Структурная валидация</a><a href="#section-api-graph_mutations">Мутационные операции</a><a href="#section-api-graph_samples">Размещение образцов</a><a href="#section-api-graph_transformations">Преобразования</a><a href="#section-api-graph_statistics">Статистика</a><a href="#section-api-graph_export">Экспорт</a></aside><main><section id="section-index"><h1>PhylogeneticGraph</h1>
+<p><strong>Техническая документация · mtDNA-phylogeny</strong></p>
+<p>Интерфейс для представления, преобразования и анализа ориентированных филогенетических деревьев митохондриальной ДНК. Единая модель данных позволяет использовать mitoLEAF и YFull MTree как независимые референсы и применять общие методы анализа к каждому из них.</p>
+<p><strong>9 модулей</strong> · <strong>97 публичных операций, включая конструктор</strong> · <strong>110 методов всего</strong></p>
+<p><a href="#section-quickstart">Начать работу</a> <a href="#section-api-index">Справочник API</a></p>
+<h2 id="section-index-руководство">Руководство</h2>
+<ul>
+<li><p><strong>Модель данных и импорт</strong></p>
+<p>Инварианты графа, референсные последовательности, JSON и Newick.</p>
+<p><a href="#section-model">Модель данных</a> · <a href="#section-import">Импорт</a></p>
+</li>
+<li><p><strong>Топология и мутации</strong></p>
+<p>Навигация, расстояния, реконструкция, повторные и обратные события.</p>
+<p><a href="#section-topology">Топология</a> · <a href="#section-mutations">Мутации</a></p>
+</li>
+<li><p><strong>Размещение и преобразования</strong></p>
+<p>Назначения образцов, число носителей, поддеревья и переукоренение.</p>
+<p><a href="#section-samples">Образцы</a> · <a href="#section-transformations">Преобразования</a></p>
+</li>
+<li><p><strong>Статистика и экспорт</strong></p>
+<p>Распределения, сводки и сохранение результатов в переносимых форматах.</p>
+<p><a href="#section-statistics">Статистика</a> · <a href="#section-export">Экспорт</a></p>
+</li>
+</ul>
+<h2 id="section-index-архитектура">Архитектура</h2>
+<svg height="202pt" style="width:100%;height:auto;max-height:300px" viewbox="0.00 0.00 578.10 201.60" width="578pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" id="graph0" transform="scale(1 1) rotate(0) translate(10.8 190.8)">
+<!-- C -->
+<g class="node" id="node1">
+<title>C</title>
+<path d="M332.5,-180C332.5,-180 247.5,-180 247.5,-180 241.5,-180 235.5,-174 235.5,-168 235.5,-168 235.5,-156 235.5,-156 235.5,-150 241.5,-144 247.5,-144 247.5,-144 332.5,-144 332.5,-144 338.5,-144 344.5,-150 344.5,-156 344.5,-156 344.5,-168 344.5,-168 344.5,-174 338.5,-180 332.5,-180" fill="#d8efec" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="290" y="-159.5">PhylogeneticGraph</text>
+</g>
+<!-- I -->
+<g class="node" id="node2">
+<title>I</title>
+<path d="M66,-108C66,-108 12,-108 12,-108 6,-108 0,-102 0,-96 0,-96 0,-84 0,-84 0,-78 6,-72 12,-72 12,-72 66,-72 66,-72 72,-72 78,-78 78,-84 78,-84 78,-96 78,-96 78,-102 72,-108 66,-108" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="39" y="-87.5">GraphImport</text>
+</g>
+<!-- C&#45;&gt;I -->
+<g class="edge" id="edge1">
+<title>C-&gt;I</title>
+<path d="M235.17,-147.09C195.31,-136.79 140.14,-122.15 92,-108 90.58,-107.58 89.14,-107.15 87.69,-106.72" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="88.59,-103.33 78.01,-103.75 86.54,-110.03 88.59,-103.33" stroke="#659196"></polygon>
+</g>
+<!-- T -->
+<g class="node" id="node3">
+<title>T</title>
+<path d="M211.5,-108C211.5,-108 146.5,-108 146.5,-108 140.5,-108 134.5,-102 134.5,-96 134.5,-96 134.5,-84 134.5,-84 134.5,-78 140.5,-72 146.5,-72 146.5,-72 211.5,-72 211.5,-72 217.5,-72 223.5,-78 223.5,-84 223.5,-84 223.5,-96 223.5,-96 223.5,-102 217.5,-108 211.5,-108" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="179" y="-87.5">GraphTopology</text>
+</g>
+<!-- C&#45;&gt;T -->
+<g class="edge" id="edge2">
+<title>C-&gt;T</title>
+<path d="M262.85,-143.88C248.47,-134.81 230.62,-123.55 215.09,-113.76" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="216.58,-110.56 206.26,-108.19 212.85,-116.48 216.58,-110.56" stroke="#659196"></polygon>
+</g>
+<!-- V -->
+<g class="node" id="node4">
+<title>V</title>
+<path d="M363.5,-108C363.5,-108 292.5,-108 292.5,-108 286.5,-108 280.5,-102 280.5,-96 280.5,-96 280.5,-84 280.5,-84 280.5,-78 286.5,-72 292.5,-72 292.5,-72 363.5,-72 363.5,-72 369.5,-72 375.5,-78 375.5,-84 375.5,-84 375.5,-96 375.5,-96 375.5,-102 369.5,-108 363.5,-108" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="328" y="-87.5">GraphValidation</text>
+</g>
+<!-- C&#45;&gt;V -->
+<g class="edge" id="edge3">
+<title>C-&gt;V</title>
+<path d="M299.39,-143.7C303.76,-135.64 309.06,-125.89 313.9,-116.98" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="317.02,-118.56 318.71,-108.1 310.87,-115.22 317.02,-118.56" stroke="#659196"></polygon>
+</g>
+<!-- M -->
+<g class="node" id="node5">
+<title>M</title>
+<path d="M515.5,-108C515.5,-108 444.5,-108 444.5,-108 438.5,-108 432.5,-102 432.5,-96 432.5,-96 432.5,-84 432.5,-84 432.5,-78 438.5,-72 444.5,-72 444.5,-72 515.5,-72 515.5,-72 521.5,-72 527.5,-78 527.5,-84 527.5,-84 527.5,-96 527.5,-96 527.5,-102 521.5,-108 515.5,-108" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="480" y="-87.5">GraphMutations</text>
+</g>
+<!-- C&#45;&gt;M -->
+<g class="edge" id="edge4">
+<title>C-&gt;M</title>
+<path d="M336.48,-143.88C362.92,-134.14 396.2,-121.87 424.06,-111.61" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="425.5,-114.81 433.67,-108.07 423.08,-108.24 425.5,-114.81" stroke="#659196"></polygon>
+</g>
+<!-- S -->
+<g class="node" id="node6">
+<title>S</title>
+<path d="M90,-36C90,-36 26,-36 26,-36 20,-36 14,-30 14,-24 14,-24 14,-12 14,-12 14,-6 20,0 26,0 26,0 90,0 90,0 96,0 102,-6 102,-12 102,-12 102,-24 102,-24 102,-30 96,-36 90,-36" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="58" y="-15.5">GraphSamples</text>
+</g>
+<!-- C&#45;&gt;S -->
+<g class="edge" id="edge5">
+<title>C-&gt;S</title>
+<path d="M235.3,-152.2C201.2,-144.69 157.73,-131.28 125,-108 102,-91.65 83.46,-65.03 71.76,-45.15" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="74.71,-43.26 66.73,-36.29 68.62,-46.71 74.71,-43.26" stroke="#659196"></polygon>
+</g>
+<!-- X -->
+<g class="node" id="node7">
+<title>X</title>
+<path d="M240.5,-36C240.5,-36 139.5,-36 139.5,-36 133.5,-36 127.5,-30 127.5,-24 127.5,-24 127.5,-12 127.5,-12 127.5,-6 133.5,0 139.5,0 139.5,0 240.5,0 240.5,0 246.5,0 252.5,-6 252.5,-12 252.5,-12 252.5,-24 252.5,-24 252.5,-30 246.5,-36 240.5,-36" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="190" y="-15.5">GraphTransformations</text>
+</g>
+<!-- C&#45;&gt;X -->
+<g class="edge" id="edge6">
+<title>C-&gt;X</title>
+<path d="M279.55,-143.96C268.27,-125.81 249.56,-96.4 232,-72 225.35,-62.76 217.71,-52.91 210.78,-44.24" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="213.42,-41.94 204.42,-36.35 207.97,-46.33 213.42,-41.94" stroke="#659196"></polygon>
+</g>
+<!-- A -->
+<g class="node" id="node8">
+<title>A</title>
+<path d="M386.5,-36C386.5,-36 319.5,-36 319.5,-36 313.5,-36 307.5,-30 307.5,-24 307.5,-24 307.5,-12 307.5,-12 307.5,-6 313.5,0 319.5,0 319.5,0 386.5,0 386.5,0 392.5,0 398.5,-6 398.5,-12 398.5,-12 398.5,-24 398.5,-24 398.5,-30 392.5,-36 386.5,-36" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="353" y="-15.5">GraphStatistics</text>
+</g>
+<!-- C&#45;&gt;A -->
+<g class="edge" id="edge7">
+<title>C-&gt;A</title>
+<path d="M341.65,-143.96C358.14,-135.8 374.55,-124.18 384,-108 395.63,-88.09 385.06,-63.13 373.21,-44.71" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="375.93,-42.49 367.38,-36.24 370.17,-46.47 375.93,-42.49" stroke="#659196"></polygon>
+</g>
+<!-- E -->
+<g class="node" id="node9">
+<title>E</title>
+<path d="M544.5,-36C544.5,-36 491.5,-36 491.5,-36 485.5,-36 479.5,-30 479.5,-24 479.5,-24 479.5,-12 479.5,-12 479.5,-6 485.5,0 491.5,0 491.5,0 544.5,0 544.5,0 550.5,0 556.5,-6 556.5,-12 556.5,-12 556.5,-24 556.5,-24 556.5,-30 550.5,-36 544.5,-36" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="518" y="-15.5">GraphExport</text>
+</g>
+<!-- C&#45;&gt;E -->
+<g class="edge" id="edge8">
+<title>C-&gt;E</title>
+<path d="M344.67,-157.1C409.94,-151.18 513.29,-137.34 537,-108 551.34,-90.26 543.46,-64.22 533.87,-44.89" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="536.91,-43.16 529.11,-36 530.74,-46.47 536.91,-43.16" stroke="#659196"></polygon>
+</g>
+<!-- I&#45;&gt;S -->
+<!-- T&#45;&gt;X -->
+<!-- V&#45;&gt;A -->
+<!-- M&#45;&gt;E -->
+</g>
+</svg>
+<p>Публичная точка входа: <code>from utils.graph import PhylogeneticGraph</code>. Классы-примеси не предназначены для самостоятельной инициализации. <a href="#section-development">Подробнее об архитектуре и сопровождении</a>.</p>
+<blockquote>
+<p><strong>Статус документации</strong>
+Снимок программного интерфейса после рефакторинга от 19 декабря 2026 года. Интеграционные тесты на искусственных деревьях пройдены; биологическая валидация реальных референсов остаётся отдельной задачей. Номер выпуска библиотеки не присвоен.</p>
+</blockquote>
+<p><a href="#section-limitations">Ограничения и известные проблемы</a> · <a href="#section-validation">Проверка корректности</a></p>
+</section><section id="section-quickstart"><h1>Быстрый старт</h1>
+<h3 id="section-quickstart-зависимости">Зависимости</h3>
+<ul>
+<li>Python 3.11+ (рекомендуемая среда)</li>
+<li>NetworkX</li>
+<li>Biopython</li>
+<li>pandas ≥ 2.1 (экспорт таблиц)</li>
+</ul>
+<p>Контрольная среда: Python 3.13.5, NetworkX 3.6.1, Biopython 1.86, pandas 2.2.3.</p>
+<pre><code class="language-bash">python -m pip install networkx biopython "pandas&gt;=2.1"
+</code></pre>
+<h3 id="section-quickstart-искусственное-дерево">Искусственное дерево</h3>
+<p>Все последующие примеры используют это дерево, если не указано иное.</p>
+<pre><code class="language-python">import networkx as nx
+from Bio.Seq import Seq
+from utils.graph import PhylogeneticGraph
+
+G = nx.DiGraph(root="MRCA", root_mutations=["A1G"])
+G.add_node("MRCA", HG="A1G", profiles=[], is_superhaplo=False, is_phylo_superhaplo=False, is_leaf=True)
+graph = PhylogeneticGraph(G, reference_sequence=Seq("ACGT"))
+
+for node in ("HG1", "HG2", "HG3"):
+    graph.add_node(node)
+
+graph.add_edge("MRCA", "HG1", mutations=["G1A", "C2T"])
+graph.add_edge("HG1", "HG2", mutations=["T2C", "G3A"])
+graph.add_edge("HG1", "HG3", mutations=["T4C"])
+graph.add_reference_node("HG1")
+
+assert graph.validate()["valid"]
+</code></pre>
+<svg height="222pt" style="width:100%;height:auto;max-height:300px" viewbox="0.00 0.00 270.60 221.60" width="271pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" id="graph0" transform="scale(1 1) rotate(0) translate(10.8 210.8)">
+<!-- R -->
+<g class="node" id="node1">
+<title>R</title>
+<path d="M150.5,-200C150.5,-200 94.5,-200 94.5,-200 88.5,-200 82.5,-194 82.5,-188 82.5,-188 82.5,-176 82.5,-176 82.5,-170 88.5,-164 94.5,-164 94.5,-164 150.5,-164 150.5,-164 156.5,-164 162.5,-170 162.5,-176 162.5,-176 162.5,-188 162.5,-188 162.5,-194 156.5,-200 150.5,-200" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="122.5" y="-179.5">MRCA: GCGT</text>
+</g>
+<!-- H1 -->
+<g class="node" id="node2">
+<title>H1</title>
+<path d="M145,-118C145,-118 100,-118 100,-118 94,-118 88,-112 88,-106 88,-106 88,-94 88,-94 88,-88 94,-82 100,-82 100,-82 145,-82 145,-82 151,-82 157,-88 157,-94 157,-94 157,-106 157,-106 157,-112 151,-118 145,-118" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="122.5" y="-97.5">HG1: ATGT</text>
+</g>
+<!-- R&#45;&gt;H1 -->
+<g class="edge" id="edge1">
+<title>R-&gt;H1</title>
+<path d="M122.5,-163.64C122.5,-153.3 122.5,-139.94 122.5,-128.22" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="126,-128.05 122.5,-118.05 119,-128.05 126,-128.05" stroke="#659196"></polygon>
+<text font-family="DejaVu Sans" font-size="9.00" text-anchor="middle" x="144" y="-138.8">G1A, C2T</text>
+</g>
+<!-- H2 -->
+<g class="node" id="node3">
+<title>H2</title>
+<path d="M57,-36C57,-36 12,-36 12,-36 6,-36 0,-30 0,-24 0,-24 0,-12 0,-12 0,-6 6,0 12,0 12,0 57,0 57,0 63,0 69,-6 69,-12 69,-12 69,-24 69,-24 69,-30 63,-36 57,-36" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="34.5" y="-15.5">HG2: ACAT</text>
+</g>
+<!-- H1&#45;&gt;H2 -->
+<g class="edge" id="edge2">
+<title>H1-&gt;H2</title>
+<path d="M97.4,-81.69C90.11,-76.3 82.29,-70.15 75.5,-64 68.74,-57.88 61.89,-50.78 55.76,-44.05" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="58.22,-41.54 48.96,-36.4 52.99,-46.2 58.22,-41.54" stroke="#659196"></polygon>
+<text font-family="DejaVu Sans" font-size="9.00" text-anchor="middle" x="97" y="-56.8">T2C, G3A</text>
+</g>
+<!-- H3 -->
+<g class="node" id="node4">
+<title>H3</title>
+<path d="M145.5,-36C145.5,-36 99.5,-36 99.5,-36 93.5,-36 87.5,-30 87.5,-24 87.5,-24 87.5,-12 87.5,-12 87.5,-6 93.5,0 99.5,0 99.5,0 145.5,0 145.5,0 151.5,0 157.5,-6 157.5,-12 157.5,-12 157.5,-24 157.5,-24 157.5,-30 151.5,-36 145.5,-36" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="122.5" y="-15.5">HG3: ATGC</text>
+</g>
+<!-- H1&#45;&gt;H3 -->
+<g class="edge" id="edge3">
+<title>H1-&gt;H3</title>
+<path d="M122.5,-81.64C122.5,-71.3 122.5,-57.94 122.5,-46.22" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="126,-46.05 122.5,-36.05 119,-46.05 126,-46.05" stroke="#659196"></polygon>
+<text font-family="DejaVu Sans" font-size="9.00" text-anchor="middle" x="131.5" y="-56.8">T4C</text>
+</g>
+<!-- REF -->
+<g class="node" id="node5">
+<title>REF</title>
+<path d="M237,-36C237,-36 188,-36 188,-36 182,-36 176,-30 176,-24 176,-24 176,-12 176,-12 176,-6 182,0 188,0 188,0 237,0 237,0 243,0 249,-6 249,-12 249,-12 249,-24 249,-24 249,-30 243,-36 237,-36" fill="#d8efec" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="212.5" y="-15.5">rCRS: ACGT</text>
+</g>
+<!-- H1&#45;&gt;REF -->
+<g class="edge" id="edge4">
+<title>H1-&gt;REF</title>
+<path d="M142.03,-81.64C154.73,-70.35 171.48,-55.46 185.46,-43.04" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="188.17,-45.31 193.32,-36.05 183.52,-40.08 188.17,-45.31" stroke="#659196"></polygon>
+<text font-family="DejaVu Sans" font-size="9.00" text-anchor="middle" x="181.5" y="-56.8">T2C</text>
+</g>
+</g>
+</svg>
+<table>
+<thead>
+<tr>
+<th>Узел</th>
+<th>Последовательность</th>
+<th>Итоговая сигнатура относительно референса</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MRCA</td>
+<td><code>GCGT</code></td>
+<td><code>['A1G']</code></td>
+</tr>
+<tr>
+<td>HG1</td>
+<td><code>ATGT</code></td>
+<td><code>['C2T']</code></td>
+</tr>
+<tr>
+<td>HG2</td>
+<td><code>ACAT</code></td>
+<td><code>['G3A']</code></td>
+</tr>
+<tr>
+<td>HG3</td>
+<td><code>ATGC</code></td>
+<td><code>['C2T', 'T4C']</code></td>
+</tr>
+<tr>
+<td>rCRS</td>
+<td><code>ACGT</code></td>
+<td><code>[]</code></td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-quickstart-рабочий-сценарий">Рабочий сценарий</h2>
+<p>После построения искусственного дерева из примера:</p>
+<pre><code class="language-python">graph.register_samples(["s1", "s2", "s3"])
+graph.assign_sample("s1", "HG2")
+graph.assign_sample("s2", "HG3")
+assert graph.validate_assignments()["valid"]
+assert graph.calculate_carrier_counts()["MRCA"]["total_count"] == 2
+assert graph.get_unplaced_samples() == {"s3"}
+assert graph.get_statistics()["samples"]["n_placed"] == 2
+</code></pre>
+<p>Для сохранения результатов (локальная директория, исключённая из Git):</p>
+<pre><code class="language-python">graph.to_json("results/graph/tree.json")
+graph.to_newick("results/graph/tree.nwk")
+graph.to_graphml("results/graph/tree.graphml")
+graph.to_tsv("results/graph/tables")
+</code></pre>
+<blockquote>
+<p><strong>Реальные данные</strong>
+Перед реконструкцией из внешнего JSON проверьте направление и формат аннотаций. Пример использует искусственную последовательность из четырёх оснований, а не настоящий rCRS.</p>
+</blockquote>
+</section><section id="section-model"><h1>Модель данных</h1>
+<h3 id="section-model-топология">Топология</h3>
+<p>В основе класса лежит <code>nx.DiGraph</code>: ребро направлено от предка к потомку. При инициализации создается непустое ориентированное дерево с единственным корнем (<code>nx.is_arborescence</code>). Мультиграфы не поддерживаются. Идентификаторы вершин должны быть хешируемыми.</p>
+<p>rCRS — референсная последовательность. При необходимости она добавляется отдельным терминальным узлом под явно выбранным родителем.</p>
+<h3 id="section-model-конструктор">Конструктор</h3>
+<pre><code class="language-python">PhylogeneticGraph(G, reference="rCRS", reference_sequence=None, root_sequence=None, reference_parent=None,
+                  root_signature_is_reference_relative=None, mutations_are_branch_events=None)
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Параметр</th>
+<th>Тип</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G</code></td>
+<td><code>nx.DiGraph</code></td>
+<td>Исходное дерево.</td>
+</tr>
+<tr>
+<td><code>reference</code></td>
+<td><code>str</code></td>
+<td>Имя референсного узла, по умолчанию <code>rCRS</code>.</td>
+</tr>
+<tr>
+<td><code>reference_sequence</code></td>
+<td><code>Seq \| None</code></td>
+<td>Референсная последовательность.</td>
+</tr>
+<tr>
+<td><code>root_sequence</code></td>
+<td><code>Seq \| None</code></td>
+<td>Известная последовательность корня.</td>
+</tr>
+<tr>
+<td><code>reference_parent</code></td>
+<td><code>Hashable \| None</code></td>
+<td>При указании добавляется референсный лист.</td>
+</tr>
+<tr>
+<td><code>root_signature_is_reference_relative</code></td>
+<td><code>bool \| None</code></td>
+<td>Подтверждение направления сигнатуры: референс → корень.</td>
+</tr>
+<tr>
+<td><code>mutations_are_branch_events</code></td>
+<td><code>bool \| None</code></td>
+<td>Подтверждение того, что аннотации рёбер являются событиями предок → потомок.</td>
+</tr>
+</tbody>
+</table>
+<p>Если имеется референс и подтвержденная корневая сигнатура, конструктор восстанавливает корень. Если одновременно передана последовательность корня, проверяет их совпадение. Когда обе последовательности известны, сигнатура корня пересчитывается как итоговое различие между ними. Последовательности должны быть определенными, непустыми и иметь одинаковую длину, если предоставлены обе.</p>
+<h3 id="section-model-атрибуты-экземпляра">Атрибуты экземпляра</h3>
+<table>
+<thead>
+<tr>
+<th>Атрибут</th>
+<th>Содержание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>G</code>, <code>nodes</code>, <code>edges</code></td>
+<td>Граф NetworkX и его представления узлов и рёбер.</td>
+</tr>
+<tr>
+<td><code>root</code></td>
+<td>Идентификатор корня текущего дерева или поддерева.</td>
+</tr>
+<tr>
+<td><code>reference</code>, <code>reference_sequence</code></td>
+<td>Имя и последовательность референса.</td>
+</tr>
+<tr>
+<td><code>root_sequence</code></td>
+<td>Последовательность корня либо <code>None</code>.</td>
+</tr>
+<tr>
+<td><code>root_signature</code></td>
+<td>Список корневых мутаций либо <code>None</code>; интерпретируется по флагу направления.</td>
+</tr>
+<tr>
+<td><code>root_signature_is_reference_relative</code></td>
+<td>Флаг семантики корневой сигнатуры.</td>
+</tr>
+<tr>
+<td><code>mutations_are_branch_events</code></td>
+<td>Флаг семантики аннотаций рёбер.</td>
+</tr>
+</tbody>
+</table>
+<p>Дополнительные атрибуты экземпляра: <code>sample_to_node: dict[str, Hashable]</code> — индекс назначений; <code>registered_samples: set[str]</code> — реестр всей выборки.</p>
+<p><code>G</code>, <code>nodes</code>, <code>edges</code> — изменяемые представления исходного графа. Внешние изменения могут нарушать инварианты класса. Для независимого объекта используйте <code>copy()</code>; для изменения мутаций — <code>set_edge_mutations()</code>.</p>
+<h3 id="section-model-атрибуты-узлов">Атрибуты узлов</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Тип и назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>HG</code></td>
+<td><code>str \| None</code> — исходная мутационная аннотация; обязательное поле.</td>
+</tr>
+<tr>
+<td><code>profiles</code></td>
+<td><code>list</code> — профили; обязательное поле.</td>
+</tr>
+<tr>
+<td><code>is_superhaplo</code>, <code>is_phylo_superhaplo</code></td>
+<td><code>bool \| None</code> — признаки супрагаплогрупп; обязательные поля.</td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td>Отображаемое имя; может отличаться от идентификатора Newick.</td>
+</tr>
+<tr>
+<td><code>is_leaf</code></td>
+<td>Признак терминального узла.</td>
+</tr>
+<tr>
+<td><code>is_star</code></td>
+<td>Признак узла YFull со звёздочкой.</td>
+</tr>
+<tr>
+<td><code>is_reference</code></td>
+<td>Признак референсного узла.</td>
+</tr>
+<tr>
+<td><code>source_attributes</code></td>
+<td>Исходные поля JSON, кроме <code>children</code>.</td>
+</tr>
+<tr>
+<td><code>confidence</code>, <code>comment</code></td>
+<td>Дополнительные поля Newick.</td>
+</tr>
+<tr>
+<td><code>sequence</code></td>
+<td>Последовательность явно добавленного референсного узла.</td>
+</tr>
+<tr>
+<td><code>assigned_samples</code></td>
+<td><code>set[str]</code> — непосредственно назначенные образцы; отсутствие поля означает пустое множество.</td>
+</tr>
+<tr>
+<td><code>direct_count</code>, <code>total_count</code></td>
+<td>Вычисляемые числа носителей; могут устареть после изменения назначений.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="section-model-атрибуты-рёбер">Атрибуты рёбер</h3>
+<table>
+<thead>
+<tr>
+<th>Поле</th>
+<th>Тип и назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>mutations</code></td>
+<td><code>list[str] \| None</code> — упорядоченная аннотация; обязательное поле.</td>
+</tr>
+<tr>
+<td><code>verified</code></td>
+<td><code>bool</code> — установленный пользователем признак проверки; обязательное поле.</td>
+</tr>
+<tr>
+<td><code>mutation_count</code></td>
+<td><code>int \| None</code> — число аннотированных событий, включая повторы.</td>
+</tr>
+<tr>
+<td><code>branch_length</code></td>
+<td>Числовая длина ветви либо <code>None</code>.</td>
+</tr>
+</tbody>
+</table>
+<p><code>mutations=[]</code> означает известное отсутствие событий, <code>mutations=None</code> — неизвестную аннотацию. Отсутствующий ключ также воспринимается методами реконструкции как неизвестная аннотация. <code>verified=True</code> не означает, что класс автоматически выполнил биологическую проверку.</p>
+<h3 id="section-model-метаданные-графа">Метаданные графа</h3>
+<p><code>G.graph</code> может содержать <code>root</code>, <code>reference</code>, <code>root_mutations</code>, <code>root_signature_is_reference_relative</code>, <code>mutations_are_branch_events</code>, <code>source</code>, <code>reference_source</code>, <code>source_root_mutations</code>, <code>rooted</code>, <code>root_branch_length</code>, <code>incoming_edge</code>, <code>registered_samples</code>. Поле <code>incoming_edge</code> сохраняет исходное входящее ребро при извлечении поддерева. Метаданные <code>rooted</code> из Newick не заменяют биологическую процедуру укоренения.</p>
+<h2 id="section-model-инварианты">Инварианты</h2>
+<ul>
+<li>В связном ориентированном дереве каждый некорневой узел имеет ровно одного родителя; число рёбер равно числу узлов минус один.</li>
+<li>rCRS не является предковой последовательностью.</li>
+<li>Назначение образца уникально; его индекс согласован с атрибутом узла.</li>
+<li>Прямое редактирование NetworkX обходит проверки и может нарушить эти инварианты.</li>
+</ul>
+</section><section id="section-import"><h1>Импорт деревьев</h1>
+<h3 id="section-import-mitoleaf-и-yfull">mitoLEAF и YFull</h3>
+<pre><code class="language-python">mitoleaf = PhylogeneticGraph.from_mitoleaf("data/reference/mitoleaf.json")
+yfull = PhylogeneticGraph.from_yfull("data/reference/current_mtree.json", include_star_nodes=False)
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Источник</th>
+<th>Идентификатор</th>
+<th>Поле мутаций</th>
+<th>Разделитель</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mitoLEAF</td>
+<td><code>name</code></td>
+<td><code>HG</code></td>
+<td>Пробельные символы</td>
+</tr>
+<tr>
+<td>YFull</td>
+<td><code>id</code></td>
+<td><code>snps</code></td>
+<td>Запятая</td>
+</tr>
+</tbody>
+</table>
+<p>Ожидается вложенный JSON-объект с массивами <code>children</code>. Отсутствующая аннотация преобразуется в <code>None</code>, пустая строка — в <code>[]</code>. Дубли идентификаторов и неверные типы полей вызывают исключения. При исключении узлов <code>*</code> импортер запрещает удалять внутренний узел или корень, чтобы не потерять целое поддерево.</p>
+<p>Пример входного mitoLEAF JSON:</p>
+<pre><code class="language-json">{"name": "MRCA", "HG": "A1G", "children": [{"name": "HG1", "HG": "G1A C2T", "children": []}]}
+</code></pre>
+<p>Эквивалентный YFull JSON:</p>
+<pre><code class="language-json">{"id": "MRCA", "snps": "A1G", "children": [{"id": "HG1", "snps": "G1A,C2T", "children": []}]}
+</code></pre>
+<h3 id="section-import-импорт-с-реконструкцией">Импорт с реконструкцией</h3>
+<pre><code class="language-python">rcrs = PhylogeneticGraph.load_reference_sequence("data/reference/rCRS.fasta")
+</code></pre>
+<p>Только после независимой проверки направления корневой сигнатуры и семантики аннотаций можно явно разрешить реконструкцию:</p>
+<pre><code class="language-python">graph = PhylogeneticGraph.from_mitoleaf("data/reference/mitoleaf.json", reference_sequence=rcrs,
+    root_signature_is_reference_relative=True, mutations_are_branch_events=True)
+# Если родитель существует и его размещение биологически обосновано:
+# graph.add_reference_node("H2a2a1")
+</code></pre>
+<p>При наличии независимой последовательности корня можно передать <code>root_sequence=mrca</code>. Это не подтверждает автоматически семантику рёбер. <code>load_reference_sequence()</code> ожидает одну запись FASTA и не проверяет идентичность референса или его длину; проверку версии (например, NC_012920.1 для rCRS), длины и контрольной суммы следует проводить отдельно.</p>
+<h3 id="section-import-newick">Newick</h3>
+<pre><code class="language-python">tree = PhylogeneticGraph.from_newick("results/tree.nwk")
+print(tree.get_root())  # 0
+</code></pre>
+<p>Импортируются топология, имена, длины ветвей, поддержка и комментарии. Мутации остаются неизвестными, поэтому без дополнительных аннотаций реконструкция потомков недоступна. Числовые идентификаторы назначаются в порядке обхода дерева; имя клады можно получить как <code>tree.nodes[node_id]["name"]</code>.</p>
+<blockquote>
+<p><strong>Независимые референсы</strong>
+Импортируйте mitoLEAF и YFull раздельно. Их топологии, номенклатура и мутационные мотивы не объединяются автоматически. Для сравнения требуется явное сопоставление узлов.</p>
+</blockquote>
+</section><section id="section-topology"><h1>Топология и базовые операции</h1>
+<p>В таблицах аргумент <code>self</code> опущен. Полные сигнатуры приведены в <a href="#section-api-index">справочнике API</a>.</p>
+<h3 id="section-topology-создание-и-изменение-дерева">Создание и изменение дерева</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Возвращает</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>load_reference_sequence(filepath)</code></td>
+<td><code>Seq</code></td>
+<td>Загружает единственную запись FASTA в верхнем регистре.</td>
+</tr>
+<tr>
+<td><code>from_mitoleaf(filepath, **параметры)</code></td>
+<td><code>PhylogeneticGraph</code></td>
+<td>Импорт mitoLEAF.</td>
+</tr>
+<tr>
+<td><code>from_yfull(filepath, include_star_nodes=False, **параметры)</code></td>
+<td><code>PhylogeneticGraph</code></td>
+<td>Импорт YFull.</td>
+</tr>
+<tr>
+<td><code>from_newick(filepath, **параметры)</code></td>
+<td><code>PhylogeneticGraph</code></td>
+<td>Импорт Newick.</td>
+</tr>
+<tr>
+<td><code>add_node(node_name, HG=None, profiles=None, is_superhaplo=False, is_phylo_superhaplo=False)</code></td>
+<td><code>None</code></td>
+<td>Добавляет изолированную вершину.</td>
+</tr>
+<tr>
+<td><code>add_edge(start, end, mutations=None, verified=False, branch_length=None)</code></td>
+<td><code>None</code></td>
+<td>Соединяет существующие узлы; запрещает цикл, второго родителя и изменение корня.</td>
+</tr>
+<tr>
+<td><code>add_reference_node(parent)</code></td>
+<td><code>None</code></td>
+<td>Добавляет референсный лист с вычисленной сигнатурой ребра.</td>
+</tr>
+<tr>
+<td><code>set_edge_mutations(u, v, mutations, verified=False)</code></td>
+<td><code>None</code></td>
+<td>Заменяет аннотацию, пересчитывает <code>mutation_count</code>.</td>
+</tr>
+<tr>
+<td><code>remove_node(node_name)</code></td>
+<td><code>None</code></td>
+<td>Удаляет узел со всеми потомками; корень удалять нельзя.</td>
+</tr>
+<tr>
+<td><code>copy()</code></td>
+<td><code>PhylogeneticGraph</code></td>
+<td>Создаёт независимую глубокую копию графа.</td>
+</tr>
+<tr>
+<td><code>get_subtree(node)</code></td>
+<td><code>PhylogeneticGraph</code></td>
+<td>Создаёт независимое поддерево и по возможности реконструирует новый корень.</td>
+</tr>
+</tbody>
+</table>
+<p><code>add_node()</code> временно нарушает связность до присоединения ребром. <code>set_edge_mutations()</code> не валидирует всю ветвь и потомков автоматически. <code>get_subtree()</code> может вызвать исключение при неизвестных или неподтверждённых аннотациях, если исходная последовательность корня доступна.</p>
+<h3 id="section-topology-навигация-пути-и-обходы">Навигация, пути и обходы</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Возвращает</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>get_root()</code></td>
+<td><code>Hashable</code></td>
+<td>Корень текущего дерева.</td>
+</tr>
+<tr>
+<td><code>get_parent(node)</code></td>
+<td><code>Hashable \| None</code></td>
+<td>Непосредственный предок; у корня — <code>None</code>.</td>
+</tr>
+<tr>
+<td><code>get_children(node)</code></td>
+<td><code>list[Hashable]</code></td>
+<td>Непосредственные потомки.</td>
+</tr>
+<tr>
+<td><code>get_ancestors(node)</code></td>
+<td><code>set[Hashable]</code></td>
+<td>Все строгие предки.</td>
+</tr>
+<tr>
+<td><code>get_descendants(node)</code></td>
+<td><code>set[Hashable]</code></td>
+<td>Все строгие потомки.</td>
+</tr>
+<tr>
+<td><code>get_leaves()</code></td>
+<td><code>list[Hashable]</code></td>
+<td>Все вершины без потомков.</td>
+</tr>
+<tr>
+<td><code>get_internal_nodes()</code></td>
+<td><code>list[Hashable]</code></td>
+<td>Вершины с потомками.</td>
+</tr>
+<tr>
+<td><code>get_siblings(node)</code></td>
+<td><code>list[Hashable]</code></td>
+<td>Другие дети того же родителя.</td>
+</tr>
+<tr>
+<td><code>is_ancestor(u, v)</code></td>
+<td><code>bool</code></td>
+<td>Является ли <code>u</code> строгим предком <code>v</code>.</td>
+</tr>
+<tr>
+<td><code>get_path(source, target)</code></td>
+<td><code>list[Hashable]</code></td>
+<td>Направленный путь, включая оба конца.</td>
+</tr>
+<tr>
+<td><code>get_root_path(node)</code></td>
+<td><code>list[Hashable]</code></td>
+<td>Путь от корня.</td>
+</tr>
+<tr>
+<td><code>get_depth(node)</code></td>
+<td><code>int</code></td>
+<td>Число рёбер от корня.</td>
+</tr>
+<tr>
+<td><code>get_height(node)</code></td>
+<td><code>int</code></td>
+<td>Максимальное число рёбер до потомка-листа.</td>
+</tr>
+<tr>
+<td><code>get_mrca(nodes)</code></td>
+<td><code>Hashable</code></td>
+<td>Ближайший общий предок непустого набора.</td>
+</tr>
+<tr>
+<td><code>dfs(source=None)</code></td>
+<td><code>Iterator[Hashable]</code></td>
+<td>Обход в глубину.</td>
+</tr>
+<tr>
+<td><code>bfs(source=None)</code></td>
+<td><code>Iterator[Hashable]</code></td>
+<td>Обход в ширину.</td>
+</tr>
+<tr>
+<td><code>topological_sort()</code></td>
+<td><code>Iterator[Hashable]</code></td>
+<td>Предки предшествуют потомкам.</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-python">assert graph.get_path("MRCA", "HG2") == ["MRCA", "HG1", "HG2"]
+assert graph.get_mrca(["HG2", "HG3"]) == "HG1"
+assert graph.get_depth("HG2") == 2
+assert list(graph.bfs()) == ["MRCA", "HG1", "HG2", "HG3", "rCRS"]
+</code></pre>
+<p>Если узла нет, обычно возникает <code>nx.NodeNotFound</code>; если направленного пути нет — <code>nx.NetworkXNoPath</code>. Для сестринских узлов используйте MRCA или методы расстояний, а не <code>get_path()</code>.</p>
+<h3 id="section-topology-расстояния">Расстояния</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Возвращает</th>
+<th>Смысл</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>get_distance(u, v, weight=None)</code></td>
+<td><code>int \| float</code></td>
+<td>Число рёбер или сумма числовых неотрицательных весов через MRCA.</td>
+</tr>
+<tr>
+<td><code>get_mutation_distance(u, v)</code></td>
+<td><code>int</code></td>
+<td>Число аннотированных событий на обеих ветвях от MRCA.</td>
+</tr>
+<tr>
+<td><code>get_sequence_distance(u, v)</code></td>
+<td><code>int</code></td>
+<td>Число различающихся позиций итоговых последовательностей.</td>
+</tr>
+</tbody>
+</table>
+<p><code>weight="mutation_count"</code> делегирует подсчёт <code>get_mutation_distance()</code>. Для <code>weight="branch_length"</code> все веса пути должны быть известны, конечны и неотрицательны. Мутационное расстояние может отличаться от расстояния последовательностей из-за повторных и обратных замен.</p>
+<pre><code class="language-python">assert graph.get_distance("rCRS", "HG2") == 2
+assert graph.get_mutation_distance("rCRS", "HG2") == 3
+assert graph.get_sequence_distance("rCRS", "HG2") == 1
+</code></pre>
+</section><section id="section-mutations"><h1>Реконструкция и анализ мутаций</h1>
+<h3 id="section-mutations-формат-событий">Формат событий</h3>
+<p>Поддерживаются полные записи <code>A73G</code> и сокращённые <code>73G</code>, в которых не указан исходный нуклеотид. Координаты начинаются с 1. Пробелы по краям и регистр нормализуются парсером. Символы A/C/G/T поддерживаются в изменяемых позициях. Порядок событий берётся из исходной аннотации; порядок между рёбрами соответствует пути.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Возвращает</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>parse_mutation(mutation)</code></td>
+<td><code>tuple[int, str \| None, str]</code></td>
+<td>Позиция, исходное состояние, конечное состояние.</td>
+</tr>
+<tr>
+<td><code>get_sequence_mutations(source, target)</code></td>
+<td><code>list[str]</code></td>
+<td>Полные записи итоговых отличий равнодлинных последовательностей.</td>
+</tr>
+<tr>
+<td><code>apply_mutations(sequence, mutations, strict=True)</code></td>
+<td><code>Seq</code></td>
+<td>Последовательно применяет события; <code>strict</code> сверяет явно указанный исходный нуклеотид.</td>
+</tr>
+<tr>
+<td><code>reconstruct_root_sequence()</code></td>
+<td><code>Seq</code></td>
+<td>Восстанавливает корень из референса и подтверждённой корневой сигнатуры.</td>
+</tr>
+<tr>
+<td><code>reconstruct_sequence(node)</code></td>
+<td><code>Seq</code></td>
+<td>Восстанавливает последовательность узла из корня и истории событий.</td>
+</tr>
+<tr>
+<td><code>get_ancestral_state(node, position)</code></td>
+<td><code>str</code></td>
+<td>Состояние заданной позиции; применим и к листьям.</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-python">assert graph.parse_mutation("A73G") == (73, "A", "G")
+assert graph.parse_mutation("73G") == (73, None, "G")
+assert graph.apply_mutations(Seq("ACGT"), ["A1G", "G1A"]) == Seq("ACGT")
+assert graph.reconstruct_root_sequence() == Seq("GCGT")
+assert graph.reconstruct_sequence("HG2") == Seq("ACAT")
+assert graph.get_ancestral_state("HG2", 3) == "A"
+</code></pre>
+<h3 id="section-mutations-история-событий-и-сигнатуры">История событий и сигнатуры</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Возвращает</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>get_edge_mutations(u, v)</code></td>
+<td><code>list[str]</code></td>
+<td>Копия аннотации одного ребра; неизвестная аннотация вызывает исключение.</td>
+</tr>
+<tr>
+<td><code>get_path_mutations(source, target)</code></td>
+<td><code>list[str]</code></td>
+<td>Сырые события вдоль направленного пути без удаления повторов.</td>
+</tr>
+<tr>
+<td><code>get_node_mutation_history(node)</code></td>
+<td><code>list[str]</code></td>
+<td>События от корня после подтверждения семантики.</td>
+</tr>
+<tr>
+<td><code>get_node_signature(node)</code></td>
+<td><code>list[str]</code></td>
+<td>Итоговые отличия последовательности узла от референса.</td>
+</tr>
+<tr>
+<td><code>get_reference_mutation_history(node)</code></td>
+<td><code>list[str]</code></td>
+<td>Конкатенация корневой сигнатуры и истории от корня.</td>
+</tr>
+<tr>
+<td><code>get_reference_path_mutations(node)</code></td>
+<td><code>list[str]</code></td>
+<td>Направленные полные события на топологическом пути от референсного узла через ближайшего общего предка.</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-python">assert graph.get_edge_mutations("HG1", "HG2") == ["T2C", "G3A"]
+assert graph.get_path_mutations("MRCA", "HG2") == ["G1A", "C2T", "T2C", "G3A"]
+assert graph.get_node_mutation_history("HG2") == ["G1A", "C2T", "T2C", "G3A"]
+assert graph.get_node_signature("HG2") == ["G3A"]
+assert graph.get_reference_mutation_history("HG2") == ["A1G", "G1A", "C2T", "T2C", "G3A"]
+assert graph.get_reference_path_mutations("HG2") == ["C2T", "T2C", "G3A"]
+</code></pre>
+<p><code>get_reference_mutation_history()</code> не проверяет флаг <code>root_signature_is_reference_relative</code> самостоятельно: перед вызовом необходимо убедиться, что он установлен и сигнатура корректна. Это преобразование через корень, а не обязательно реальный путь между вершинами.</p>
+<p><code>get_reference_path_mutations()</code> требует наличия референсного узла, последовательности референса и возможности реконструировать общего предка. События на восходящем участке инвертируются в обратном порядке; сокращённые записи восстанавливаются до полных. Метод сверяет реконструированный референс с предоставленным FASTA (кроме тривиального вызова для самого референса, который возвращает <code>[]</code>).</p>
+<pre><code class="language-python">for node in graph.G:
+    events = graph.get_reference_path_mutations(node)
+    assert graph.apply_mutations(graph.reference_sequence, events) == graph.reconstruct_sequence(node)
+    assert len(events) == graph.get_mutation_distance(graph.reference, node)
+</code></pre>
+<h3 id="section-mutations-поиск-мутаций">Поиск мутаций</h3>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Возвращает</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>find_mutation(mutation)</code></td>
+<td><code>list[tuple[u, v, dict]]</code></td>
+<td>Поиск точных совпадений строки, глубокие копии атрибутов рёбер.</td>
+</tr>
+<tr>
+<td><code>find_mutation_position(position)</code></td>
+<td><code>list</code></td>
+<td>Предназначен для поиска рёбер с любым событием в позиции; текущая реализация содержит ошибку, см. <a href="#section-limitations">ограничения</a>.</td>
+</tr>
+<tr>
+<td><code>find_recurrent_mutations()</code></td>
+<td><code>dict[str, list[tuple[u, v]]]</code></td>
+<td>Строковые обозначения, встречающиеся минимум дважды.</td>
+</tr>
+<tr>
+<td><code>find_back_mutations(strict=True, include_reference=False)</code></td>
+<td><code>list[dict[str, object]]</code></td>
+<td>Возвраты к предковому состоянию на одном пути.</td>
+</tr>
+<tr>
+<td><code>get_mutation_frequency(...)</code></td>
+<td><code>dict[str \| int, int \| float]</code></td>
+<td>Абсолютные и относительные частоты событий или рёбер.</td>
+</tr>
+</tbody>
+</table>
+<p><code>find_mutation()</code> и <code>find_recurrent_mutations()</code> не нормализуют <code>73G</code> до полной замены и не проверяют семантику рёбер. Они пропускают неизвестные аннотации и включают референсное ребро. <code>find_recurrent_mutations()</code> учитывает повторения даже на одном ребре и не доказывает независимость событий.</p>
+<pre><code class="language-python">print([(u, v) for u, v, _ in graph.find_mutation("T2C")])
+# [('HG1', 'HG2'), ('HG1', 'rCRS')]
+print(graph.find_recurrent_mutations())
+# {'T2C': [('HG1', 'HG2'), ('HG1', 'rCRS')]}
+</code></pre>
+<h3 id="section-mutations-обратные-мутации">Обратные мутации</h3>
+<p><code>find_back_mutations()</code> использует DFS с восстановлением истории при выходе из ветви. <code>strict=True</code> ищет инверсию последней замены в той же позиции, <code>strict=False</code> — возврат к любому более раннему состоянию; в расширенном режиме выбирается последнее событие, покинувшее восстанавливаемое состояние. Неизвестные аннотации и несогласованные события вызывают исключение. Сокращённые записи нормализуются по текущему состоянию.</p>
+<pre><code class="language-python">print(graph.find_back_mutations())
+</code></pre>
+<pre><code class="language-python">[{'position': 2, 'forward_mutation': 'C2T', 'back_mutation': 'T2C',
+  'forward_edge': ('MRCA', 'HG1'), 'back_edge': ('HG1', 'HG2'),
+  'restored_state': 'C', 'forward_event_index': 2, 'back_event_index': 1,
+  'distance': 0, 'intermediate_mutations': []}]
+</code></pre>
+<p><code>forward_event_index</code> и <code>back_event_index</code> — номера событий на соответствующих рёбрах с единицы. <code>distance</code> — число рёбер между событиями (0 для смежных или одного ребра). <code>intermediate_mutations</code> содержит промежуточные события только в этой позиции. Искусственное референсное ребро по умолчанию исключается.</p>
+<h3 id="section-mutations-частоты">Частоты</h3>
+<pre><code class="language-python">get_mutation_frequency(mode="substitution", normalization=None, *, include_reference=False,
+                       verified_only=False, sort=True, min_count=1)
+</code></pre>
+<table>
+<thead>
+<tr>
+<th><code>mode</code></th>
+<th>Ключ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>substitution</code></td>
+<td>Полная замена, например <code>C2T</code>.</td>
+</tr>
+<tr>
+<td><code>position</code></td>
+<td>Целочисленная позиция, например <code>2</code>.</td>
+</tr>
+<tr>
+<td><code>derived_state</code></td>
+<td>Позиция и конечное состояние, например <code>2T</code>.</td>
+</tr>
+<tr>
+<td><code>mutation_type</code></td>
+<td>Тип замены без позиции, например <code>C&gt;T</code>.</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th><code>normalization</code></th>
+<th>Смысл</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>None</code></td>
+<td>Число событий.</td>
+</tr>
+<tr>
+<td><code>events</code></td>
+<td>Число событий / все включённые события.</td>
+</tr>
+<tr>
+<td><code>edges</code></td>
+<td>Число включённых аннотированных рёбер с ключом / все включённые аннотированные рёбра.</td>
+</tr>
+</tbody>
+</table>
+<p>При <code>edges</code> каждый ключ учитывается на ребре один раз. Неизвестные аннотации исключаются; пустые аннотации входят в знаменатель по рёбрам. <code>min_count</code> фильтрует результат после вычисления знаменателя. <code>verified_only=True</code> исключает рёбра без признака проверки. <code>sort=True</code> сортирует по убыванию частоты.</p>
+<pre><code class="language-python">print(graph.get_mutation_frequency(mode="position"))
+# {2: 2, 1: 1, 3: 1, 4: 1}
+print(graph.get_mutation_frequency(mode="position", normalization="events"))
+# {2: 0.4, 1: 0.2, 3: 0.2, 4: 0.2}
+print(graph.get_mutation_frequency(mode="position", normalization="edges"))
+# {2: 0.6666666666666666, 1: 0.3333333333333333, 3: 0.3333333333333333, 4: 0.3333333333333333}
+</code></pre>
+<p>Сумма частот по рёбрам может превышать единицу. Эти величины описывают наблюдаемые события на конкретном дереве, а не скорость мутаций на единицу времени: для оценки мутабельности необходима эволюционная экспозиция и учёт смещений выборки.</p>
+<blockquote>
+<p><strong>Биологическая интерпретация</strong>
+Повторяющаяся строка мутации не доказывает независимого эволюционного возникновения. Частоты событий и возвращения к состояниям зависят от выбранного корня, версии дерева и полноты аннотаций.</p>
+</blockquote>
+</section><section id="section-samples"><h1>Размещение образцов</h1>
+<p>Модуль <code>graph_samples.py</code> хранит результаты назначения образцов узлам, но не вычисляет само филогенетическое размещение. Один образец может иметь только одно текущее назначение. <code>profiles</code> источника не являются назначениями исследуемой выборки.</p>
+<h2 id="section-samples-регистрация-и-назначения">Регистрация и назначения</h2>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Результат</th>
+<th>Семантика</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>register_samples(sample_ids)</code></td>
+<td><code>None</code></td>
+<td>Добавляет идентификаторы в реестр без размещения.</td>
+</tr>
+<tr>
+<td><code>assign_sample(sample_id, node)</code></td>
+<td><code>None</code></td>
+<td>Назначает узлу, при повторном назначении перемещает; регистрирует образец.</td>
+</tr>
+<tr>
+<td><code>remove_sample(sample_id)</code></td>
+<td><code>bool</code></td>
+<td>Снимает назначение, оставляя образец зарегистрированным; <code>False</code>, если назначения нет.</td>
+</tr>
+<tr>
+<td><code>get_sample_node(sample_id)</code></td>
+<td>ID или <code>None</code></td>
+<td>Поиск текущего узла.</td>
+</tr>
+<tr>
+<td><code>get_node_samples(node)</code></td>
+<td><code>set[str]</code></td>
+<td>Независимая копия прямых назначений.</td>
+</tr>
+<tr>
+<td><code>get_subtree_samples(node)</code></td>
+<td><code>set[str]</code></td>
+<td>Объединение назначений узла и потомков.</td>
+</tr>
+<tr>
+<td><code>get_unplaced_samples()</code></td>
+<td><code>set[str]</code></td>
+<td>Зарегистрированные образцы без назначения.</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-python">graph.register_samples(["s1", "s2", "s3"])
+graph.assign_sample("s1", "HG1")
+graph.assign_sample("s2", "HG2")
+assert graph.get_node_samples("HG1") == {"s1"}
+assert graph.get_subtree_samples("HG1") == {"s1", "s2"}
+assert graph.get_unplaced_samples() == {"s3"}
+</code></pre>
+<h2 id="section-samples-число-носителей">Число носителей</h2>
+<p>Прямое число — число образцов, назначенных конкретному узлу. Суммарное — прямое число плюс назначения всех потомков. Суммарный подсчёт корректен при уникальности назначений.</p>
+<p><code>N_total(v) = N_direct(v) + Σ N_total(u)</code>, где суммирование выполняется по непосредственным потомкам <code>u</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Результат</th>
+<th>Сложность</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>get_direct_count(node)</code></td>
+<td><code>int</code></td>
+<td>O(1)</td>
+</tr>
+<tr>
+<td><code>get_total_count(node)</code></td>
+<td><code>int</code></td>
+<td>O(размер поддерева)</td>
+</tr>
+<tr>
+<td><code>calculate_carrier_counts()</code></td>
+<td>Словарь узлов и пар счётчиков</td>
+<td>O(V + E)</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-python">assert graph.get_direct_count("HG1") == 1
+assert graph.get_total_count("HG1") == 2
+counts = graph.calculate_carrier_counts()
+assert counts["HG1"] == {"direct_count": 1, "total_count": 2}
+</code></pre>
+<p><code>calculate_carrier_counts()</code> обходит узлы в обратном топологическом порядке и записывает <code>direct_count</code> и <code>total_count</code> в атрибуты узлов. Повторно вызовите его перед экспортом после изменений. <code>get_direct_count()</code> и <code>get_total_count()</code> вычисляют актуальные значения, не используют сохранённые счётчики.</p>
+<h2 id="section-samples-проверка-назначений">Проверка назначений</h2>
+<p><code>validate_assignments()</code> возвращает <code>valid</code>, <code>duplicates</code>, <code>missing_nodes</code>, <code>missing_assignments</code>, <code>orphan_assignments</code>, <code>inconsistent_assignments</code>, <code>unregistered_samples</code>, <code>invalid_attributes</code>, <code>n_registered</code>, <code>n_placed</code>, <code>n_unplaced</code>. Наличие неразмещённых образцов допустимо. Метод не исправляет данные и не проверяет достоверность генотипа или гаплогруппы.</p>
+<blockquote>
+<p><strong>Согласованность</strong>
+Используйте непустые строковые идентификаторы образцов. Не редактируйте <code>assigned_samples</code>, <code>sample_to_node</code> и <code>registered_samples</code> независимо. Регистрация и назначение не выполняют полной проверки формата идентификатора на входе. Копии поддеревьев наследуют реестр исходной выборки; образцы вне поддерева становятся неразмещёнными относительно этой копии.</p>
+</blockquote>
+</section><section id="section-transformations"><h1>Преобразования графа</h1>
+<p>Модуль <code>graph_transformations.py</code> реализует операции над топологией. Для сохранения исходного референса выполняйте деструктивные операции на <code>graph.copy()</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Изменяет исходный граф</th>
+<th>Поведение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>prune_leaves(nodes)</code></td>
+<td>Да</td>
+<td>Удаляет заданные листья, кроме корня; назначения снимаются.</td>
+</tr>
+<tr>
+<td><code>prune_to_samples(samples)</code></td>
+<td>Да</td>
+<td>Сохраняет пути от исходного корня к размещениям выбранных образцов и только выбранные назначения.</td>
+</tr>
+<tr>
+<td><code>remove_placeholders(reassign_samples=False)</code></td>
+<td>Да</td>
+<td>Удаляет терминальные служебные узлы; занятые сохраняет, если перенос не разрешён.</td>
+</tr>
+<tr>
+<td><code>collapse_unary_nodes()</code></td>
+<td>Да</td>
+<td>Сжимает незанятые некорневые узлы с одним потомком.</td>
+</tr>
+<tr>
+<td><code>collapse_clade(node, reassign_samples=False)</code></td>
+<td>Да</td>
+<td>Удаляет потомков; при разрешении переносит назначения к корню клады.</td>
+</tr>
+<tr>
+<td><code>extract_induced_tree(nodes, keep_root=False)</code></td>
+<td>Нет</td>
+<td>Копия минимального дерева, соединяющего выбранные узлы.</td>
+</tr>
+<tr>
+<td><code>reroot(node)</code></td>
+<td>Да</td>
+<td>Переукореняет и инвертирует события на обратных рёбрах.</td>
+</tr>
+<tr>
+<td><code>relabel_nodes(mapping)</code></td>
+<td>Да</td>
+<td>Одновременное переименование без коллизий.</td>
+</tr>
+<tr>
+<td><code>to_undirected()</code></td>
+<td>Нет</td>
+<td>Независимый <code>nx.Graph</code> с <code>mutation_direction</code> на рёбрах.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-transformations-прореживание-и-выбор-поддерева">Прореживание и выбор поддерева</h2>
+<pre><code class="language-python">subset = graph.copy()
+subset.prune_to_samples(["s1"])
+assert subset.validate()["valid"]
+assert subset.validate_assignments()["valid"]
+induced = graph.extract_induced_tree(["HG2", "HG3"])
+assert induced.root == "HG1"
+</code></pre>
+<p><code>prune_to_samples()</code> требует уже размещённые образцы; пустой набор оставляет только корень. Реестр сохраняется. <code>prune_leaves()</code> и <code>prune_to_samples()</code> могут удалить референсный лист; последовательность референса как атрибут объекта остаётся. <code>get_subtree()</code> сохраняет всех потомков, а <code>extract_induced_tree()</code> — лишь необходимые пути. В последнем по умолчанию корень — MRCA выбранных узлов; <code>keep_root=True</code> сохраняет старый корень. Назначения всех сохранённых узлов остаются в извлечённом дереве.</p>
+<h2 id="section-transformations-сжатие">Сжатие</h2>
+<svg height="196pt" style="width:100%;height:auto;max-height:300px" viewbox="0.00 0.00 368.60 195.60" width="369pt" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g class="graph" id="graph0" transform="scale(1 1) rotate(0) translate(10.8 184.8)">
+<g class="cluster" id="clust1">
+<title>cluster_before</title>
+<polygon fill="transparent" points="8,-8 8,-83 339,-83 339,-8 8,-8" stroke="#b9ccce"></polygon>
+<text font-family="DejaVu Sans" font-size="14.00" text-anchor="middle" x="173.5" y="-67.8">До сжатия</text>
+</g>
+<g class="cluster" id="clust2">
+<title>cluster_after</title>
+<polygon fill="transparent" points="8,-91 8,-166 224,-166 224,-91 8,-91" stroke="#b9ccce"></polygon>
+<text font-family="DejaVu Sans" font-size="14.00" text-anchor="middle" x="116" y="-150.8">После сжатия</text>
+</g>
+<!-- A -->
+<g class="node" id="node1">
+<title>A</title>
+<path d="M58,-52C58,-52 28,-52 28,-52 22,-52 16,-46 16,-40 16,-40 16,-28 16,-28 16,-22 22,-16 28,-16 28,-16 58,-16 58,-16 64,-16 70,-22 70,-28 70,-28 70,-40 70,-40 70,-46 64,-52 58,-52" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="43" y="-31.5">A</text>
+</g>
+<!-- B -->
+<g class="node" id="node2">
+<title>B</title>
+<path d="M204,-52C204,-52 174,-52 174,-52 168,-52 162,-46 162,-40 162,-40 162,-28 162,-28 162,-22 168,-16 174,-16 174,-16 204,-16 204,-16 210,-16 216,-22 216,-28 216,-28 216,-40 216,-40 216,-46 210,-52 204,-52" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="189" y="-31.5">B</text>
+</g>
+<!-- A&#45;&gt;B -->
+<g class="edge" id="edge1">
+<title>A-&gt;B</title>
+<path d="M70.08,-34C92.87,-34 126.21,-34 151.62,-34" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="151.63,-37.5 161.63,-34 151.63,-30.5 151.63,-37.5" stroke="#659196"></polygon>
+<text font-family="DejaVu Sans" font-size="9.00" text-anchor="middle" x="116" y="-36.8">A73G</text>
+</g>
+<!-- C -->
+<g class="node" id="node3">
+<title>C</title>
+<path d="M319,-52C319,-52 289,-52 289,-52 283,-52 277,-46 277,-40 277,-40 277,-28 277,-28 277,-22 283,-16 289,-16 289,-16 319,-16 319,-16 325,-16 331,-22 331,-28 331,-28 331,-40 331,-40 331,-46 325,-52 319,-52" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="304" y="-31.5">C</text>
+</g>
+<!-- B&#45;&gt;C -->
+<g class="edge" id="edge2">
+<title>B-&gt;C</title>
+<path d="M216.21,-34C231.18,-34 250.19,-34 266.6,-34" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="266.93,-37.5 276.93,-34 266.93,-30.5 266.93,-37.5" stroke="#659196"></polygon>
+<text font-family="DejaVu Sans" font-size="9.00" text-anchor="middle" x="246.5" y="-36.8">G73A</text>
+</g>
+<!-- X -->
+<g class="node" id="node4">
+<title>X</title>
+<path d="M58,-135C58,-135 28,-135 28,-135 22,-135 16,-129 16,-123 16,-123 16,-111 16,-111 16,-105 22,-99 28,-99 28,-99 58,-99 58,-99 64,-99 70,-105 70,-111 70,-111 70,-123 70,-123 70,-129 64,-135 58,-135" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="43" y="-114.5">A</text>
+</g>
+<!-- Y -->
+<g class="node" id="node5">
+<title>Y</title>
+<path d="M204,-135C204,-135 174,-135 174,-135 168,-135 162,-129 162,-123 162,-123 162,-111 162,-111 162,-105 168,-99 174,-99 174,-99 204,-99 204,-99 210,-99 216,-105 216,-111 216,-111 216,-123 216,-123 216,-129 210,-135 204,-135" fill="#f0f7f7" stroke="#71979b"></path>
+<text font-family="DejaVu Sans" font-size="10.00" text-anchor="middle" x="189" y="-114.5">C</text>
+</g>
+<!-- X&#45;&gt;Y -->
+<g class="edge" id="edge3">
+<title>X-&gt;Y</title>
+<path d="M70.08,-117C92.87,-117 126.21,-117 151.62,-117" fill="none" stroke="#659196"></path>
+<polygon fill="#659196" points="151.63,-120.5 161.63,-117 151.63,-113.5 151.63,-120.5" stroke="#659196"></polygon>
+<text font-family="DejaVu Sans" font-size="9.00" text-anchor="middle" x="116" y="-119.8">A73G, G73A</text>
+</g>
+</g>
+</svg>
+<p>При сжатии цепочки списки событий конкатенируются, а не объединяются во множество. Если одна аннотация известна, а другая нет, узел не сжимается; если обе неизвестны, новое ребро также получает <code>None</code>. Корень, референс, его непосредственный предок и узлы с назначениями сохраняются. Длины суммируются при наличии двух корректных значений; <code>verified</code> сбрасывается. Возвращаемое отображение удалённого узла на потомка не является архивом его атрибутов. Произвольные поля удалённых узлов и объединённых рёбер не переносятся.</p>
+<p><code>collapse_clade()</code> запрещает удаление референса внутри клады и требует явного <code>reassign_samples=True</code>, если потомки содержат образцы. Перенос снижает детализацию классификации. Служебные листья YFull не следует автоматически считать отдельными подтверждёнными кладами; <code>remove_placeholders()</code> использует <code>is_star</code> или имя <code>*</code> для источника YFull.</p>
+<h2 id="section-transformations-переукоренение">Переукоренение</h2>
+<p>Требуются известная корневая последовательность, подтверждённое направление событий и полная согласованная аннотация пути. Новый корень не может быть референсным листом. Порядок событий на инвертируемых рёбрах обращается, исходный и конечный нуклеотиды меняются местами. Корневая сигнатура пересчитывается при наличии референса, <code>rooted=False</code> отражает отсутствие биологического подтверждения новой укоренённости.</p>
+<pre><code class="language-python">rerooted = graph.copy()
+before = {n: rerooted.reconstruct_sequence(n) for n in rerooted.nodes}
+rerooted.reroot("HG1")
+assert before == {n: rerooted.reconstruct_sequence(n) for n in rerooted.nodes}
+</code></pre>
+<blockquote>
+<p><strong>Методологическая оговорка</strong>
+Техническое переукоренение сохраняет состояния при согласованных событиях, но меняет их эволюционную интерпретацию. Оно не подтверждает истинность нового MRCA.</p>
+</blockquote>
+<h2 id="section-transformations-переименование-и-неориентированное-представление">Переименование и неориентированное представление</h2>
+<p><code>relabel_nodes()</code> обновляет корень, имя референса и индекс назначений; произвольные атрибуты со ссылками на идентификаторы не обновляются автоматически. <code>to_undirected()</code> сохраняет исходное направление мутаций в <code>mutation_direction</code>; это представление для топологических алгоритмов, а не самостоятельный объект реконструкции.</p>
+<p>После изменений проверяйте <code>validate()</code>, <code>validate_assignments()</code> и пересчитывайте счётчики носителей.</p>
+</section><section id="section-statistics"><h1>Статистика графа</h1>
+<p>Модуль <code>graph_statistics.py</code> возвращает описательную статистику без изменения графа. Распределения имеют формат <code>значение → количество узлов или рёбер</code>. Сортировка по значениям выполняется внутри методов.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Единица наблюдения</th>
+<th>Параметры и интерпретация</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>get_degree_distribution(mode="out")</code></td>
+<td>Узел</td>
+<td><code>in</code>, <code>out</code>, <code>total</code> — входящая, исходящая, полная степень.</td>
+</tr>
+<tr>
+<td><code>get_depth_distribution()</code></td>
+<td>Узел</td>
+<td>Число рёбер от корня; глубина корня 0.</td>
+</tr>
+<tr>
+<td><code>get_branch_length_distribution(include_reference=False)</code></td>
+<td>Ребро</td>
+<td>Точные известные длины; без биннинга.</td>
+</tr>
+<tr>
+<td><code>get_mutation_count_distribution(include_reference=False)</code></td>
+<td>Ребро</td>
+<td>Число записанных событий; необходимо подтвердить их семантику.</td>
+</tr>
+<tr>
+<td><code>get_clade_size_distribution(mode="leaves", include_leaves=True)</code></td>
+<td>Узел</td>
+<td>Число листьев или всех узлов (<code>nodes</code>) в поддереве.</td>
+</tr>
+<tr>
+<td><code>get_carrier_distribution(mode="total")</code></td>
+<td>Узел</td>
+<td>Прямые (<code>direct</code>) или суммарные назначения.</td>
+</tr>
+<tr>
+<td><code>get_polytomies(min_children=3)</code></td>
+<td>Узел</td>
+<td>Словарь узлов с указанным минимумом детей.</td>
+</tr>
+<tr>
+<td><code>get_diameter()</code></td>
+<td>Дерево</td>
+<td>Максимальное расстояние между двумя узлами в рёбрах.</td>
+</tr>
+<tr>
+<td><code>get_statistics(include_reference=False)</code></td>
+<td>Дерево</td>
+<td>Сводный словарь и все основные распределения.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-statistics-сводный-отчёт">Сводный отчёт</h2>
+<table>
+<thead>
+<tr>
+<th>Раздел</th>
+<th>Содержание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>topology</code></td>
+<td>Размер, корень, листья, внутренние узлы, одиночные потомки, политомии, глубина, диаметр.</td>
+</tr>
+<tr>
+<td><code>branches</code></td>
+<td>Число известных и неизвестных длин, их сумма и среднее.</td>
+</tr>
+<tr>
+<td><code>mutations</code></td>
+<td>Подтверждение семантики, покрытие аннотациями, сумма и среднее число событий.</td>
+</tr>
+<tr>
+<td><code>samples</code></td>
+<td>Число зарегистрированных, размещённых, неразмещённых и занятых узлов.</td>
+</tr>
+<tr>
+<td><code>distributions</code></td>
+<td>Распределения степени, глубины, длин, событий, клад и носителей.</td>
+</tr>
+<tr>
+<td><code>polytomies</code></td>
+<td>Список детей каждого узла с политомией.</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-python">stats = graph.get_statistics()
+assert stats["topology"]["n_nodes"] == 5
+assert stats["topology"]["diameter"] == 2
+assert graph.get_depth_distribution() == {0: 1, 1: 1, 2: 3}
+assert graph.get_clade_size_distribution() == {1: 3, 3: 2}
+</code></pre>
+<p>Для искусственного дерева в быстром старте диаметр равен 2 (между двумя листьями либо корнем и листом). Нулевые длины и пустые списки событий учитываются, неизвестные — исключаются. Если семантика событий не подтверждена, сводка возвращает <code>None</code> в соответствующих полях. Параметр <code>include_reference</code> относится к статистике рёбер, но не исключает референс из топологии, размеров клад или числа носителей.</p>
+<h2 id="section-statistics-сложность-и-интерпретация">Сложность и интерпретация</h2>
+<p>Глубина и диаметр вычисляются обходами, размеры клад и суммарные носители — обратным топологическим суммированием. Основные обходы линейны по размеру дерева; для мутаций дополнительно проверяются строки событий, для распределений сортируются уникальные значения. Число носителей не эквивалентно размеру клады. Политомия не обязательно означает ошибочную реконструкцию. Частота событий не является оценкой мутабельности без эволюционной экспозиции.</p>
+</section><section id="section-export"><h1>Экспорт результатов</h1>
+<p>Модуль <code>graph_export.py</code> предоставляет восемь публичных методов. Экспорт не выполняет автоматически структурную или биологическую валидацию и не пересчитывает сохранённые счётчики.</p>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Возвращает</th>
+<th>Содержание</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>to_newick(filepath=None, use_names=False)</code></td>
+<td><code>str</code></td>
+<td>Топология и известные длины ветвей.</td>
+</tr>
+<tr>
+<td><code>to_graphml(filepath)</code></td>
+<td><code>Path</code></td>
+<td>Граф с JSON-кодированными атрибутами.</td>
+</tr>
+<tr>
+<td><code>to_json(filepath=None, indent=2)</code></td>
+<td><code>dict[str, Any]</code></td>
+<td>Версионированное унифицированное представление.</td>
+</tr>
+<tr>
+<td><code>to_nodes_dataframe()</code></td>
+<td><code>pd.DataFrame</code></td>
+<td>Строка на узел; ID в <code>node_id</code>.</td>
+</tr>
+<tr>
+<td><code>to_edges_dataframe()</code></td>
+<td><code>pd.DataFrame</code></td>
+<td>Строка на ребро; <code>source</code>, <code>target</code>.</td>
+</tr>
+<tr>
+<td><code>to_samples_dataframe()</code></td>
+<td><code>pd.DataFrame</code></td>
+<td>Строка на размещённый образец; <code>sample_id</code>, <code>node_id</code>.</td>
+</tr>
+<tr>
+<td><code>to_tsv(output_dir)</code></td>
+<td><code>dict[str, Path]</code></td>
+<td><code>nodes.tsv</code>, <code>edges.tsv</code>, <code>samples.tsv</code>.</td>
+</tr>
+<tr>
+<td><code>to_networkx(copy=True)</code></td>
+<td><code>nx.DiGraph</code></td>
+<td>Глубокая копия либо исходный граф.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-export-newick">Newick</h2>
+<p>По умолчанию используются идентификаторы узлов; <code>use_names=True</code> выбирает атрибут <code>name</code> с запасным вариантом ID. Имена экранируются, должны быть уникальными после преобразования в строки. Неизвестные длины опускаются, нули сохраняются; некорректные длины вызывают исключение. Корневая длина берётся из <code>root_branch_length</code>. Newick не хранит мутационные события и назначения. Числовые метки внутренних узлов некоторые программы трактуют как поддержку.</p>
+<h2 id="section-export-json-и-graphml">JSON и GraphML</h2>
+<p>JSON использует схему версии 1: <code>schema_version</code>, <code>directed</code>, <code>graph</code>, <code>nodes</code>, <code>edges</code>, <code>samples</code>. В <code>graph</code> сохраняются корень, референс, последовательности, флаги, реестр и прочие метаданные. Каждая запись <code>nodes</code> имеет <code>id</code> и <code>attributes</code>, запись <code>edges</code> — <code>source</code>, <code>target</code>, <code>attributes</code>, запись <code>samples</code> — <code>sample_id</code>, <code>node_id</code>.</p>
+<pre><code class="language-json">{
+  "schema_version": 1,
+  "directed": true,
+  "graph": {"root": "R", "reference": "rCRS", "registered_samples": ["s1"]},
+  "nodes": [{"id": "R", "attributes": {"assigned_samples": ["s1"]}}],
+  "edges": [],
+  "samples": [{"sample_id": "s1", "node_id": "R"}]
+}
+</code></pre>
+<p>Это сокращённая иллюстрация структуры, а не полный выход метода. Поддерживаются строки, целые и конечные вещественные числа, <code>bool</code>, <code>None</code>, <code>Seq</code>, <code>MutableSeq</code>, <code>Path</code>, списки, кортежи, множества и словари со строковыми ключами. Множества сериализуются в детерминированно отсортированные массивы. Типы последовательностей и контейнеров не восстанавливаются автоматически. Переносимые ID узлов в JSON/GraphML — строки и целые числа (не <code>bool</code>).</p>
+<p>GraphML использует технические ID <code>n0</code>, <code>n1</code>, …; исходный ID хранится в JSON-строке <code>node_id</code>. Поля <code>attr_*</code> содержат JSON-кодированные значения, метаданные и назначения — <code>export_metadata</code> и <code>export_samples</code>. После <code>nx.read_graphml()</code> необходима отдельная декодировка. Обратный импорт унифицированного JSON и GraphML в <code>PhylogeneticGraph</code> не реализован.</p>
+<h2 id="section-export-таблицы-и-networkx">Таблицы и NetworkX</h2>
+<p>Таблицы сохраняют произвольные атрибуты; коллизии зарезервированных столбцов вызывают исключение. Вложенные атрибуты узлов и рёбер глубоко копируются. TSV кодирует сложные значения JSON, <code>None</code> — <code>null</code>, пропущенную ячейку — пустой строкой. TSV не является типизированным форматом восстановления объекта; в частности, строковые и числовые ID после чтения могут потребовать явного определения типов.</p>
+<p><code>to_networkx()</code> копирует непосредственно <code>self.G</code>, а не всё состояние экземпляра. Последовательности, не сохранённые в графе, могут отсутствовать в копии. <code>copy=False</code> открывает доступ к исходному изменяемому объекту.</p>
+<h2 id="section-export-рекомендуемый-сценарий">Рекомендуемый сценарий</h2>
+<pre><code class="language-python">assert graph.validate()["valid"]
+assert graph.validate_assignments()["valid"]
+graph.calculate_carrier_counts()
+graph.to_json("results/tree.json")
+graph.to_newick("results/tree.nwk")
+graph.to_graphml("results/tree.graphml")
+graph.to_tsv("results/tables")
+</code></pre>
+<blockquote>
+<p><strong>Конфиденциальность</strong>
+JSON, GraphML и TSV могут содержать идентификаторы образцов, последовательности и исходные метаданные. Не размещайте их в публичном репозитории и в директории сайта. Для публикации используйте только искусственные примеры или проверенные обезличенные данные.</p>
+</blockquote>
+</section><section id="section-validation"><h1>Валидация</h1>
+<table>
+<thead>
+<tr>
+<th>Метод</th>
+<th>Возвращает</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>is_dag()</code></td>
+<td><code>bool</code></td>
+<td>Нет ориентированных циклов.</td>
+</tr>
+<tr>
+<td><code>is_connected()</code></td>
+<td><code>bool</code></td>
+<td>Слабая связность.</td>
+</tr>
+<tr>
+<td><code>is_arborescence()</code></td>
+<td><code>bool</code></td>
+<td>Свойство ориентированного дерева.</td>
+</tr>
+<tr>
+<td><code>find_roots()</code></td>
+<td><code>list[Hashable]</code></td>
+<td>Все вершины без родителей.</td>
+</tr>
+<tr>
+<td><code>find_cycles(limit=100)</code></td>
+<td><code>list[list[Hashable]]</code></td>
+<td>До <code>limit</code> простых циклов.</td>
+</tr>
+<tr>
+<td><code>find_multiple_parents()</code></td>
+<td><code>dict[Hashable, list[Hashable]]</code></td>
+<td>Узлы с несколькими предками-родителями.</td>
+</tr>
+<tr>
+<td><code>find_unreachable_nodes(root=None)</code></td>
+<td><code>set[Hashable]</code></td>
+<td>Узлы, недостижимые из указанного корня.</td>
+</tr>
+<tr>
+<td><code>validate_path(path)</code></td>
+<td><code>bool</code></td>
+<td>Непустой направленный путь без повторов вершин.</td>
+</tr>
+<tr>
+<td><code>validate_attributes()</code></td>
+<td><code>dict[str, Any]</code></td>
+<td>Отчёт о наличии и типах обязательных полей, согласованности отдельных производных атрибутов.</td>
+</tr>
+<tr>
+<td><code>validate(check_attributes=True)</code></td>
+<td><code>dict[str, Any]</code></td>
+<td>Комплексная структурная проверка.</td>
+</tr>
+<tr>
+<td><code>validate_mutation_path(source, target, expected_sequence=None)</code></td>
+<td><code>dict[str, Any]</code></td>
+<td>Проверка событий на направленном пути с остановкой на первой ошибке.</td>
+</tr>
+</tbody>
+</table>
+<p>Структурный отчёт <code>validate()</code> содержит <code>n_nodes</code>, <code>n_edges</code>, <code>is_dag</code>, <code>is_connected</code>, <code>is_arborescence</code>, <code>roots</code>, <code>multiple_parents</code>, <code>cycles</code>, <code>unreachable_nodes</code>, <code>root_consistent</code>, <code>attributes</code>, <code>errors</code>, <code>valid</code>. Вложенный отчёт атрибутов содержит словари <code>missing_node_attributes</code>, <code>missing_edge_attributes</code>, <code>invalid_node_attributes</code>, <code>invalid_edge_attributes</code> и признак <code>valid</code>.</p>
+<pre><code class="language-python">report = graph.validate_mutation_path("MRCA", "HG2", expected_sequence=Seq("ACAT"))
+print(report)
+</code></pre>
+<pre><code class="language-python">{'valid': True, 'path': ['MRCA', 'HG1', 'HG2'], 'checked_mutations': 4,
+ 'error': None, 'edge': None, 'mutation': None, 'event_index': None, 'sequence': Seq('ACAT')}
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Поле отчёта пути</th>
+<th>Значение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>valid</code></td>
+<td>Результат проверки.</td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td>Найденный направленный путь.</td>
+</tr>
+<tr>
+<td><code>checked_mutations</code></td>
+<td>Число успешно применённых событий на запрошенном участке.</td>
+</tr>
+<tr>
+<td><code>error</code></td>
+<td>Описание первой ошибки или <code>None</code>.</td>
+</tr>
+<tr>
+<td><code>edge</code>, <code>mutation</code>, <code>event_index</code></td>
+<td>Ребро, событие и его номер с единицы, если ошибка локализована.</td>
+</tr>
+<tr>
+<td><code>sequence</code></td>
+<td>Реконструированный <code>Seq</code>, если путь обработан полностью (в том числе при несовпадении ожидаемой последовательности).</td>
+</tr>
+</tbody>
+</table>
+<pre><code class="language-python">broken = graph.copy()
+broken.set_edge_mutations("HG1", "HG2", ["G1T"])
+report = broken.validate_mutation_path("MRCA", "HG2")
+assert not report["valid"]
+assert report["edge"] == ("HG1", "HG2")
+assert report["mutation"] == "G1T"
+# error: Expected G, found A at position 1
+</code></pre>
+<p><code>validate_mutation_path()</code> реконструирует исходный узел существующим методом, затем строго проверяет события на запрошенном участке. Ошибка до начала этого участка не всегда имеет локализацию в полях <code>edge</code> и <code>mutation</code>. Сравнение с независимо полученной последовательностью усиливает проверку, но не доказывает уникальность или биологическую правильность пути. <code>validate()</code> не запускает эту проверку для всего дерева.</p>
+<h2 id="section-validation-проверка-размещений-и-изменений">Проверка размещений и изменений</h2>
+<pre><code class="language-python">assert graph.validate()["valid"]
+assert graph.validate_assignments()["valid"]
+graph.calculate_carrier_counts()
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Уровень</th>
+<th>Что проверяется</th>
+<th>Чего не доказывает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Структура</td>
+<td>Топология, метаданные корня, обязательные поля</td>
+<td>Истинность филогении</td>
+</tr>
+<tr>
+<td>Мутационный путь</td>
+<td>Координаты, последовательность событий, согласованность состояний</td>
+<td>Полноту событий и уникальность истории</td>
+</tr>
+<tr>
+<td>Назначения</td>
+<td>Согласованность индекса, реестра и атрибутов</td>
+<td>Правильность биологической классификации</td>
+</tr>
+<tr>
+<td>Независимые данные</td>
+<td>Сопоставление реконструкции с наблюдаемыми последовательностями</td>
+<td>Отсутствие всех смещений источника</td>
+</tr>
+</tbody>
+</table>
+<p>Для интеграционных тестов см. <a href="#section-development">сопровождение</a>.</p>
+</section><section id="section-limitations"><h1>Ограничения и известные проблемы</h1>
+<ol>
+<li><p><strong>Ошибка <code>find_mutation_position()</code>.</strong> В текущей версии используется <code>result_edges.edges.append(...)</code>, что приводит к <code>AttributeError</code> при первом совпадении. Кроме того, <code>None</code> не является итерируемой аннотацией. Если нужен список уникальных рёбер, рекомендуемое исправление (не внесено в исходник):</p>
+<pre><code class="language-python">def find_mutation_position(self, position: int) -&gt; list[tuple[Hashable, Hashable, dict[str, Any]]]:
+    """Возвращает копии рёбер с хотя бы одной мутацией в указанной позиции."""
+    if not isinstance(position, int) or isinstance(position, bool) or position &lt; 1:
+        raise ValueError("Invalid position")
+    return [(u, v, deepcopy(data)) for u, v, data in self.edges(data=True)
+            if any(self.parse_mutation(m)[0] == position for m in (data.get("mutations") or []))]
+</code></pre>
+<p>Исправление пропускает неизвестные аннотации, включает референсное ребро и прекращает поиск на ребре после первого совпадения. Неподдерживаемые форматы могут вызвать исключение.</p>
+</li>
+<li><p><strong>Нормализация источников.</strong> Поля <code>HG</code> и <code>snps</code> необходимо проверить на соответствие ветвевым событиям, координатам и направлению корневой сигнатуры. Сам импорт сохраняет исходные аннотации и не выполняет такой проверки.</p>
+</li>
+<li><p><strong>Инделы и неоднозначность.</strong> Не поддерживаются вставки, делеции, специальные обозначения обратных замен и неоднозначные изменяемые позиции. Неизменившиеся IUPAC-символы могут сохраняться в последовательности. <code>apply_mutations()</code> не запрещает тождественные замены и может применить сокращённую запись к неоднозначной позиции; <code>validate_mutation_path()</code> проверяет это строже.</p>
+</li>
+<li><p><strong>Частоты не заменяют проверку пути.</strong> В режимах полных замен явно указанный исходный нуклеотид первого события позиции на ребре принимается из аннотации; состояние родителя при этом не перепроверяется. В режимах <code>position</code> и <code>derived_state</code> анализируются разобранные записи без проверки состояний и координат относительно длины генома.</p>
+</li>
+<li><p><strong>Референсное ребро.</strong> Поиск точных и повторяющихся записей включает вычисленное ребро rCRS. Частоты и обратные мутации исключают его по умолчанию. При научном анализе необходимо явно определить единый набор рёбер.</p>
+</li>
+<li><p><strong>Изменяемые атрибуты.</strong> Прямое изменение <code>G</code>, <code>nodes</code>, <code>edges</code> может рассогласовать метаданные, корневую сигнатуру или сохранённую последовательность референса. После редактирования рёбер проверяйте затронутые пути и при необходимости соответствие референса FASTA.</p>
+</li>
+<li><p><strong>Масштабирование.</strong> Кэширование состояний не реализовано. Повторная реконструкция узлов и нормализация сокращённых мутаций могут многократно обходить одни и те же пути. Эффективность на сотнях тысяч образцов не измерялась.</p>
+</li>
+<li><p><strong>Валидация реальных данных.</strong> Интеграционные тесты и проверенные примеры используют искусственные деревья. Реальные файлы YFull, mitoLEAF и rCRS не предоставлены для этой проверки. Полное тестовое покрытие не заявляется.</p>
+</li>
+<li><p><strong>Назначения и счётчики.</strong> Кэшированные числа носителей не автоматически обновляются при каждом изменении. Перед экспортом пересчитывайте их. При прямых изменениях NetworkX индекс может рассогласоваться.</p>
+</li>
+<li><p><strong>Преобразования.</strong> Сжатие и удаление ветвей теряют часть исходных атрибутов. Переукоренение требует подтверждённых событий и не устанавливает биологическую укоренённость.</p>
+</li>
+<li><p><strong>Экспорт.</strong> Обратного импорта схемы JSON версии 1 пока нет. GraphML кодирует атрибуты JSON-строками. TSV не гарантирует сохранение типов.</p>
+</li>
+<li><p><strong>Модульная архитектура.</strong> Отложенные аннотации с <code>TYPE_CHECKING</code> могут требовать явного пространства имён при <code>typing.get_type_hints()</code>. Справочник сайта строится из синтаксического дерева Python, не импортируя модули.</p>
+</li>
+</ol>
+</section><section id="section-development"><h1>Архитектура и сопровождение</h1>
+<h2 id="section-development-структура-модулей">Структура модулей</h2>
+<table>
+<thead>
+<tr>
+<th>Модуль</th>
+<th>Класс</th>
+<th style="text-align:right">Методов (включая внутренние)</th>
+<th>Назначение</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>graph.py</code></td>
+<td><code>PhylogeneticGraph</code></td>
+<td style="text-align:right">9</td>
+<td>Основной класс</td>
+</tr>
+<tr>
+<td><code>graph_import.py</code></td>
+<td><code>GraphImport</code></td>
+<td style="text-align:right">5</td>
+<td>Импорт</td>
+</tr>
+<tr>
+<td><code>graph_topology.py</code></td>
+<td><code>GraphTopology</code></td>
+<td style="text-align:right">20</td>
+<td>Топология</td>
+</tr>
+<tr>
+<td><code>graph_validation.py</code></td>
+<td><code>GraphValidation</code></td>
+<td style="text-align:right">10</td>
+<td>Структурная валидация</td>
+</tr>
+<tr>
+<td><code>graph_mutations.py</code></td>
+<td><code>GraphMutations</code></td>
+<td style="text-align:right">20</td>
+<td>Мутационные операции</td>
+</tr>
+<tr>
+<td><code>graph_samples.py</code></td>
+<td><code>GraphSamples</code></td>
+<td style="text-align:right">11</td>
+<td>Размещение образцов</td>
+</tr>
+<tr>
+<td><code>graph_transformations.py</code></td>
+<td><code>GraphTransformations</code></td>
+<td style="text-align:right">12</td>
+<td>Преобразования</td>
+</tr>
+<tr>
+<td><code>graph_statistics.py</code></td>
+<td><code>GraphStatistics</code></td>
+<td style="text-align:right">11</td>
+<td>Статистика</td>
+</tr>
+<tr>
+<td><code>graph_export.py</code></td>
+<td><code>GraphExport</code></td>
+<td style="text-align:right">12</td>
+<td>Экспорт</td>
+</tr>
+</tbody>
+</table>
+<p>Всего 110 методов. Основной класс наследует восемь классов-примесей, которые обращаются к общему состоянию <code>self</code>. Публичный импорт не изменён. Внутренние методы (с префиксом <code>_</code>) не являются стабильным интерфейсом.</p>
+<h2 id="section-development-проверки">Проверки</h2>
+<pre><code class="language-bash">python -m unittest discover -s tests -p test_graph_refactor.py -v
+</code></pre>
+<p>Контрольный запуск 19 декабря 2026 года: 7 интеграционных тестов пройдены (Python 3.13.5, NetworkX 3.6.1, Biopython 1.86, pandas 2.2.3). Проверены топология, мутации, назначения, статистика, копирование и поддеревья, преобразования, импорт и экспорт. Это не полное покрытие и не проверка реальных данных.</p>
+<h2 id="section-development-обновление-документации">Обновление документации</h2>
+<p>Руководство находится в <code>docs_site/</code>. Справочник API генерируется скриптом <code>tools/generate_graph_api.py</code> из сигнатур и docstring в <code>utils/graph*.py</code>. Он не запускает код класса и не требует установки биоинформатических зависимостей.</p>
+<pre><code class="language-bash">python tools/generate_graph_api.py
+mkdocs build --strict
+</code></pre>
+<p>При изменении поведения метода обновите его документацию, добавьте тест и при необходимости внесите решение в исследовательский журнал. Журнал решений не публикуется автоматически на сайте: его следует отдельно проверить на конфиденциальность.</p>
+</section><section id="section-api-index"><h1>Справочник API</h1>
+<p>Справочник по всем модулям. Конструктор включён в публичный интерфейс; внутренние методы приведены отдельно для разработчиков.</p>
+<table>
+<thead>
+<tr>
+<th>Раздел</th>
+<th>Класс</th>
+<th style="text-align:right">Публичных</th>
+<th style="text-align:right">Всего</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#section-api-graph">Основной класс</a></td>
+<td><code>PhylogeneticGraph</code></td>
+<td style="text-align:right">7</td>
+<td style="text-align:right">9</td>
+</tr>
+<tr>
+<td><a href="#section-api-graph_import">Импорт</a></td>
+<td><code>GraphImport</code></td>
+<td style="text-align:right">4</td>
+<td style="text-align:right">5</td>
+</tr>
+<tr>
+<td><a href="#section-api-graph_topology">Топология</a></td>
+<td><code>GraphTopology</code></td>
+<td style="text-align:right">19</td>
+<td style="text-align:right">20</td>
+</tr>
+<tr>
+<td><a href="#section-api-graph_validation">Структурная валидация</a></td>
+<td><code>GraphValidation</code></td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">10</td>
+</tr>
+<tr>
+<td><a href="#section-api-graph_mutations">Мутационные операции</a></td>
+<td><code>GraphMutations</code></td>
+<td style="text-align:right">20</td>
+<td style="text-align:right">20</td>
+</tr>
+<tr>
+<td><a href="#section-api-graph_samples">Размещение образцов</a></td>
+<td><code>GraphSamples</code></td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">11</td>
+</tr>
+<tr>
+<td><a href="#section-api-graph_transformations">Преобразования</a></td>
+<td><code>GraphTransformations</code></td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">12</td>
+</tr>
+<tr>
+<td><a href="#section-api-graph_statistics">Статистика</a></td>
+<td><code>GraphStatistics</code></td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">11</td>
+</tr>
+<tr>
+<td><a href="#section-api-graph_export">Экспорт</a></td>
+<td><code>GraphExport</code></td>
+<td style="text-align:right">8</td>
+<td style="text-align:right">12</td>
+</tr>
+</tbody>
+</table>
+<p>Всего: <strong>110 методов</strong>, из них <strong>97 публичных операций</strong> (включая конструктор).</p>
+<p><a href="#section-model">Модель данных</a> · <a href="#section-quickstart">Примеры</a></p>
+</section><section id="section-api-graph"><h1>Основной класс</h1>
+<p>Модуль <code>utils.graph</code> · класс <code>PhylogeneticGraph</code>. Методы доступны через <code>PhylogeneticGraph</code>.</p>
+<p>Сигнатуры и описания извлечены из исходного кода; расширенные примеры приведены в руководстве.</p>
+<h2 id="section-api-graph-публичный-интерфейс">Публичный интерфейс</h2>
+<h3 id="section-api-graph-__init__"><code>__init__</code></h3>
+<pre><code class="language-python">def __init__(self, G: nx.DiGraph, reference: str='rCRS', reference_sequence: Seq | None=None, root_sequence: Seq | None=None, reference_parent: Hashable | None=None, *, root_signature_is_reference_relative: bool | None=None, mutations_are_branch_events: bool | None=None) -&gt; None:
+</code></pre>
+<p>Инициализирует дерево; последовательности должны иметь общие координаты.</p>
+<p>Для графов, созданных вручную, мутации по умолчанию считаются направленными
+от родителя к потомку, а root_mutations — от референса к корню.
+Импортёры JSON явно отключают эти предположения до проверки источника.
+G используется без копирования.</p>
+<h3 id="section-api-graph-add_node"><code>add_node</code></h3>
+<pre><code class="language-python">def add_node(self, node_name: Hashable, HG: str | None=None, profiles: list[object] | None=None, is_superhaplo: bool | None=False, is_phylo_superhaplo: bool | None=False) -&gt; None:
+</code></pre>
+<p>Создаёт вершину с унифицированными атрибутами; до присоединения она изолирована.</p>
+<h3 id="section-api-graph-add_reference_node"><code>add_reference_node</code></h3>
+<pre><code class="language-python">def add_reference_node(self, parent: Hashable) -&gt; None:
+</code></pre>
+<p>Добавляет референс как лист; ребро содержит вычисленные отличия от выбранного предка.</p>
+<h3 id="section-api-graph-add_edge"><code>add_edge</code></h3>
+<pre><code class="language-python">def add_edge(self, start: Hashable, end: Hashable, mutations: list[str] | None=None, verified: bool=False, branch_length: float | None=None) -&gt; None:
+</code></pre>
+<p>Добавляет ребро без циклов и второго родителя; None означает неизвестные мутации.</p>
+<h3 id="section-api-graph-set_edge_mutations"><code>set_edge_mutations</code></h3>
+<pre><code class="language-python">def set_edge_mutations(self, u: Hashable, v: Hashable, mutations: list[str] | None, verified: bool=False) -&gt; None:
+</code></pre>
+<p>Обновляет мутации и их количество; не подтверждает биологическую достоверность автоматически.</p>
+<h3 id="section-api-graph-remove_node"><code>remove_node</code></h3>
+<pre><code class="language-python">def remove_node(self, node_name: Hashable) -&gt; None:
+</code></pre>
+<p>Удаляет узел с потомками; удаление корня запрещено.</p>
+<h3 id="section-api-graph-copy"><code>copy</code></h3>
+<pre><code class="language-python">def copy(self) -&gt; PhylogeneticGraph:
+</code></pre>
+<p>Возвращает независимую глубокую копию графа с сохранением последовательностей.</p>
+<h2 id="section-api-graph-внутренние-методы">Внутренние методы</h2>
+<h3 id="section-api-graph-_normalize_sequence"><code>_normalize_sequence</code></h3>
+<pre><code class="language-python">@staticmethod
+def _normalize_sequence(sequence: Seq | None) -&gt; Seq | None:
+</code></pre>
+<p>Проверяет тип и приводит последовательность к верхнему регистру.</p>
+<h3 id="section-api-graph-_copy_mutations"><code>_copy_mutations</code></h3>
+<pre><code class="language-python">@staticmethod
+def _copy_mutations(mutations: list[str] | None) -&gt; list[str] | None:
+</code></pre>
+<p>Копирует аннотации, различая неизвестное состояние и пустой список.</p>
+</section><section id="section-api-graph_import"><h1>Импорт</h1>
+<p>Модуль <code>utils.graph_import</code> · класс <code>GraphImport</code>. Методы доступны через <code>PhylogeneticGraph</code>.</p>
+<p>Сигнатуры и описания извлечены из исходного кода; расширенные примеры приведены в руководстве.</p>
+<h2 id="section-api-graph_import-публичный-интерфейс">Публичный интерфейс</h2>
+<h3 id="section-api-graph_import-load_reference_sequence"><code>load_reference_sequence</code></h3>
+<pre><code class="language-python">@staticmethod
+def load_reference_sequence(filepath: str | Path) -&gt; Seq:
+</code></pre>
+<p>Загружает референсную последовательность из FASTA.</p>
+<h3 id="section-api-graph_import-from_mitoleaf"><code>from_mitoleaf</code></h3>
+<pre><code class="language-python">@classmethod
+def from_mitoleaf(cls, filepath: str | Path, *, reference: str='rCRS', reference_sequence: Seq | None=None, root_sequence: Seq | None=None, reference_parent: Hashable | None=None, root_signature_is_reference_relative: bool=False, mutations_are_branch_events: bool=False) -&gt; PhylogeneticGraph:
+</code></pre>
+<p>Импортирует mitoLEAF (name, HG); флаги семантики включаются после проверки источника.</p>
+<h3 id="section-api-graph_import-from_yfull"><code>from_yfull</code></h3>
+<pre><code class="language-python">@classmethod
+def from_yfull(cls, filepath: str | Path, include_star_nodes: bool=False, *, reference: str='rCRS', reference_sequence: Seq | None=None, root_sequence: Seq | None=None, reference_parent: Hashable | None=None, root_signature_is_reference_relative: bool=False, mutations_are_branch_events: bool=False) -&gt; PhylogeneticGraph:
+</code></pre>
+<p>Импортирует YFull (id, snps); include_star_nodes сохраняет терминальные узлы со звёздочкой.</p>
+<h3 id="section-api-graph_import-from_newick"><code>from_newick</code></h3>
+<pre><code class="language-python">@classmethod
+def from_newick(cls, filepath: str | Path, *, reference: str='rCRS', reference_sequence: Seq | None=None, root_sequence: Seq | None=None) -&gt; PhylogeneticGraph:
+</code></pre>
+<p>Импортирует топологию и длины ветвей Newick; мутации остаются неизвестными.</p>
+<p>Узлам назначаются целочисленные идентификаторы. Биологическая укоренённость
+сохраняется как метаданные исходного файла, но не устанавливается автоматически.</p>
+<h2 id="section-api-graph_import-внутренние-методы">Внутренние методы</h2>
+<h3 id="section-api-graph_import-_from_reference_json"><code>_from_reference_json</code></h3>
+<pre><code class="language-python">@classmethod
+def _from_reference_json(cls, filepath: str | Path, *, source: str, name_key: str, mutations_key: str, include_star_nodes: bool=True, reference: str='rCRS', reference_sequence: Seq | None=None, root_sequence: Seq | None=None, reference_parent: Hashable | None=None, root_signature_is_reference_relative: bool=False, mutations_are_branch_events: bool=False) -&gt; PhylogeneticGraph:
+</code></pre>
+<p>Преобразует вложенный JSON в дерево, сохраняя исходные аннотации без биологической нормализации.</p>
+</section><section id="section-api-graph_topology"><h1>Топология</h1>
+<p>Модуль <code>utils.graph_topology</code> · класс <code>GraphTopology</code>. Методы доступны через <code>PhylogeneticGraph</code>.</p>
+<p>Сигнатуры и описания извлечены из исходного кода; расширенные примеры приведены в руководстве.</p>
+<h2 id="section-api-graph_topology-публичный-интерфейс">Публичный интерфейс</h2>
+<h3 id="section-api-graph_topology-get_root"><code>get_root</code></h3>
+<pre><code class="language-python">def get_root(self) -&gt; Hashable:
+</code></pre>
+<p>Возвращает корневую вершину.</p>
+<h3 id="section-api-graph_topology-get_parent"><code>get_parent</code></h3>
+<pre><code class="language-python">def get_parent(self, node: Hashable) -&gt; Hashable | None:
+</code></pre>
+<p>Возвращает непосредственного предка.</p>
+<h3 id="section-api-graph_topology-get_children"><code>get_children</code></h3>
+<pre><code class="language-python">def get_children(self, node: Hashable) -&gt; list[Hashable]:
+</code></pre>
+<p>Возвращает непосредственных потомков.</p>
+<h3 id="section-api-graph_topology-get_ancestors"><code>get_ancestors</code></h3>
+<pre><code class="language-python">def get_ancestors(self, node: Hashable) -&gt; set[Hashable]:
+</code></pre>
+<p>Возвращает всех предков, исключая сам узел.</p>
+<h3 id="section-api-graph_topology-get_descendants"><code>get_descendants</code></h3>
+<pre><code class="language-python">def get_descendants(self, node: Hashable) -&gt; set[Hashable]:
+</code></pre>
+<p>Возвращает всех потомков, исключая сам узел.</p>
+<h3 id="section-api-graph_topology-get_leaves"><code>get_leaves</code></h3>
+<pre><code class="language-python">def get_leaves(self) -&gt; list[Hashable]:
+</code></pre>
+<p>Возвращает терминальные вершины.</p>
+<h3 id="section-api-graph_topology-get_internal_nodes"><code>get_internal_nodes</code></h3>
+<pre><code class="language-python">def get_internal_nodes(self) -&gt; list[Hashable]:
+</code></pre>
+<p>Возвращает внутренние вершины, включая корень.</p>
+<h3 id="section-api-graph_topology-get_siblings"><code>get_siblings</code></h3>
+<pre><code class="language-python">def get_siblings(self, node: Hashable) -&gt; list[Hashable]:
+</code></pre>
+<p>Возвращает вершины с общим непосредственным предком.</p>
+<h3 id="section-api-graph_topology-is_ancestor"><code>is_ancestor</code></h3>
+<pre><code class="language-python">def is_ancestor(self, u: Hashable, v: Hashable) -&gt; bool:
+</code></pre>
+<p>Проверяет, является ли u строгим предком v.</p>
+<h3 id="section-api-graph_topology-get_path"><code>get_path</code></h3>
+<pre><code class="language-python">def get_path(self, source: Hashable, target: Hashable) -&gt; list[Hashable]:
+</code></pre>
+<p>Возвращает направленный путь от предка к потомку.</p>
+<h3 id="section-api-graph_topology-get_root_path"><code>get_root_path</code></h3>
+<pre><code class="language-python">def get_root_path(self, node: Hashable) -&gt; list[Hashable]:
+</code></pre>
+<p>Возвращает путь от корня до вершины.</p>
+<h3 id="section-api-graph_topology-get_depth"><code>get_depth</code></h3>
+<pre><code class="language-python">def get_depth(self, node: Hashable) -&gt; int:
+</code></pre>
+<p>Возвращает расстояние от корня в ребрах.</p>
+<h3 id="section-api-graph_topology-get_height"><code>get_height</code></h3>
+<pre><code class="language-python">def get_height(self, node: Hashable) -&gt; int:
+</code></pre>
+<p>Возвращает максимальное расстояние до листа.</p>
+<h3 id="section-api-graph_topology-get_mrca"><code>get_mrca</code></h3>
+<pre><code class="language-python">def get_mrca(self, nodes: Iterable[Hashable]) -&gt; Hashable:
+</code></pre>
+<p>Возвращает ближайшего общего предка
+заданного набора вершин.</p>
+<h3 id="section-api-graph_topology-get_subtree"><code>get_subtree</code></h3>
+<pre><code class="language-python">def get_subtree(self, node: Hashable) -&gt; PhylogeneticGraph:
+</code></pre>
+<p>Возвращает независимое поддерево с последовательностью нового корня, если она известна.</p>
+<h3 id="section-api-graph_topology-get_distance"><code>get_distance</code></h3>
+<pre><code class="language-python">def get_distance(self, u: Hashable, v: Hashable, weight: str | None=None) -&gt; int | float:
+</code></pre>
+<p>Возвращает филогенетическое расстояние.</p>
+<h2 id="section-api-graph_topology-parameters">Parameters</h2>
+<p>u, v : Hashable
+Идентификаторы вершин.
+weight : str | None
+Атрибут ребра, используемый в качестве веса.
+Если None, возвращается количество рёбер.</p>
+<h3 id="section-api-graph_topology-dfs"><code>dfs</code></h3>
+<pre><code class="language-python">def dfs(self, source: Hashable | None=None) -&gt; Iterator[Hashable]:
+</code></pre>
+<p>Обход в глубину (DFS).</p>
+<h3 id="section-api-graph_topology-bfs"><code>bfs</code></h3>
+<pre><code class="language-python">def bfs(self, source: Hashable | None=None) -&gt; Iterator[Hashable]:
+</code></pre>
+<p>Обход в ширину (BFS).</p>
+<h3 id="section-api-graph_topology-topological_sort"><code>topological_sort</code></h3>
+<pre><code class="language-python">def topological_sort(self) -&gt; Iterator[Hashable]:
+</code></pre>
+<p>Возвращает вершины в топологическом порядке:
+предки всегда предшествуют потомкам.</p>
+<h2 id="section-api-graph_topology-внутренние-методы">Внутренние методы</h2>
+<h3 id="section-api-graph_topology-_require_node"><code>_require_node</code></h3>
+<pre><code class="language-python">def _require_node(self, node: Hashable) -&gt; None:
+</code></pre>
+<p>Проверяет существование вершины.</p>
+</section><section id="section-api-graph_validation"><h1>Структурная валидация</h1>
+<p>Модуль <code>utils.graph_validation</code> · класс <code>GraphValidation</code>. Методы доступны через <code>PhylogeneticGraph</code>.</p>
+<p>Сигнатуры и описания извлечены из исходного кода; расширенные примеры приведены в руководстве.</p>
+<h2 id="section-api-graph_validation-публичный-интерфейс">Публичный интерфейс</h2>
+<h3 id="section-api-graph_validation-is_dag"><code>is_dag</code></h3>
+<pre><code class="language-python">def is_dag(self) -&gt; bool:
+</code></pre>
+<p>Проверяет отсутствие ориентированных циклов.</p>
+<h3 id="section-api-graph_validation-is_connected"><code>is_connected</code></h3>
+<pre><code class="language-python">def is_connected(self) -&gt; bool:
+</code></pre>
+<p>Проверяет слабую связность ориентированного графа.</p>
+<h3 id="section-api-graph_validation-is_arborescence"><code>is_arborescence</code></h3>
+<pre><code class="language-python">def is_arborescence(self) -&gt; bool:
+</code></pre>
+<p>Проверяет, является ли граф ориентированным деревом.</p>
+<h3 id="section-api-graph_validation-find_roots"><code>find_roots</code></h3>
+<pre><code class="language-python">def find_roots(self) -&gt; list[Hashable]:
+</code></pre>
+<p>Возвращает все вершины без родителей.</p>
+<h3 id="section-api-graph_validation-find_cycles"><code>find_cycles</code></h3>
+<pre><code class="language-python">def find_cycles(self, limit: int=100) -&gt; list[list[Hashable]]:
+</code></pre>
+<p>Возвращает до limit простых ориентированных циклов.</p>
+<h3 id="section-api-graph_validation-find_multiple_parents"><code>find_multiple_parents</code></h3>
+<pre><code class="language-python">def find_multiple_parents(self) -&gt; dict[Hashable, list[Hashable]]:
+</code></pre>
+<p>Возвращает вершины с несколькими родителями.</p>
+<h3 id="section-api-graph_validation-find_unreachable_nodes"><code>find_unreachable_nodes</code></h3>
+<pre><code class="language-python">def find_unreachable_nodes(self, root: Hashable | None=None) -&gt; set[Hashable]:
+</code></pre>
+<p>Возвращает вершины, недостижимые из заданного корня.</p>
+<h3 id="section-api-graph_validation-validate_path"><code>validate_path</code></h3>
+<pre><code class="language-python">def validate_path(self, path: list[Hashable]) -&gt; bool:
+</code></pre>
+<p>Проверяет существование ориентированного пути.</p>
+<p>Проверяет:</p>
+<ul>
+<li>наличие всех вершин;</li>
+<li>наличие рёбер между последовательными вершинами;</li>
+<li>отсутствие повторяющихся вершин.</li>
+</ul>
+<h3 id="section-api-graph_validation-validate_attributes"><code>validate_attributes</code></h3>
+<pre><code class="language-python">def validate_attributes(self) -&gt; dict[str, Any]:
+</code></pre>
+<p>Проверяет обязательные поля, их типы и согласованность производных атрибутов.</p>
+<p>Неизвестные мутации допустимы для топологического анализа. Проверка не
+подтверждает биологическую достоверность аннотаций или последовательностей.</p>
+<h3 id="section-api-graph_validation-validate"><code>validate</code></h3>
+<pre><code class="language-python">def validate(self, check_attributes: bool=True) -&gt; dict[str, Any]:
+</code></pre>
+<p>Выполняет комплексную проверку филогенетического графа.</p>
+</section><section id="section-api-graph_mutations"><h1>Мутационные операции</h1>
+<p>Модуль <code>utils.graph_mutations</code> · класс <code>GraphMutations</code>. Методы доступны через <code>PhylogeneticGraph</code>.</p>
+<p>Сигнатуры и описания извлечены из исходного кода; расширенные примеры приведены в руководстве.</p>
+<h2 id="section-api-graph_mutations-публичный-интерфейс">Публичный интерфейс</h2>
+<h3 id="section-api-graph_mutations-reconstruct_root_sequence"><code>reconstruct_root_sequence</code></h3>
+<pre><code class="language-python">def reconstruct_root_sequence(self) -&gt; Seq:
+</code></pre>
+<p>Восстанавливает корень по подтверждённой сигнатуре референс → корень.</p>
+<h3 id="section-api-graph_mutations-reconstruct_sequence"><code>reconstruct_sequence</code></h3>
+<pre><code class="language-python">def reconstruct_sequence(self, node: Hashable) -&gt; Seq:
+</code></pre>
+<p>Восстанавливает последовательность узла по направленным событиям от корня.</p>
+<h3 id="section-api-graph_mutations-parse_mutation"><code>parse_mutation</code></h3>
+<pre><code class="language-python">@staticmethod
+def parse_mutation(mutation: str) -&gt; tuple[int, str | None, str]:
+</code></pre>
+<p>Разбирает однонуклеотидную замену.</p>
+<h3 id="section-api-graph_mutations-get_sequence_mutations"><code>get_sequence_mutations</code></h3>
+<pre><code class="language-python">@staticmethod
+def get_sequence_mutations(source: Seq, target: Seq) -&gt; list[str]:
+</code></pre>
+<p>Возвращает различия в общих координатах; изменённые неоднозначные позиции не поддерживаются.</p>
+<h3 id="section-api-graph_mutations-apply_mutations"><code>apply_mutations</code></h3>
+<pre><code class="language-python">@classmethod
+def apply_mutations(cls, sequence: Seq, mutations: Iterable[str], strict: bool=True) -&gt; Seq:
+</code></pre>
+<p>Последовательно применяет мутационные события.</p>
+<h3 id="section-api-graph_mutations-get_edge_mutations"><code>get_edge_mutations</code></h3>
+<pre><code class="language-python">def get_edge_mutations(self, u: Hashable, v: Hashable) -&gt; list[str]:
+</code></pre>
+<p>Возвращает копию аннотаций ребра; неизвестные мутации вызывают исключение.</p>
+<h3 id="section-api-graph_mutations-get_path_mutations"><code>get_path_mutations</code></h3>
+<pre><code class="language-python">def get_path_mutations(self, source: Hashable, target: Hashable) -&gt; list[str]:
+</code></pre>
+<p>Объединяет аннотации рёбер по порядку пути без удаления повторов.</p>
+<h3 id="section-api-graph_mutations-get_node_mutation_history"><code>get_node_mutation_history</code></h3>
+<pre><code class="language-python">def get_node_mutation_history(self, node: Hashable) -&gt; list[str]:
+</code></pre>
+<p>Возвращает историю событий от корня после подтверждения их семантики.</p>
+<h3 id="section-api-graph_mutations-get_node_signature"><code>get_node_signature</code></h3>
+<pre><code class="language-python">def get_node_signature(self, node: Hashable) -&gt; list[str]:
+</code></pre>
+<p>Возвращает итоговые отличия узла от референса, а не историю событий.</p>
+<h3 id="section-api-graph_mutations-get_ancestral_state"><code>get_ancestral_state</code></h3>
+<pre><code class="language-python">def get_ancestral_state(self, node: Hashable, position: int) -&gt; str:
+</code></pre>
+<p>Возвращает состояние позиции (1-based), проверяя согласованность событий в этой позиции.</p>
+<h3 id="section-api-graph_mutations-get_mutation_distance"><code>get_mutation_distance</code></h3>
+<pre><code class="language-python">def get_mutation_distance(self, u: Hashable, v: Hashable) -&gt; int:
+</code></pre>
+<p>Считает аннотированные события на пути через MRCA, включая повторные и обратные.</p>
+<h3 id="section-api-graph_mutations-get_sequence_distance"><code>get_sequence_distance</code></h3>
+<pre><code class="language-python">def get_sequence_distance(self, u: Hashable, v: Hashable) -&gt; int:
+</code></pre>
+<p>Считает различия итоговых последовательностей в общих координатах (без инделов).</p>
+<h3 id="section-api-graph_mutations-get_reference_mutation_history"><code>get_reference_mutation_history</code></h3>
+<pre><code class="language-python">def get_reference_mutation_history(self, node: Hashable) -&gt; list[str]:
+</code></pre>
+<p>Возвращает историю мутаций от референса до MRCA и от MRCA до конкретного узла</p>
+<h3 id="section-api-graph_mutations-get_reference_path_mutations"><code>get_reference_path_mutations</code></h3>
+<pre><code class="language-python">def get_reference_path_mutations(self, node: Hashable) -&gt; list[str]:
+</code></pre>
+<p>Возвращает мутационные события вдоль филогенетического пути
+от референсного узла до заданной вершины через общего предка.</p>
+<h3 id="section-api-graph_mutations-find_mutation"><code>find_mutation</code></h3>
+<pre><code class="language-python">def find_mutation(self, mutation: str) -&gt; list[tuple[Hashable, Hashable, dict[str, Any]]]:
+</code></pre>
+<p>Возвращает копии рёбер, содержащих заданную мутацию.</p>
+<h3 id="section-api-graph_mutations-find_mutation_position"><code>find_mutation_position</code></h3>
+<pre><code class="language-python">def find_mutation_position(self, position: int) -&gt; list:
+</code></pre>
+<p>Возвращает копии всех ребер с любой мутацией в заданной позиции</p>
+<h3 id="section-api-graph_mutations-find_recurrent_mutations"><code>find_recurrent_mutations</code></h3>
+<pre><code class="language-python">def find_recurrent_mutations(self) -&gt; dict[str, list[tuple[Hashable, Hashable]]]:
+</code></pre>
+<p>Возвращает мутации, встречающиеся не менее двух раз, и соответствующие рёбра.</p>
+<h3 id="section-api-graph_mutations-find_back_mutations"><code>find_back_mutations</code></h3>
+<pre><code class="language-python">def find_back_mutations(self, strict: bool=True, include_reference: bool=False) -&gt; list[dict[str, object]]:
+</code></pre>
+<p>Ищет обратные мутации на одном филогенетическом пути.</p>
+<h3 id="section-api-graph_mutations-get_mutation_frequency"><code>get_mutation_frequency</code></h3>
+<pre><code class="language-python">def get_mutation_frequency(self, mode: Literal['substitution', 'position', 'derived_state', 'mutation_type']='substitution', normalization: Literal['events', 'edges'] | None=None, *, include_reference: bool=False, verified_only: bool=False, sort: bool=True, min_count: int=1) -&gt; dict[str | int, int | float]:
+</code></pre>
+<p>Вычисляет частоты мутационных событий на рёбрах дерева.</p>
+<h2 id="section-api-graph_mutations-parameters">Parameters</h2>
+<p>mode : str
+Способ группировки мутационных событий.
+normalization : str | None
+None — абсолютное количество событий.
+events — доля среди всех мутационных событий.
+edges — доля аннотированных рёбер с мутацией.
+include_reference : bool
+Учитывать искусственное ребро референса.
+verified_only : bool
+Учитывать только проверенные рёбра.
+sort : bool
+Сортировать результаты по убыванию частоты.
+min_count : int
+Минимальное количество событий или рёбер.</p>
+<h2 id="section-api-graph_mutations-returns">Returns</h2>
+<p>dict[str | int, int | float]
+Словарь соответствий между мутациями и их частотами.</p>
+<h3 id="section-api-graph_mutations-validate_mutation_path"><code>validate_mutation_path</code></h3>
+<pre><code class="language-python">def validate_mutation_path(self, source: Hashable, target: Hashable, expected_sequence: Seq | None=None) -&gt; dict[str, Any]:
+</code></pre>
+<p>Проверяет направленный путь и согласованность мутационных событий.</p>
+<h2 id="section-api-graph_mutations-parameters">Parameters</h2>
+<p>source : Hashable
+Исходный узел (предок).
+target : Hashable
+Целевой узел (потомок).
+expected_sequence : Seq | None
+Независимая последовательность целевого узла для сравнения.</p>
+<h2 id="section-api-graph_mutations-returns">Returns</h2>
+<p>dict[str, Any]
+Отчёт о валидации с указанием проблемного ребра и мутации.</p>
+<h2 id="section-api-graph_mutations-notes">Notes</h2>
+<p>Проверка останавливается на первой обнаруженной ошибке.
+Исходный граф и его атрибуты не изменяются.</p>
+</section><section id="section-api-graph_samples"><h1>Размещение образцов</h1>
+<p>Модуль <code>utils.graph_samples</code> · класс <code>GraphSamples</code>. Методы доступны через <code>PhylogeneticGraph</code>.</p>
+<p>Сигнатуры и описания извлечены из исходного кода; расширенные примеры приведены в руководстве.</p>
+<h2 id="section-api-graph_samples-публичный-интерфейс">Публичный интерфейс</h2>
+<h3 id="section-api-graph_samples-assign_sample"><code>assign_sample</code></h3>
+<pre><code class="language-python">def assign_sample(self, sample_id: str, node: Hashable) -&gt; None:
+</code></pre>
+<p>Назначает образец узлу. При повторном назначении перемещает образец.</p>
+<h3 id="section-api-graph_samples-remove_sample"><code>remove_sample</code></h3>
+<pre><code class="language-python">def remove_sample(self, sample_id: str) -&gt; bool:
+</code></pre>
+<p>Удаляет назначение образца. Возвращает False, если образец не назначен.</p>
+<h3 id="section-api-graph_samples-get_sample_node"><code>get_sample_node</code></h3>
+<pre><code class="language-python">def get_sample_node(self, sample_id: str) -&gt; Hashable | None:
+</code></pre>
+<p>Возвращает узел размещения образца или None при отсутствии назначения.</p>
+<h3 id="section-api-graph_samples-get_node_samples"><code>get_node_samples</code></h3>
+<pre><code class="language-python">def get_node_samples(self, node: Hashable) -&gt; set[str]:
+</code></pre>
+<p>Возвращает копию множества непосредственно размещённых образцов.</p>
+<h3 id="section-api-graph_samples-get_subtree_samples"><code>get_subtree_samples</code></h3>
+<pre><code class="language-python">def get_subtree_samples(self, node: Hashable) -&gt; set[str]:
+</code></pre>
+<p>Возвращает множество образцов, размещённых в узле и всех его потомках.</p>
+<h3 id="section-api-graph_samples-get_direct_count"><code>get_direct_count</code></h3>
+<pre><code class="language-python">def get_direct_count(self, node: Hashable) -&gt; int:
+</code></pre>
+<p>Возвращает количество непосредственно размещённых в узле образцов.</p>
+<h3 id="section-api-graph_samples-get_total_count"><code>get_total_count</code></h3>
+<pre><code class="language-python">def get_total_count(self, node: Hashable) -&gt; int:
+</code></pre>
+<p>Возвращает суммарное количество образцов в поддереве.</p>
+<h3 id="section-api-graph_samples-register_samples"><code>register_samples</code></h3>
+<pre><code class="language-python">def register_samples(self, sample_ids: Iterable[str]) -&gt; None:
+</code></pre>
+<p>Регистрирует образцы без назначения филогенетическим узлам.</p>
+<h3 id="section-api-graph_samples-calculate_carrier_counts"><code>calculate_carrier_counts</code></h3>
+<pre><code class="language-python">def calculate_carrier_counts(self) -&gt; dict[Hashable, dict[str, int]]:
+</code></pre>
+<p>Рассчитывает и сохраняет прямое и суммарное число носителей для всех узлов.</p>
+<h3 id="section-api-graph_samples-get_unplaced_samples"><code>get_unplaced_samples</code></h3>
+<pre><code class="language-python">def get_unplaced_samples(self) -&gt; set[str]:
+</code></pre>
+<p>Возвращает зарегистрированные образцы, не назначенные ни одному узлу.</p>
+<h3 id="section-api-graph_samples-validate_assignments"><code>validate_assignments</code></h3>
+<pre><code class="language-python">def validate_assignments(self) -&gt; dict[str, Any]:
+</code></pre>
+<p>Проверяет уникальность, корректность и согласованность назначений образцов.</p>
+</section><section id="section-api-graph_transformations"><h1>Преобразования</h1>
+<p>Модуль <code>utils.graph_transformations</code> · класс <code>GraphTransformations</code>. Методы доступны через <code>PhylogeneticGraph</code>.</p>
+<p>Сигнатуры и описания извлечены из исходного кода; расширенные примеры приведены в руководстве.</p>
+<h2 id="section-api-graph_transformations-публичный-интерфейс">Публичный интерфейс</h2>
+<h3 id="section-api-graph_transformations-prune_leaves"><code>prune_leaves</code></h3>
+<pre><code class="language-python">def prune_leaves(self, nodes: Iterable[Hashable]) -&gt; set[Hashable]:
+</code></pre>
+<p>Удаляет заданные листья и возвращает их идентификаторы.</p>
+<h3 id="section-api-graph_transformations-prune_to_samples"><code>prune_to_samples</code></h3>
+<pre><code class="language-python">def prune_to_samples(self, samples: Iterable[str]) -&gt; set[Hashable]:
+</code></pre>
+<p>Оставляет пути от корня к выбранным образцам и только их назначения.</p>
+<h3 id="section-api-graph_transformations-remove_placeholders"><code>remove_placeholders</code></h3>
+<pre><code class="language-python">def remove_placeholders(self, *, reassign_samples: bool=False) -&gt; set[Hashable]:
+</code></pre>
+<p>Удаляет терминальные служебные узлы; занятые сохраняет по умолчанию.</p>
+<h3 id="section-api-graph_transformations-collapse_unary_nodes"><code>collapse_unary_nodes</code></h3>
+<pre><code class="language-python">def collapse_unary_nodes(self) -&gt; dict[Hashable, Hashable]:
+</code></pre>
+<p>Сжимает незанятые некорневые узлы с одним потомком.</p>
+<h3 id="section-api-graph_transformations-collapse_clade"><code>collapse_clade</code></h3>
+<pre><code class="language-python">def collapse_clade(self, node: Hashable, *, reassign_samples: bool=False) -&gt; set[Hashable]:
+</code></pre>
+<p>Превращает корень клады в лист; перенос назначений требует разрешения.</p>
+<h3 id="section-api-graph_transformations-extract_induced_tree"><code>extract_induced_tree</code></h3>
+<pre><code class="language-python">def extract_induced_tree(self, nodes: Iterable[Hashable], *, keep_root: bool=False) -&gt; PhylogeneticGraph:
+</code></pre>
+<p>Создаёт независимое минимальное корневое поддерево для заданных узлов.</p>
+<h3 id="section-api-graph_transformations-reroot"><code>reroot</code></h3>
+<pre><code class="language-python">def reroot(self, node: Hashable) -&gt; None:
+</code></pre>
+<p>Меняет корень и инвертирует направленные события на перевёрнутых рёбрах.</p>
+<h3 id="section-api-graph_transformations-relabel_nodes"><code>relabel_nodes</code></h3>
+<pre><code class="language-python">def relabel_nodes(self, mapping: Mapping[Hashable, Hashable]) -&gt; None:
+</code></pre>
+<p>Одновременно переименовывает узлы, обновляя корень и индекс образцов.</p>
+<h3 id="section-api-graph_transformations-to_undirected"><code>to_undirected</code></h3>
+<pre><code class="language-python">def to_undirected(self) -&gt; nx.Graph:
+</code></pre>
+<p>Возвращает независимый неориентированный граф с исходными направлениями событий.</p>
+<h2 id="section-api-graph_transformations-внутренние-методы">Внутренние методы</h2>
+<h3 id="section-api-graph_transformations-_refresh_topology"><code>_refresh_topology</code></h3>
+<pre><code class="language-python">def _refresh_topology(self) -&gt; None:
+</code></pre>
+<p>Обновляет признаки листьев и сбрасывает сохранённые числа носителей.</p>
+<h3 id="section-api-graph_transformations-_delete_nodes"><code>_delete_nodes</code></h3>
+<pre><code class="language-python">def _delete_nodes(self, nodes: set[Hashable]) -&gt; None:
+</code></pre>
+<p>Удаляет узлы и назначения, сохраняя регистрацию образцов.</p>
+<h3 id="section-api-graph_transformations-_ancestor_closure"><code>_ancestor_closure</code></h3>
+<pre><code class="language-python">def _ancestor_closure(self, nodes: Iterable[Hashable], root: Hashable) -&gt; set[Hashable]:
+</code></pre>
+<p>Возвращает объединение путей от заданного корня к узлам.</p>
+</section><section id="section-api-graph_statistics"><h1>Статистика</h1>
+<p>Модуль <code>utils.graph_statistics</code> · класс <code>GraphStatistics</code>. Методы доступны через <code>PhylogeneticGraph</code>.</p>
+<p>Сигнатуры и описания извлечены из исходного кода; расширенные примеры приведены в руководстве.</p>
+<h2 id="section-api-graph_statistics-публичный-интерфейс">Публичный интерфейс</h2>
+<h3 id="section-api-graph_statistics-get_degree_distribution"><code>get_degree_distribution</code></h3>
+<pre><code class="language-python">def get_degree_distribution(self, mode: Literal['in', 'out', 'total']='out') -&gt; dict[int, int]:
+</code></pre>
+<p>Возвращает распределение входящих, исходящих или полных степеней.</p>
+<h3 id="section-api-graph_statistics-get_depth_distribution"><code>get_depth_distribution</code></h3>
+<pre><code class="language-python">def get_depth_distribution(self) -&gt; dict[int, int]:
+</code></pre>
+<p>Возвращает распределение расстояний от корня в числе рёбер.</p>
+<h3 id="section-api-graph_statistics-get_branch_length_distribution"><code>get_branch_length_distribution</code></h3>
+<pre><code class="language-python">def get_branch_length_distribution(self, include_reference: bool=False) -&gt; dict[float, int]:
+</code></pre>
+<p>Возвращает распределение известных длин ветвей; None исключается.</p>
+<h3 id="section-api-graph_statistics-get_mutation_count_distribution"><code>get_mutation_count_distribution</code></h3>
+<pre><code class="language-python">def get_mutation_count_distribution(self, include_reference: bool=False) -&gt; dict[int, int]:
+</code></pre>
+<p>Возвращает распределение числа аннотированных событий на рёбрах.</p>
+<h3 id="section-api-graph_statistics-get_clade_size_distribution"><code>get_clade_size_distribution</code></h3>
+<pre><code class="language-python">def get_clade_size_distribution(self, mode: Literal['leaves', 'nodes']='leaves', *, include_leaves: bool=True) -&gt; dict[int, int]:
+</code></pre>
+<p>Возвращает распределение размеров поддеревьев по листьям или всем узлам.</p>
+<h3 id="section-api-graph_statistics-get_carrier_distribution"><code>get_carrier_distribution</code></h3>
+<pre><code class="language-python">def get_carrier_distribution(self, mode: Literal['direct', 'total']='total') -&gt; dict[int, int]:
+</code></pre>
+<p>Возвращает распределение прямого или суммарного числа носителей.</p>
+<h3 id="section-api-graph_statistics-get_polytomies"><code>get_polytomies</code></h3>
+<pre><code class="language-python">def get_polytomies(self, min_children: int=3) -&gt; dict[Hashable, list[Hashable]]:
+</code></pre>
+<p>Возвращает узлы с минимум min_children непосредственными потомками.</p>
+<h3 id="section-api-graph_statistics-get_diameter"><code>get_diameter</code></h3>
+<pre><code class="language-python">def get_diameter(self) -&gt; int:
+</code></pre>
+<p>Возвращает максимальное топологическое расстояние между двумя узлами.</p>
+<h3 id="section-api-graph_statistics-get_statistics"><code>get_statistics</code></h3>
+<pre><code class="language-python">def get_statistics(self, include_reference: bool=False) -&gt; dict[str, Any]:
+</code></pre>
+<p>Возвращает сводную статистику топологии, ветвей, мутаций и носителей.</p>
+<h2 id="section-api-graph_statistics-внутренние-методы">Внутренние методы</h2>
+<h3 id="section-api-graph_statistics-_stat_edges"><code>_stat_edges</code></h3>
+<pre><code class="language-python">def _stat_edges(self, include_reference: bool) -&gt; Iterable[tuple[Hashable, Hashable, dict[str, Any]]]:
+</code></pre>
+<p>Перебирает рёбра, при необходимости исключая ребро референса.</p>
+<h3 id="section-api-graph_statistics-_sum_subtree_values"><code>_sum_subtree_values</code></h3>
+<pre><code class="language-python">def _sum_subtree_values(self, values: dict[Hashable, int]) -&gt; dict[Hashable, int]:
+</code></pre>
+<p>Суммирует значения узлов по поддеревьям в обратном топологическом порядке.</p>
+</section><section id="section-api-graph_export"><h1>Экспорт</h1>
+<p>Модуль <code>utils.graph_export</code> · класс <code>GraphExport</code>. Методы доступны через <code>PhylogeneticGraph</code>.</p>
+<p>Сигнатуры и описания извлечены из исходного кода; расширенные примеры приведены в руководстве.</p>
+<h2 id="section-api-graph_export-публичный-интерфейс">Публичный интерфейс</h2>
+<h3 id="section-api-graph_export-to_newick"><code>to_newick</code></h3>
+<pre><code class="language-python">def to_newick(self, filepath: str | Path | None=None, *, use_names: bool=False) -&gt; str:
+</code></pre>
+<p>Возвращает Newick и при необходимости сохраняет его в файл.</p>
+<h3 id="section-api-graph_export-to_json"><code>to_json</code></h3>
+<pre><code class="language-python">def to_json(self, filepath: str | Path | None=None, *, indent: int | None=2) -&gt; dict[str, Any]:
+</code></pre>
+<p>Экспортирует граф в версионированный унифицированный формат JSON.</p>
+<h3 id="section-api-graph_export-to_graphml"><code>to_graphml</code></h3>
+<pre><code class="language-python">def to_graphml(self, filepath: str | Path) -&gt; Path:
+</code></pre>
+<p>Сохраняет GraphML; исходные ID и значения атрибутов кодируются JSON.</p>
+<h3 id="section-api-graph_export-to_nodes_dataframe"><code>to_nodes_dataframe</code></h3>
+<pre><code class="language-python">def to_nodes_dataframe(self) -&gt; pd.DataFrame:
+</code></pre>
+<p>Возвращает по одной строке на узел с его атрибутами.</p>
+<h3 id="section-api-graph_export-to_edges_dataframe"><code>to_edges_dataframe</code></h3>
+<pre><code class="language-python">def to_edges_dataframe(self) -&gt; pd.DataFrame:
+</code></pre>
+<p>Возвращает по одной строке на ориентированное ребро с атрибутами.</p>
+<h3 id="section-api-graph_export-to_samples_dataframe"><code>to_samples_dataframe</code></h3>
+<pre><code class="language-python">def to_samples_dataframe(self) -&gt; pd.DataFrame:
+</code></pre>
+<p>Возвращает по одной строке на размещённый образец.</p>
+<h3 id="section-api-graph_export-to_tsv"><code>to_tsv</code></h3>
+<pre><code class="language-python">def to_tsv(self, output_dir: str | Path) -&gt; dict[str, Path]:
+</code></pre>
+<p>Сохраняет три таблицы TSV; сложные значения кодируются JSON.</p>
+<h3 id="section-api-graph_export-to_networkx"><code>to_networkx</code></h3>
+<pre><code class="language-python">def to_networkx(self, *, copy: bool=True) -&gt; nx.DiGraph:
+</code></pre>
+<p>Возвращает глубокую копию графа или исходный изменяемый объект.</p>
+<h2 id="section-api-graph_export-внутренние-методы">Внутренние методы</h2>
+<h3 id="section-api-graph_export-_export_value"><code>_export_value</code></h3>
+<pre><code class="language-python">@classmethod
+def _export_value(cls, value: Any) -&gt; Any:
+</code></pre>
+<p>Преобразует поддерживаемые типы в значения JSON без неявного str().</p>
+<h3 id="section-api-graph_export-_export_node_id"><code>_export_node_id</code></h3>
+<pre><code class="language-python">@staticmethod
+def _export_node_id(node: Hashable) -&gt; str | int:
+</code></pre>
+<p>Проверяет переносимость идентификатора узла.</p>
+<h3 id="section-api-graph_export-_export_metadata"><code>_export_metadata</code></h3>
+<pre><code class="language-python">def _export_metadata(self) -&gt; dict[str, Any]:
+</code></pre>
+<p>Собирает метаданные графа и состояние объекта.</p>
+<h3 id="section-api-graph_export-_export_table"><code>_export_table</code></h3>
+<pre><code class="language-python">@staticmethod
+def _export_table(rows: Iterable[tuple[dict[str, Any], dict[str, Any]]], columns: list[str]) -&gt; pd.DataFrame:
+</code></pre>
+<p>Формирует независимую таблицу, не допуская коллизий имён столбцов.</p>
+</section><footer>Снимок от 19 декабря 2026 · автономный HTML-просмотр без сборки MkDocs.</footer></main><script>document.getElementById("filter").addEventListener("input",e=>{let q=e.target.value.toLowerCase();document.querySelectorAll("aside a").forEach(a=>a.hidden=!a.textContent.toLowerCase().includes(q));});</script></body></html>
