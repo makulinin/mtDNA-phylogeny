@@ -1,0 +1,60 @@
+{
+  "valid": false,
+  "reference": {
+    "path": "F:\\mtDNA-phylogeny\\data\\NC_012920.1.fna",
+    "header": ">NC_012920.1 Homo sapiens mitochondrion, complete genome",
+    "length": 16569,
+    "identity_independently_verified": false
+  },
+  "graphs": {
+    "YFull": {
+      "valid": false,
+      "topology": true,
+      "mutation_paths": {
+        "valid": false,
+        "valid_paths": 0,
+        "invalid_paths": 14911,
+        "blocked_paths": 25178,
+        "n_issues": 40332,
+        "n_recurrent_substitutions": 0,
+        "n_back_mutations": 0,
+        "n_strict_back_mutations": 0,
+        "reference_node_present": false,
+        "reference_node_path_valid": null
+      },
+      "error": null
+    },
+    "mitoLEAF": {
+      "valid": false,
+      "topology": true,
+      "mutation_paths": {
+        "valid": false,
+        "valid_paths": 0,
+        "invalid_paths": 1129,
+        "blocked_paths": 5280,
+        "n_issues": 6994,
+        "n_recurrent_substitutions": 0,
+        "n_back_mutations": 0,
+        "n_strict_back_mutations": 0,
+        "reference_node_present": false,
+        "reference_node_path_valid": null
+      },
+      "error": null
+    }
+  },
+  "comparison": {
+    "status": "completed",
+    "n_rows": 28543,
+    "match_types": {
+      "unique_name": 6022,
+      "mitoLEAF_only": 387,
+      "YFull_only": 22134
+    },
+    "resolutions": {
+      "review_incomplete": 28535,
+      "review_conflict": 8
+    },
+    "automatic_merging": false
+  },
+  "elapsed_seconds": 4.313000000081956
+}

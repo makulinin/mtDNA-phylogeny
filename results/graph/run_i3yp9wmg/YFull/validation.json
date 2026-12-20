@@ -1,0 +1,76 @@
+{
+  "source": "YFull",
+  "input": "F:\\mtDNA-phylogeny\\data\\YFull\\current_mtree.json",
+  "import": {
+    "valid": true,
+    "source_nodes": 40089,
+    "source_edges": 40088,
+    "errors": []
+  },
+  "topology": {
+    "n_nodes": 40089,
+    "n_edges": 40088,
+    "is_dag": true,
+    "is_connected": true,
+    "is_arborescence": true,
+    "roots": [
+      "L"
+    ],
+    "multiple_parents": {},
+    "cycles": [],
+    "unreachable_nodes": [],
+    "root_consistent": true,
+    "attributes": {
+      "valid": true,
+      "missing_node_attributes": {},
+      "missing_edge_attributes": {},
+      "invalid_node_attributes": {},
+      "invalid_edge_attributes": {}
+    },
+    "errors": [],
+    "valid": true
+  },
+  "mutation_paths": {
+    "paths": {
+      "partial": 28156,
+      "service": 11933
+    },
+    "base_states": {
+      "resolved": 464435455,
+      "unknown": 337725,
+      "unsupported": 1742246,
+      "conflict": 1338
+    },
+    "annotations": {
+      "present": 28141,
+      "empty": 14
+    },
+    "mutation_formats": {
+      "prefixed": 64,
+      "substitution": 34571,
+      "complex": 205,
+      "deletion": 126,
+      "unknown": 3
+    },
+    "substitution_suffixes": {
+      "!": 2661,
+      "!!": 153,
+      "!!!": 9
+    },
+    "event_statuses": {
+      "unresolved_root_annotation": 64,
+      "resolved": 33537,
+      "target_only": 858,
+      "unsupported": 334,
+      "conflict": 176
+    },
+    "n_issues": 574,
+    "issue_reasons": {
+      "unresolved_yfull_root_annotation": 64,
+      "unsupported": 334,
+      "ancestral_state_mismatch": 176
+    },
+    "n_recurrent_substitutions": 4909,
+    "n_back_mutations": 3125
+  }
+}

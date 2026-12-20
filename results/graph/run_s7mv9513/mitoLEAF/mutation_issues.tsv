@@ -1,0 +1,9 @@
+source_node	target_node	event_index	mutation	reason	detail
+L1c2a	L1c2a2	3	-5899.1	unsupported	"{""before"": null, ""after"": null}"
+L1c2b1	L1c2b1c	8	5899.1c	no_change	"{""before"": {""status"": ""resolved"", ""alleles"": [""C""]}, ""after"": {""status"": ""resolved"", ""alleles"": [""C""]}}"
+L2b3a	L2b3a1	6	-15944.1	unsupported	"{""before"": null, ""after"": null}"
+L3x1a	L3x1a1	3	-5899.1	unsupported	"{""before"": null, ""after"": null}"
+C7a2	C7a2a	1	2232.1a	no_change	"{""before"": {""status"": ""resolved"", ""alleles"": [""A""]}, ""after"": {""status"": ""resolved"", ""alleles"": [""A""]}}"
+M21b+210	M21b2	2	965c	unsupported	"{""before"": null, ""after"": null}"
+B2l	B2l1	11	16195t	unsupported	"{""before"": null, ""after"": null}"
+B4d1'2'3	B4d3	7	16193c	unsupported	"{""before"": null, ""after"": null}"

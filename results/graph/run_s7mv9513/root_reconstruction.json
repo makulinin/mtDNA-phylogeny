@@ -1,0 +1,2998 @@
+{
+  "YFull": {
+    "method": "YFull_inverse_anchor_path",
+    "anchor": "H2a2a1",
+    "roundtrip": true,
+    "path": [
+      "L",
+      "L1'2'3'4'5'6'7",
+      "L2'3'4'5'6'7",
+      "L2'3'4'6",
+      "L3'4'6",
+      "L3'4",
+      "L3",
+      "N",
+      "N-a",
+      "R",
+      "R0",
+      "HV",
+      "H",
+      "H2",
+      "H2a",
+      "H2a2",
+      "H2a2a",
+      "H2a2a1"
+    ],
+    "path_edges": 17,
+    "path_events": 53,
+    "checked_anchor_positions": 51,
+    "forward_mismatches": [],
+    "state": {
+      "baseline": "rCRS",
+      "insertion_absence_known": false,
+      "overrides": [
+        {
+          "coordinate": 263,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 8860,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 15326,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 750,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 4769,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 1438,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 2706,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 7028,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 14766,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 73,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 11719,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 12705,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 16223,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 8701,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 10398,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 10873,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 9540,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 16311,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 769,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 1018,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 16278,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 7256,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 3594,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 13650,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 4104,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 7521,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 195,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 16189,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 16129,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 16187,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 8655,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 13506,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 13105,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 10810,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 825,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 247,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 10688,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 152,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 8468,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 7146,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 2885,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 2758,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 146,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 4312,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 10664,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 16230,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 13276,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 10915,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 11914,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 16182,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 16183,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 16519,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 515,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 516,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 517,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 518,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 519,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 520,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 521,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 522,
+          "status": "unknown",
+          "alleles": []
+        },
+        {
+          "coordinate": 15649,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 6266,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 8021,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 10307,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 12474,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 15295,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 15443,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 15667,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 2523,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 3909,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 4904,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 4940,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 5840,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 6452,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 7650,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 8943,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 9869,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 2831,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 9329,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 13095,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 10750,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 11590,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 827,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 8718,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 5387,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 7868,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 7891,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 8406,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 8455,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 8461,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 13359,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 13889,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 15148,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 15355,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 1709,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 2056,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 4048,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 5821,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 6023,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 8065,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 9755,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 10101,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 10324,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 11770,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 12189,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 13656,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 15191,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 4856,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 5580,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 6641,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 8503,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 9325,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 12406,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 14560,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 15043,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 5471,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 16148,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 16169,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 189,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 709,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 16209,
+          "status": "unsupported",
+          "alleles": []
+        },
+        {
+          "coordinate": 16362,
+          "status": "unsupported",
+          "alleles": []
+        }
+      ]
+    },
+    "n_issues": 64,
+    "n_snv_differences": 49
+  },
+  "mitoLEAF": {
+    "method": "mitoLEAF_root_signature",
+    "state": {
+      "baseline": "rCRS",
+      "insertion_absence_known": true,
+      "overrides": [
+        {
+          "coordinate": 73,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 146,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 152,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 195,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 247,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 263,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": [
+            315,
+            1
+          ],
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 750,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 769,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 825,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 1018,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 1438,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 2706,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 2758,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 2885,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 3594,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 4104,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 4312,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 4769,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 7028,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 7146,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 7256,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 7521,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 8468,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 8655,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 8701,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 8860,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 9540,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 10398,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 10664,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 10688,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 10810,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 10873,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 10915,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 11719,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 11914,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 12705,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 13105,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 13276,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 13506,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 13650,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 14766,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 15326,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 16129,
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        {
+          "coordinate": 16181,
+          "status": "ambiguous",
+          "alleles": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "coordinate": 16182,
+          "status": "ambiguous",
+          "alleles": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "coordinate": 16183,
+          "status": "ambiguous",
+          "alleles": [
+            "A",
+            "C"
+          ]
+        },
+        {
+          "coordinate": 16187,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 16189,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 16223,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 16230,
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        {
+          "coordinate": 16278,
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        {
+          "coordinate": 16311,
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        {
+          "coordinate": 16519,
+          "status": "ambiguous",
+          "alleles": [
+            "C",
+            "T"
+          ]
+        }
+      ]
+    },
+    "n_issues": 0,
+    "n_snv_differences": 49
+  },
+  "comparison": {
+    "sequence_status": "compatible",
+    "n_equal": 16494,
+    "n_compatible": 1,
+    "n_comparable": 16495,
+    "n_unknown": 75,
+    "n_differences": 0,
+    "n_informative": 50,
+    "differences": [],
+    "positions": [
+      {
+        "coordinate": 73,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 146,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 152,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 189,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 195,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 247,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 263,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": [
+          315,
+          1
+        ],
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 515,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 516,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 517,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 518,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 519,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 520,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 521,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 522,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 709,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 750,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 769,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 825,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 827,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 1018,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 1438,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 1709,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 2056,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 2523,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 2706,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 2758,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 2831,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 2885,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 3594,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 3909,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 4048,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 4104,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 4312,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 4769,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 4856,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 4904,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 4940,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 5387,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 5471,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 5580,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 5821,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 5840,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 6023,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 6266,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 6452,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 6641,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 7028,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 7146,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 7256,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 7521,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 7650,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 7868,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 7891,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 8021,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 8065,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 8406,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 8455,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 8461,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 8468,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 8503,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 8655,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 8701,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 8718,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 8860,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 8943,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 9325,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 9329,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 9540,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 9755,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 9869,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 10101,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 10307,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 10324,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 10398,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 10664,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 10688,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 10750,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 10810,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 10873,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 10915,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 11590,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 11719,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 11770,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 11914,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 12189,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 12406,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 12474,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 12705,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 13095,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 13105,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 13276,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 13359,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 13506,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 13650,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 13656,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 13889,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 14560,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 14766,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 15043,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 15148,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 15191,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 15295,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 15326,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 15355,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 15443,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 15649,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 15667,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 16129,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        }
+      },
+      {
+        "coordinate": 16148,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 16169,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 16181,
+        "status": "compatible",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "A"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "ambiguous",
+          "alleles": [
+            "A",
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 16182,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "ambiguous",
+          "alleles": [
+            "A",
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 16183,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "ambiguous",
+          "alleles": [
+            "A",
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 16187,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 16189,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 16209,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 16223,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 16230,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "G"
+          ]
+        }
+      },
+      {
+        "coordinate": 16278,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 16311,
+        "status": "equal",
+        "YFull": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "C"
+          ]
+        }
+      },
+      {
+        "coordinate": 16362,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unsupported",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "resolved",
+          "alleles": [
+            "T"
+          ]
+        }
+      },
+      {
+        "coordinate": 16519,
+        "status": "unavailable",
+        "YFull": {
+          "status": "unknown",
+          "alleles": []
+        },
+        "mitoLEAF": {
+          "status": "ambiguous",
+          "alleles": [
+            "C",
+            "T"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "source": "mitoLEAF",
+  "input": "F:\\mtDNA-phylogeny\\data\\mitoLEAF\\tree.json",
+  "import": {
+    "valid": true,
+    "source_nodes": 6409,
+    "source_edges": 6408,
+    "errors": []
+  },
+  "topology": {
+    "n_nodes": 6409,
+    "n_edges": 6408,
+    "is_dag": true,
+    "is_connected": true,
+    "is_arborescence": true,
+    "roots": [
+      "mt-MRCA"
+    ],
+    "multiple_parents": {},
+    "cycles": [],
+    "unreachable_nodes": [],
+    "root_consistent": true,
+    "attributes": {
+      "valid": true,
+      "missing_node_attributes": {},
+      "missing_edge_attributes": {},
+      "invalid_node_attributes": {},
+      "invalid_edge_attributes": {}
+    },
+    "errors": [],
+    "valid": true
+  },
+  "assumptions": {
+    "root_annotation_direction": "rCRS_to_root",
+    "edge_annotation_direction": "parent_to_child",
+    "source_semantics_independently_confirmed": false,
+    "event_order": "as_provided",
+    "supported_events": "ACGT SNV only"
+  },
+  "valid": false,
+  "mutation_paths": {
+    "valid": false,
+    "valid_paths": 0,
+    "invalid_paths": 1129,
+    "blocked_paths": 5280,
+    "n_issues": 6994,
+    "n_recurrent_substitutions": 0,
+    "n_back_mutations": 0,
+    "n_strict_back_mutations": 0,
+    "reference_node_present": false,
+    "reference_node_path_valid": null
+  }
+}

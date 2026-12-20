@@ -1,0 +1,126 @@
+{
+  "outcome": "partial",
+  "reference": {
+    "path": "F:\\mtDNA-phylogeny\\data\\NC_012920.1.fna",
+    "header": ">NC_012920.1 Homo sapiens mitochondrion, complete genome",
+    "length": 16569,
+    "unknown_positions": [
+      3107
+    ]
+  },
+  "graphs": {
+    "YFull": {
+      "import": true,
+      "topology": true,
+      "mutation_paths": {
+        "paths": {
+          "partial": 28156,
+          "service": 11933
+        },
+        "base_states": {
+          "resolved": 464435455,
+          "unknown": 337725,
+          "unsupported": 1742246,
+          "conflict": 1338
+        },
+        "annotations": {
+          "present": 28141,
+          "empty": 14
+        },
+        "mutation_formats": {
+          "prefixed": 64,
+          "substitution": 34571,
+          "complex": 205,
+          "deletion": 126,
+          "unknown": 3
+        },
+        "substitution_suffixes": {
+          "!": 2661,
+          "!!": 153,
+          "!!!": 9
+        },
+        "event_statuses": {
+          "unresolved_root_annotation": 64,
+          "resolved": 33537,
+          "target_only": 858,
+          "unsupported": 334,
+          "conflict": 176
+        },
+        "n_issues": 574,
+        "issue_reasons": {
+          "unresolved_yfull_root_annotation": 64,
+          "unsupported": 334,
+          "ancestral_state_mismatch": 176
+        },
+        "n_recurrent_substitutions": 4909,
+        "n_back_mutations": 3125
+      },
+      "error": null
+    },
+    "mitoLEAF": {
+      "import": true,
+      "topology": true,
+      "mutation_paths": {
+        "paths": {
+          "partial": 6407,
+          "unresolved": 2
+        },
+        "base_states": {
+          "resolved": 106106697,
+          "unknown": 56104,
+          "ambiguous": 27913,
+          "unsupported": 7
+        },
+        "annotations": {
+          "present": 6408
+        },
+        "mutation_formats": {
+          "substitution": 16397,
+          "insertion": 227,
+          "ambiguous": 457,
+          "rcrs_return": 688,
+          "deletion": 339,
+          "unknown": 6
+        },
+        "substitution_suffixes": {},
+        "event_statuses": {
+          "resolved": 17605,
+          "ambiguous_transition": 492,
+          "unsupported": 6,
+          "target_only": 9,
+          "no_change": 2
+        },
+        "n_issues": 8,
+        "issue_reasons": {
+          "unsupported": 6,
+          "no_change": 2
+        },
+        "n_recurrent_substitutions": 2544,
+        "n_back_mutations": 1936
+      },
+      "error": null
+    }
+  },
+  "comparison": {
+    "status": "completed",
+    "n_rows": 28543,
+    "match_types": {
+      "unique_name": 6022,
+      "mitoLEAF_only": 387,
+      "YFull_only": 22134
+    },
+    "sequence_statuses": {
+      "compatible": 3606,
+      "different": 2414,
+      "insufficient": 2
+    },
+    "topology_conflicts": 8,
+    "resolutions": {
+      "review_incomplete": 3608,
+      "review_signature_candidates": 886,
+      "no_indexed_candidate": 21635,
+      "review_conflict": 2414
+    }
+  },
+  "elapsed_seconds": 10.452999999979511
+}
