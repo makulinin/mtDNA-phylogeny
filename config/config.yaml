@@ -4,6 +4,8 @@ merge_tables:
   haplogroups_dir: data/haplogroups
   output_dir: data/processed
   log_file: logs/merge_tables.log
+  provenance_dir: results/provenance
+  provenance_checksums: false
 
   frequency_tolerance: 0.05
   progress_every: 100
@@ -37,3 +39,12 @@ prepare_sequences:
   genome_length_max: 16619  # mitoLEAF
   max_N: 30
   max_amb: 30
+
+build_reference_graph:
+  yfull_dir: data/YFull
+  mitoleaf_dir: data/mitoLEAF
+  rcrs_fasta: data/NC_012920.1.fna
+  output_dir: results/graph
+  log_file: logs/build_reference_graph.log
+  provenance_dir: results/provenance
+  provenance_checksums: false

@@ -14,6 +14,52 @@ if TYPE_CHECKING:
     from .graph import PhylogeneticGraph
 
 
+def _tokenize(raw: str | None, source: str) -> list[str] | None:
+    if raw is None:
+        return None
+    if source == "mitoLEAF":
+        return raw.split()
+    return [token.strip() for token in raw.split(",") if token.strip()]
+
+
+def validate_reference_import(graph: PhylogeneticGraph, filepath: Path, source: str) -> dict:
+    """Compare the full import against source IDs, directed edges and original annotations."""
+    name_key, mutation_key = {"YFull": ("id", "snps"), "mitoLEAF": ("name", "HG")}[source]
+    with filepath.open(encoding="utf-8") as stream:
+        original = json.load(stream)
+    nodes, edges, errors = set(), set(), []
+    stack = [(None, original)]
+    while stack:
+        parent, record = stack.pop()
+        node = record[name_key]
+        if node in nodes:
+            errors.append(f"Duplicate source node: {node}")
+        nodes.add(node)
+        if parent is not None:
+            edges.add((parent, node))
+        raw = record.get(mutation_key)
+        if node not in graph.G:
+            errors.append(f"Missing imported node: {node}")
+        else:
+            attrs = graph.nodes[node]
+            source_attrs = attrs.get("source_attributes", {})
+            if (attrs.get("HG") != raw or source_attrs.get(mutation_key) != raw
+                    or (mutation_key in source_attrs) != (mutation_key in record)):
+                errors.append(f"Raw annotation changed: {node}")
+        imported = (graph.root_signature if parent is None else
+                    graph.edges[parent, node].get("mutations") if graph.G.has_edge(parent, node) else None)
+        if imported != _tokenize(raw, source):
+            errors.append(f"Ordered mutation tokens changed: {parent} -> {node}")
+        stack.extend((node, child) for child in record.get("children", ()))
+    if original[name_key] != graph.root:
+        errors.append("Root identifier changed")
+    if nodes != set(graph.G.nodes):
+        errors.append("Source/imported node sets differ")
+    if edges != set(graph.G.edges):
+        errors.append("Source/imported edge sets differ")
+    return {"valid": not errors, "source_nodes": len(nodes), "source_edges": len(edges), "errors": errors}
+
+
 class GraphImport:
     @staticmethod
     def load_reference_sequence(filepath: str | Path) -> Seq:
@@ -76,12 +122,9 @@ class GraphImport:
             if name in graph:
                 raise ValueError(f"Duplicate node: {name!r}")
             raw = node.get(mutations_key)
-            if raw is None:
-                mutations = None
-            elif isinstance(raw, str):
-                mutations = raw.split() if source == "mitoLEAF" else [m.strip() for m in raw.split(",") if m.strip()]
-            else:
+            if raw is not None and not isinstance(raw, str):
                 raise TypeError(f"Invalid mutation annotation for node {name!r}: {raw!r}")
+            mutations = _tokenize(raw, source)
             profiles = node.get("profiles")
             if profiles is not None and not isinstance(profiles, list):
                 raise TypeError(f"Invalid profiles for node {name!r}")

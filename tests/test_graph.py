@@ -71,6 +71,29 @@ class TestPhylogeneticGraph(unittest.TestCase):
         mutations.clear()
         self.assertEqual(len(self.graph.get_edge_mutations("R", "H")), 2)
 
+    def test_find_mutation_position(self) -> None:
+        self.graph.set_edge_mutations("R", "J", None)
+        self.graph.set_edge_mutations("R", "H", ["G1A", "A1G"])
+        self.assertEqual([(u, v) for u, v, _ in self.graph.find_mutation_position(1)], [("R", "H")])
+
+    def test_topology_diagnostics(self) -> None:
+        cases = [
+            ([("H", "R")], "cycles"),
+            ([("J", "H")], "multiple_parents"),
+            ([("H", "J"), ("J", "H")], "unreachable_nodes"),
+        ]
+        for additions, field in cases:
+            with self.subTest(field=field):
+                graph = self.graph.copy()
+                if field == "unreachable_nodes":
+                    graph.G.remove_edges_from([("R", "H"), ("R", "J")])
+                graph.G.add_edges_from(additions)
+                self.assertTrue(graph.validate(check_attributes=False)[field])
+        self.graph.G.add_node("isolated")
+        report = self.graph.validate(check_attributes=False)
+        self.assertFalse(report["is_connected"])
+        self.assertEqual(len(report["roots"]), 2)
+
     def test_remove_root_and_leaf_status(self) -> None:
         with self.assertRaises(ValueError):
             self.graph.remove_node("R")

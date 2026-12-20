@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Merge per-sample mitochondrial variants, heteroplasmy and annotations."""
 import argparse
+import csv
+import json
 import logging
 import sys
 import time
@@ -13,6 +15,11 @@ import yaml
 SamplePaths = dict[str, Path]
 Statistics = dict[str, Any]
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from utils.provenance import ExperimentRun
+
 KEY = ['sample_id', 'chrom', 'pos', 'ref', 'alt']
 SITE = KEY[:-1]
 SPECS = {
@@ -61,6 +68,10 @@ NUM = [
     'hap_cnt',
     'hap_perc'
 ]
+
+
+class IncompleteMergeError(Exception):
+    """Signal sample-level errors after writing available results."""
 
 
 def read_table(path: Path | None, kind: str, sample: str) -> pd.DataFrame:
@@ -112,6 +123,12 @@ def label(table: pd.DataFrame, column: str) -> Any:
     if len(values) > 1:
         raise ValueError(f'Conflicting sample labels: {column}: {values}')
     return values[0] if len(values) else pd.NA
+
+
+def extract_mutations(annotations: pd.DataFrame) -> list[str]:
+    """Extract unique annotated mutations sorted by genomic position."""
+    annotations = annotations.sort_values(['pos', 'ref', 'alt'])
+    return (annotations['ref'] + annotations['pos'].astype(str) + annotations['alt']).drop_duplicates().tolist()
 
 
 def merge_sample(
@@ -197,6 +214,7 @@ def merge_sample(
     summary = {
         'sample_id': sample,
         **labels,
+        'mutations': extract_mutations(annotations) if paths.get('annotation') and paths['annotation'].stat().st_size else None,
         'n_variants': len(variants) if paths.get('variant') else pd.NA,
         'n_heteroplasmies': len(heteroplasmy) if paths.get('het') else pd.NA,
         'n_annotated': len(annotations) if paths.get('annotation') else pd.NA,
@@ -275,7 +293,7 @@ def setup_logger(log_path: Path, verbose: bool) -> logging.Logger:
     return logger
 
 
-def write_atomic(frame: pd.DataFrame, path: Path) -> None:
+def write_atomic(frame: pd.DataFrame, path: Path, *, quoting: int = csv.QUOTE_MINIMAL) -> None:
     """Avoid replacing a valid output with a partially serialized file."""
     # Writing beside the destination allows atomic replacement on one filesystem.
     temporary_path = path.with_name(path.name + '.tmp')
@@ -283,7 +301,8 @@ def write_atomic(frame: pd.DataFrame, path: Path) -> None:
         if path.suffix == '.parquet':
             frame.to_parquet(temporary_path, index=False)
         else:
-            frame.to_csv(temporary_path, sep='\t', index=False, na_rep='NA')
+            frame.to_csv(temporary_path, sep='\t', index=False, na_rep='NA', quoting=quoting,
+                         quotechar=None if quoting == csv.QUOTE_NONE else '"')
         temporary_path.replace(path)
     finally:
         if temporary_path.exists():
@@ -317,6 +336,14 @@ def load_config(path: Path) -> dict[str, Any]:
         if not isinstance(value, str) or not value.strip():
             raise ValueError(f'Missing or invalid configured path: {name}')
         settings[name] = (root / value).resolve()
+    provenance_dir = settings.get('provenance_dir', 'results/provenance')
+    if not isinstance(provenance_dir, str) or not provenance_dir.strip():
+        raise ValueError('Invalid configured path: provenance_dir')
+    settings['provenance_dir'] = (root / provenance_dir).resolve()
+    checksums = settings.get('provenance_checksums', False)
+    if not isinstance(checksums, bool):
+        raise ValueError('provenance_checksums must be a YAML boolean')
+    settings['provenance_checksums'] = checksums
     return settings
 
 
@@ -375,7 +402,33 @@ def main() -> int:
         vars(args)
     )
     try:
-        return run(args, settings, output_dir, logger, start)
+        parameters = {
+            **vars(args),
+            **{name: settings[name] for name in (
+                'variants_dir', 'heteroplasmy_dir', 'haplogroups_dir',
+                'output_dir', 'log_file', 'provenance_dir', 'provenance_checksums'
+            )}
+        }
+        with ExperimentRun(
+            name='merge_tables',
+            project_root=ROOT,
+            provenance_dir=settings['provenance_dir'],
+            parameters=parameters,
+            description=__doc__,
+            script_path=Path(__file__).resolve()
+        ) as experiment:
+            logger.info('Provenance manifest: %s', experiment.manifest_path)
+            experiment.add_input(args.config.resolve(), checksum=True)
+            experiment.add_input(Path(__file__).resolve(), checksum=True)
+            experiment.add_input(ROOT / 'utils/provenance.py', checksum=True)
+            experiment.save()
+            result = run(args, settings, output_dir, logger, start, experiment)
+            experiment.add_metric('exit_code', result)
+            if result:
+                raise IncompleteMergeError('One or more samples failed or no samples were processed')
+            return result
+    except IncompleteMergeError:
+        return 1
     except KeyboardInterrupt:
         logger.warning('Interrupted by user; previously written outputs may remain')
         return 130
@@ -389,9 +442,17 @@ def run(
     settings: dict[str, Any],
     output_dir: Path,
     logger: logging.Logger,
-    start: float
+    start: float,
+    experiment: ExperimentRun | None = None
 ) -> int:
     """Process samples independently; export summaries even after sample errors."""
+    checksums = settings.get('provenance_checksums', False)
+
+    def write_result(frame: pd.DataFrame, path: Path, *, quoting: int = csv.QUOTE_MINIMAL) -> None:
+        write_atomic(frame, path, quoting=quoting)
+        if experiment is not None:
+            experiment.add_output(path, checksum=checksums)
+
     index = {}
     directories = {
         'variant': settings['variants_dir'],
@@ -415,6 +476,7 @@ def run(
     logger.info('Selected %d samples', len(ids))
     # Concatenate once to avoid quadratic copying of the growing dataset.
     tables, summaries, report = ([], [], [])
+    haplogroup_records = []
     error_count = 0
     for sample_number, sample in enumerate(ids, 1):
         sample_start = time.monotonic()
@@ -431,12 +493,21 @@ def run(
         try:
             if not paths:
                 raise FileNotFoundError(f'No files found for {sample}')
+            if experiment is not None:
+                for path in paths.values():
+                    experiment.add_input(path, checksum=checksums)
             empty = sorted((
                 kind_key for kind_key,
                 file_path in paths.items() if file_path.stat().st_size == 0
             ))
             record['empty_files'] = ','.join(empty)
             table, summary = merge_sample(sample, paths, args.tolerance)
+            mutations = summary.pop('mutations')
+            haplogroup_records.append({
+                'sample_id': sample,
+                'haplogroup': summary['verbose_haplogroup'],
+                'mutations': json.dumps(mutations) if mutations is not None else pd.NA
+            })
             record['status'] = 'warning' if missing or empty or table.empty or summary['n_invalid_frequency'] or summary['n_frequency_mismatches'] or summary['n_ref_mismatches'] else 'ok'
             tables.append(table)
             summaries.append({
@@ -479,9 +550,11 @@ def run(
         if record['status'] == 'error' and args.fail_fast:
             logger.warning('Stopping after first error (--fail-fast)')
             break
-    write_atomic(pd.DataFrame(report), output_dir / 'merge_report.tsv')
-    write_atomic(pd.DataFrame(summaries), output_dir / 'samples.tsv')
-    write_atomic(pd.DataFrame(summaries), output_dir / 'sample_statistics.tsv')
+    write_result(pd.DataFrame(report), output_dir / 'merge_report.tsv')
+    write_result(pd.DataFrame(summaries), output_dir / 'samples.tsv')
+    write_result(pd.DataFrame(summaries), output_dir / 'sample_statistics.tsv')
+    write_result(pd.DataFrame(haplogroup_records, columns=['sample_id', 'haplogroup', 'mutations']),
+                 output_dir / 'sample_haplogroups.tsv', quoting=csv.QUOTE_NONE)
     errors = sum((report_row['status'] == 'error' for report_row in report))
     stats = {
         'n_selected_samples': len(ids),
@@ -501,21 +574,25 @@ def run(
         ].drop_duplicates())
         stats['n_samples_with_rows'] = master['sample_id'].nunique()
         stats['n_distinct_haplogroups'] = master['verbose_haplogroup'].nunique()
-        write_atomic(master, output_dir / 'master_variants.tsv')
+        write_result(master, output_dir / 'master_variants.tsv')
         if not args.tsv_only:
-            write_atomic(master, output_dir / 'master_variants.parquet')
+            write_result(master, output_dir / 'master_variants.parquet')
         elif (output_dir / 'master_variants.parquet').exists():
             logger.warning('Existing Parquet was not updated (--tsv-only)')
     else:
         logger.error('No successfully processed samples; master files were not updated')
     stats['elapsed_seconds'] = time.monotonic() - start
-    write_atomic(
+    write_result(
         pd.DataFrame([
-            {'metric': kind_key, 'value': file_path} for kind_key,
-            file_path in stats.items()
+            {'metric': kind_key, 'value': file_path} for kind_key, file_path in stats.items()
         ]),
         output_dir / 'dataset_statistics.tsv'
     )
+    if experiment is not None:
+        experiment.add_metrics({
+            key: None if pd.isna(value) or value in (float('inf'), float('-inf')) else value
+            for key, value in stats.items()
+        })
     print_stats(stats, logger)
     logger.info('Run finished | output=%s | elapsed=%.2fs', output_dir, stats['elapsed_seconds'])
     return 1 if errors or not tables else 0

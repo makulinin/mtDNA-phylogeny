@@ -219,14 +219,12 @@ class GraphMutations:
                 result_edges.append((u, v, deepcopy(data)))
         return result_edges
 
-    def find_mutation_position(self, position: int) -> list:
-        """Возвращает копии всех ребер с любой мутацией в заданной позиции"""
-        result_edges = []
-        for u, v, data in self.edges(data=True):
-            for mutation in data.get("mutations"):
-                if position == self.parse_mutation(mutation)[0]:
-                    result_edges.edges.append((u, v, deepcopy(data)))
-        return result_edges
+    def find_mutation_position(self, position: int) -> list[tuple[Hashable, Hashable, dict[str, Any]]]:
+        """Возвращает копии рёбер с заменами в указанной позиции."""
+        if not isinstance(position, int) or isinstance(position, bool) or position < 1:
+            raise ValueError("Invalid position")
+        return [(u, v, deepcopy(data)) for u, v, data in self.edges(data=True)
+                if any(self.parse_mutation(m)[0] == position for m in (data.get("mutations") or []))]
 
     def find_recurrent_mutations(self) -> dict[str, list[tuple[Hashable, Hashable]]]:
         """Возвращает мутации, встречающиеся не менее двух раз, и соответствующие рёбра."""

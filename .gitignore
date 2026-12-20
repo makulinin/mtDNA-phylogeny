@@ -226,3 +226,4 @@ __marimo__/
 data/
 logs/
 provenance/
+/results/graph/
