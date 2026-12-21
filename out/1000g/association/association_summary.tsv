@@ -1,0 +1,5 @@
+analysis	haplogroup_level	n_samples	n_haplogroups	n_groups	chi2	p_permutation	cramers_v	pairs_enriched_q_lt_alpha	pairs_tested
+superpopulation	macro_haplogroup	2503	25	5	6011.7	0.0004997501249375312	0.775	30	120
+superpopulation	haplogroup	2503	62	5	6004.6	0.0004997501249375312	0.774	59	305
+admixture	macro_haplogroup	2466	25	5	5052.9	0.0004997501249375312	0.716	32	120
+admixture	haplogroup	2466	62	5	5765.8	0.0004997501249375312	0.765	59	305
